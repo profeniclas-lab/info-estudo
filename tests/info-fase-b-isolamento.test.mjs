@@ -128,13 +128,13 @@ test('Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
   storage.assertProtectedUnchanged();
 });
 
-test('Catálogo INF: um módulo completo disponível, 24 planejados e nenhum dado PT/ADM carregado',()=>{
+test('Catálogo INF: cinco módulos disponíveis, 20 planejados e nenhum dado PT/ADM carregado',()=>{
   assert.deepEqual(Object.keys(AREAS),['INFO']);
-  assert.deepEqual(MODULES.map(x=>x.id),['INF-01']);
-  assert.equal(PENDING_MODULES.length,24);
-  assert.equal(QUESTIONS.length,20);
-  assert.equal(Object.keys(LESSONS).length,5);
-  assert.deepEqual(Object.keys(DIAGNOSTICS),['INF-01']);
+  assert.deepEqual(MODULES.map(x=>x.id),['INF-01','INF-02','INF-03','INF-04','INF-05']);
+  assert.equal(PENDING_MODULES.length,20);
+  assert.equal(QUESTIONS.length,100);
+  assert.equal(Object.keys(LESSONS).length,25);
+  assert.deepEqual(Object.keys(DIAGNOSTICS),['INF-01','INF-02','INF-03','INF-04','INF-05']);
   assert.deepEqual(validateCatalog(),[]);
 });
 

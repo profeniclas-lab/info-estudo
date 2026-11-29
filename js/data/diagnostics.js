@@ -1,9 +1,13 @@
 /** INFO-ESTUDO — diagnósticos ativos, um cartão por subtópico disponível.
- * INF-02 a INF-05 estão preparados, mas não são carregados até suas aulas/questões estarem completas.
+ * INF-01 a INF-05 publicados com aulas e questões completas.
  */
 import { INF_01_DIAGNOSTICS } from './informatica/inf-01-diagnostics.js';
+import { INF_02_DIAGNOSTICS } from './informatica/inf-02-diagnostics.js';
+import { INF_03_DIAGNOSTICS } from './informatica/inf-03-diagnostics.js';
+import { INF_04_DIAGNOSTICS } from './informatica/inf-04-diagnostics.js';
+import { INF_05_DIAGNOSTICS } from './informatica/inf-05-diagnostics.js';
 
-export const DIAGNOSTICS = Object.freeze({ ...INF_01_DIAGNOSTICS });
+export const DIAGNOSTICS = Object.freeze({ ...INF_01_DIAGNOSTICS, ...INF_02_DIAGNOSTICS, ...INF_03_DIAGNOSTICS, ...INF_04_DIAGNOSTICS, ...INF_05_DIAGNOSTICS });
 export function getDiagnosticCards(module) {
   const entries = DIAGNOSTICS[module?.id];
   if (!entries || entries.length !== module.subtopics.length) return null;

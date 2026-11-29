@@ -23,17 +23,18 @@ import { runStorageRoundtripTests } from '../js/core/storage-roundtrip-tests.js'
 const envelope = state => ({format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:state.schemaVersion,state});
 const storage = () => ({getItem:()=>null,setItem(){throw Error('Não deveria gravar')},removeItem(){throw Error('Não deveria apagar')}});
 
-test('Catálogo publicado: INF-01 completo; INF-02 a INF-25 sem publicação prematura',()=>{
+test('Catálogo publicado: INF-01 a INF-05 completos; INF-06 a INF-25 indisponíveis',()=>{
  assert.equal(ALL_PLANNED_MODULES.length,25);
  assert.equal(ALL_PLANNED_MODULES.reduce((n,m)=>n+m.subtopics.length,0),125);
- assert.equal(MODULES.length,1);
- assert.equal(MODULES[0].id,'INF-01');
- assert.equal(PENDING_MODULES.length,24);
+ assert.equal(MODULES.length,5);
+ assert.deepEqual(MODULES.map(m=>m.id),['INF-01','INF-02','INF-03','INF-04','INF-05']);
+ assert.equal(PENDING_MODULES.length,20);
  assert.deepEqual(validateCatalog(),[]);
- assert.equal(Object.keys(LESSONS).length,5);
+ assert.equal(Object.keys(LESSONS).length,25);
  assert.equal(getDiagnosticCards(MODULES[0]).length,5);
- assert.equal(QUESTIONS.length,20);
- assert.equal(questionsForModule('INF-02').length,0);
+ assert.equal(QUESTIONS.length,100);
+ assert.equal(questionsForModule('INF-02').length,20);
+ assert.equal(questionsForModule('INF-06').length,0);
  for(const m of PENDING_MODULES) assert.ok(!MODULES.some(x=>x.id===m.id));
 });
 
@@ -41,7 +42,7 @@ test('Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORA
  const ids=new Set();
  for(const q of QUESTIONS){
   assert.ok(!ids.has(q.id));ids.add(q.id);
-  assert.equal(q.moduleId,'INF-01');assert.ok(MODULES[0].subtopics.some(t=>t.id===q.subtopicId));
+  assert.ok(MODULES.some(m=>m.id===q.moduleId && m.subtopics.some(t=>t.id===q.subtopicId)));
   assert.ok(q.tipo==='AUTORAL');assert.equal(q.origem,'AUTORAL_INEDITA');
   assert.ok(q.answer>=0&&q.answer<q.options.length);
   assert.equal(q.options.length,q.optionComments.length);
@@ -126,7 +127,7 @@ test('Banco preservado sem filtros de origem/subtópico/formato',()=>{
  assert.ok(!main.innerHTML.includes('data-bank-filter="subtopicId"'));
  assert.ok(!main.innerHTML.includes('data-bank-filter="type"'));
  assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,20);
+ assert.equal(s.progress.questionBank.session.ids.length,100);
  assert.ok(validateStateForSaving(s));
 });
 

@@ -6,7 +6,7 @@
 import { MATRIZ_CURRICULAR_INFO } from './informatica/matriz-curricular.js';
 
 export const AREAS = Object.freeze({ INFO: 'Informática' });
-const PUBLISHED_IDS = Object.freeze(new Set(['INF-01']));
+const PUBLISHED_IDS = Object.freeze(new Set(['INF-01', 'INF-02', 'INF-03', 'INF-04', 'INF-05']));
 export const ALL_PLANNED_MODULES = Object.freeze(MATRIZ_CURRICULAR_INFO.map(m => Object.freeze({
   ...m, status: PUBLISHED_IDS.has(m.id) ? 'disponivel' : 'planejado'
 })));
