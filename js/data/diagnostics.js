@@ -6,8 +6,12 @@ import { INF_02_DIAGNOSTICS } from './informatica/inf-02-diagnostics.js';
 import { INF_03_DIAGNOSTICS } from './informatica/inf-03-diagnostics.js';
 import { INF_04_DIAGNOSTICS } from './informatica/inf-04-diagnostics.js';
 import { INF_05_DIAGNOSTICS } from './informatica/inf-05-diagnostics.js';
+import { INF_06_DIAGNOSTICS } from './informatica/inf-06-diagnostics.js';
+import { INF_07_DIAGNOSTICS } from './informatica/inf-07-diagnostics.js';
+import { INF_08_DIAGNOSTICS } from './informatica/inf-08-diagnostics.js';
+import { INF_09_DIAGNOSTICS } from './informatica/inf-09-diagnostics.js';
 
-export const DIAGNOSTICS = Object.freeze({ ...INF_01_DIAGNOSTICS, ...INF_02_DIAGNOSTICS, ...INF_03_DIAGNOSTICS, ...INF_04_DIAGNOSTICS, ...INF_05_DIAGNOSTICS });
+export const DIAGNOSTICS = Object.freeze({ ...INF_01_DIAGNOSTICS, ...INF_02_DIAGNOSTICS, ...INF_03_DIAGNOSTICS, ...INF_04_DIAGNOSTICS, ...INF_05_DIAGNOSTICS, ...INF_06_DIAGNOSTICS, ...INF_07_DIAGNOSTICS, ...INF_08_DIAGNOSTICS, ...INF_09_DIAGNOSTICS });
 export function getDiagnosticCards(module) {
   const entries = DIAGNOSTICS[module?.id];
   if (!entries || entries.length !== module.subtopics.length) return null;

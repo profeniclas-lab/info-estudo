@@ -19,17 +19,17 @@ const summary=JSON.parse(readFileSync(new URL('../docs/FASE_C_INF02_05_REVISAO_G
 const envelope=s=>({format:BACKUP_FORMAT, backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:s.schemaVersion,state:s});
 const qtypes=['ce','vf','afirmacoes','associacao','lacunas','classica','exceto'].sort();
 
-test('Matriz: 25 planejados, cinco publicados e os demais indisponíveis',()=>{
+test('Matriz: 25 planejados, nove publicados e os demais indisponíveis',()=>{
  assert.equal(ALL_PLANNED_MODULES.length,25);
  assert.equal(ALL_PLANNED_MODULES.reduce((n,m)=>n+m.subtopics.length,0),125);
- assert.deepEqual(MODULES.map(m=>m.id),['INF-01',...mids]);
- assert.equal(PENDING_MODULES.length,20);
+ assert.deepEqual(MODULES.map(m=>m.id),['INF-01',...mids,'INF-06','INF-07','INF-08','INF-09']);
+ assert.equal(PENDING_MODULES.length,16);
  assert.deepEqual(validateCatalog(),[]);
- assert.equal(LESSONS['INF-06-001'],undefined);
+ assert.equal(LESSONS['INF-10-001'],undefined);
 });
 
 test('Aulas: 20 novas e uma para cada subtópico, com desenvolvimento próprio',()=>{
- assert.equal(Object.keys(LESSONS).length,25);
+ assert.equal(Object.keys(LESSONS).length,45);
  const seen=new Set();
  for(const m of MODULES){
   for(const sub of m.subtopics){
@@ -58,8 +58,8 @@ test('Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro mód
 });
 
 test('80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos',()=>{
- assert.equal(QUESTIONS.length,100);
- const ids=new Set(QUESTIONS.map(q=>q.id));assert.equal(ids.size,100);
+ assert.equal(QUESTIONS.length,180);
+ const ids=new Set(QUESTIONS.map(q=>q.id));assert.equal(ids.size,180);
  for(const id of mids){
   const m=MODULES.find(x=>x.id===id),qs=questionsForModule(id);
   assert.equal(qs.length,20,id);

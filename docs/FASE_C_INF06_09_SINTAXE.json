@@ -1,0 +1,102 @@
+[
+  {
+    "path": "js/data/diagnostics.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-06-diagnostics.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-06-lessons.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-06-questions.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-07-diagnostics.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-07-lessons.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-07-questions.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-08-diagnostics.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-08-lessons.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-08-questions.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-09-diagnostics.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-09-lessons.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/informatica/inf-09-questions.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/lessons.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/modules.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "js/data/questions.js",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "tests/info-fase-b-isolamento.test.mjs",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "tests/info-fase-c-integracao.test.mjs",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "tests/info-lote-inf02-05.test.mjs",
+    "ok": true,
+    "error": ""
+  },
+  {
+    "path": "tests/info-lote-inf06-09.test.mjs",
+    "ok": true,
+    "error": ""
+  }
+]
