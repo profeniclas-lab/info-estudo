@@ -1,0 +1,126 @@
+Modulo	Titulo modulo	Prioridade	Subtopico	Titulo subtopico	Status
+INF-01	Fundamentos de informática e representação da informação	alta	INF-01-001	Informática, dados, informação e processamento	planejado
+INF-01	Fundamentos de informática e representação da informação	alta	INF-01-002	Hardware, software e firmware: funções e diferenças	planejado
+INF-01	Fundamentos de informática e representação da informação	alta	INF-01-003	Programas, aplicativos, arquivos e sistemas operacionais	planejado
+INF-01	Fundamentos de informática e representação da informação	alta	INF-01-004	Bits, bytes, unidades de medida e conversões	planejado
+INF-01	Fundamentos de informática e representação da informação	alta	INF-01-005	Desempenho: capacidade, velocidade e gargalos	planejado
+INF-02	Hardware e periféricos de computadores	alta	INF-02-001	Processadores, núcleos e execução de instruções	planejado
+INF-02	Hardware e periféricos de computadores	alta	INF-02-002	Memórias RAM, ROM e cache	planejado
+INF-02	Hardware e periféricos de computadores	alta	INF-02-003	HDD, SSD, armazenamento interno e externo	planejado
+INF-02	Hardware e periféricos de computadores	alta	INF-02-004	Periféricos de entrada, saída e dispositivos híbridos	planejado
+INF-02	Hardware e periféricos de computadores	alta	INF-02-005	Placa-mãe, interfaces, portas USB, HDMI e conexões	planejado
+INF-03	Windows 11 — ambiente e operações básicas	alta	INF-03-001	Área de trabalho, janelas, barra de tarefas e menu Iniciar	planejado
+INF-03	Windows 11 — ambiente e operações básicas	alta	INF-03-002	Pesquisa, atalhos, área de transferência e janelas	planejado
+INF-03	Windows 11 — ambiente e operações básicas	alta	INF-03-003	Configurações, contas de usuário e acessibilidade	planejado
+INF-03	Windows 11 — ambiente e operações básicas	alta	INF-03-004	Instalação, aplicativos, processos e Gerenciador de Tarefas	planejado
+INF-03	Windows 11 — ambiente e operações básicas	alta	INF-03-005	Atualizações, notificações e recursos de segurança do Windows 11	planejado
+INF-04	Windows 11 — Explorador de Arquivos e organização	alta	INF-04-001	Explorador de Arquivos: navegação, caminhos e pastas	planejado
+INF-04	Windows 11 — Explorador de Arquivos e organização	alta	INF-04-002	Criar, renomear, selecionar, copiar, mover e excluir	planejado
+INF-04	Windows 11 — Explorador de Arquivos e organização	alta	INF-04-003	Extensões, formatos, propriedades e associações de arquivos	planejado
+INF-04	Windows 11 — Explorador de Arquivos e organização	alta	INF-04-004	Pesquisa, classificação, visualização e organização	planejado
+INF-04	Windows 11 — Explorador de Arquivos e organização	alta	INF-04-005	Lixeira, atalhos, compactação e restauração de arquivos	planejado
+INF-05	Armazenamento, backup e serviços em nuvem	alta	INF-05-001	Armazenamento local, removível e virtual	planejado
+INF-05	Armazenamento, backup e serviços em nuvem	alta	INF-05-002	Cópias de segurança: tipos, periodicidade e retenção	planejado
+INF-05	Armazenamento, backup e serviços em nuvem	alta	INF-05-003	Restauração, versões, verificação e perda de dados	planejado
+INF-05	Armazenamento, backup e serviços em nuvem	alta	INF-05-004	Nuvem: armazenamento, sincronização e disponibilidade	planejado
+INF-05	Armazenamento, backup e serviços em nuvem	alta	INF-05-005	Compartilhamento: links, permissões e colaboração segura	planejado
+INF-06	Google Documentos — criação e edição	alta	INF-06-001	Interface, criação, abertura e nomes de documentos	planejado
+INF-06	Google Documentos — criação e edição	alta	INF-06-002	Texto, seleção, edição, copiar e colar	planejado
+INF-06	Google Documentos — criação e edição	alta	INF-06-003	Formatação de fonte, parágrafos e estilos	planejado
+INF-06	Google Documentos — criação e edição	alta	INF-06-004	Inserção de tabelas, listas, imagens e links	planejado
+INF-06	Google Documentos — criação e edição	alta	INF-06-005	Configuração de página, impressão e exportação	planejado
+INF-07	Google Documentos — revisão e colaboração	alta	INF-07-001	Comentários, sugestões e modo de edição	planejado
+INF-07	Google Documentos — revisão e colaboração	alta	INF-07-002	Compartilhamento e níveis de permissão	planejado
+INF-07	Google Documentos — revisão e colaboração	alta	INF-07-003	Histórico de versões e recuperação	planejado
+INF-07	Google Documentos — revisão e colaboração	alta	INF-07-004	Localizar, substituir e ferramentas de revisão	planejado
+INF-07	Google Documentos — revisão e colaboração	alta	INF-07-005	Documentos administrativos: padronização e revisão final	planejado
+INF-08	Google Planilhas — fundamentos	alta	INF-08-001	Planilhas, abas, linhas, colunas e células	planejado
+INF-08	Google Planilhas — fundamentos	alta	INF-08-002	Endereços, intervalos e referências relativas	planejado
+INF-08	Google Planilhas — fundamentos	alta	INF-08-003	Entrada e tipos de dados; edição e preenchimento	planejado
+INF-08	Google Planilhas — fundamentos	alta	INF-08-004	Formatação de números, datas, moedas e percentuais	planejado
+INF-08	Google Planilhas — fundamentos	alta	INF-08-005	Organização, compartilhamento e proteção básica	planejado
+INF-09	Google Planilhas — fórmulas e funções	alta	INF-09-001	Fórmulas, operadores e ordem de precedência	planejado
+INF-09	Google Planilhas — fórmulas e funções	alta	INF-09-002	Referências relativas, absolutas e mistas	planejado
+INF-09	Google Planilhas — fórmulas e funções	alta	INF-09-003	SOMA, MÉDIA, MÍNIMO, MÁXIMO e CONTAGEM	planejado
+INF-09	Google Planilhas — fórmulas e funções	alta	INF-09-004	SE e condições lógicas; CONT.SE e SOMASE	planejado
+INF-09	Google Planilhas — fórmulas e funções	alta	INF-09-005	Erros de fórmula, diagnóstico e conferência	planejado
+INF-10	Google Planilhas — análise, gráficos e impressão	alta	INF-10-001	Classificação e filtros de dados	planejado
+INF-10	Google Planilhas — análise, gráficos e impressão	alta	INF-10-002	Validação de dados e formatação condicional	planejado
+INF-10	Google Planilhas — análise, gráficos e impressão	alta	INF-10-003	Gráficos: seleção do tipo e leitura	planejado
+INF-10	Google Planilhas — análise, gráficos e impressão	alta	INF-10-004	Importação e obtenção de dados externos	planejado
+INF-10	Google Planilhas — análise, gráficos e impressão	alta	INF-10-005	Layout, impressão, exportação e revisão dos resultados	planejado
+INF-11	Internet, web e serviços digitais	alta	INF-11-001	Internet, intranet, extranet e World Wide Web	planejado
+INF-11	Internet, web e serviços digitais	alta	INF-11-002	URLs, domínios, DNS e endereços IP	planejado
+INF-11	Internet, web e serviços digitais	alta	INF-11-003	HTTP, HTTPS, conexões e certificados	planejado
+INF-11	Internet, web e serviços digitais	alta	INF-11-004	Downloads, uploads e serviços online	planejado
+INF-11	Internet, web e serviços digitais	alta	INF-11-005	Cookies, cache, sessões e privacidade na web	planejado
+INF-12	Navegadores: Chrome, Edge e Firefox	alta	INF-12-001	Interface: abas, janelas, barra de endereços e favoritos	planejado
+INF-12	Navegadores: Chrome, Edge e Firefox	alta	INF-12-002	Histórico, downloads, cache e cookies	planejado
+INF-12	Navegadores: Chrome, Edge e Firefox	alta	INF-12-003	Configurações de privacidade e permissões do site	planejado
+INF-12	Navegadores: Chrome, Edge e Firefox	alta	INF-12-004	Extensões, perfis e sincronização entre dispositivos	planejado
+INF-12	Navegadores: Chrome, Edge e Firefox	alta	INF-12-005	Recursos e diferenças por navegador e versão	planejado
+INF-13	Pesquisa avançada e avaliação de fontes	alta	INF-13-001	Operadores de busca e expressões exatas	planejado
+INF-13	Pesquisa avançada e avaliação de fontes	alta	INF-13-002	Pesquisa por site, tipo de arquivo e exclusões	planejado
+INF-13	Pesquisa avançada e avaliação de fontes	alta	INF-13-003	Filtros de resultados e pesquisa acadêmica/institucional	planejado
+INF-13	Pesquisa avançada e avaliação de fontes	alta	INF-13-004	Verificação de autoria, data e credibilidade	planejado
+INF-13	Pesquisa avançada e avaliação de fontes	alta	INF-13-005	Boas práticas de pesquisa em documentos públicos	planejado
+INF-14	Correio eletrônico e comunicação institucional	alta	INF-14-001	Endereços de e-mail, mensagens e cabeçalhos	planejado
+INF-14	Correio eletrônico e comunicação institucional	alta	INF-14-002	Destinatários: Para, Cc e Cco	planejado
+INF-14	Correio eletrônico e comunicação institucional	alta	INF-14-003	Anexos, links e formatos de arquivos	planejado
+INF-14	Correio eletrônico e comunicação institucional	alta	INF-14-004	Organização por pastas, marcadores e busca	planejado
+INF-14	Correio eletrônico e comunicação institucional	alta	INF-14-005	Golpes por e-mail e boas práticas institucionais	planejado
+INF-15	Google Workspace e trabalho colaborativo	media	INF-15-001	Ferramentas do Google Workspace e suas funções	planejado
+INF-15	Google Workspace e trabalho colaborativo	media	INF-15-002	Permissões, compartilhamento e transferência de propriedade	planejado
+INF-15	Google Workspace e trabalho colaborativo	media	INF-15-003	Comentários, sugestões e edição simultânea	planejado
+INF-15	Google Workspace e trabalho colaborativo	media	INF-15-004	Organização de equipes e arquivos comuns	planejado
+INF-15	Google Workspace e trabalho colaborativo	media	INF-15-005	Versionamento, atividades e resolução de conflitos	planejado
+INF-16	Redes de computadores — fundamentos	alta	INF-16-001	Redes LAN, WAN, WLAN e internet	planejado
+INF-16	Redes de computadores — fundamentos	alta	INF-16-002	Modelos cliente-servidor e ponto a ponto	planejado
+INF-16	Redes de computadores — fundamentos	alta	INF-16-003	Transmissão cabeada e Wi-Fi	planejado
+INF-16	Redes de computadores — fundamentos	alta	INF-16-004	Taxas de transferência, latência e estabilidade	planejado
+INF-16	Redes de computadores — fundamentos	alta	INF-16-005	Topologias e compartilhamento de recursos	planejado
+INF-17	Redes — equipamentos, endereçamento e serviços	media	INF-17-001	Modem, roteador, switch e ponto de acesso	planejado
+INF-17	Redes — equipamentos, endereçamento e serviços	media	INF-17-002	Endereço IP, endereço MAC e gateway	planejado
+INF-17	Redes — equipamentos, endereçamento e serviços	media	INF-17-003	DNS, DHCP e atribuição de endereços	planejado
+INF-17	Redes — equipamentos, endereçamento e serviços	media	INF-17-004	Protocolos e serviços: SMTP, IMAP, FTP, HTTPS	planejado
+INF-17	Redes — equipamentos, endereçamento e serviços	media	INF-17-005	Diagnóstico básico e situações de conectividade	planejado
+INF-18	Segurança da informação — princípios	alta	INF-18-001	Confidencialidade, integridade e disponibilidade	planejado
+INF-18	Segurança da informação — princípios	alta	INF-18-002	Autenticação, autorização e princípio do menor privilégio	planejado
+INF-18	Segurança da informação — princípios	alta	INF-18-003	Senhas, gerenciadores e autenticação multifator	planejado
+INF-18	Segurança da informação — princípios	alta	INF-18-004	Atualizações, cópias de segurança e proteção de dados	planejado
+INF-18	Segurança da informação — princípios	alta	INF-18-005	Privacidade e proteção de informações institucionais	planejado
+INF-19	Ameaças digitais e engenharia social	alta	INF-19-001	Malware, vírus, worm, trojan e ransomware	planejado
+INF-19	Ameaças digitais e engenharia social	alta	INF-19-002	Phishing, engenharia social e mensagens suspeitas	planejado
+INF-19	Ameaças digitais e engenharia social	alta	INF-19-003	Antivírus, antimalware e firewall: funções	planejado
+INF-19	Ameaças digitais e engenharia social	alta	INF-19-004	Links, anexos, downloads e permissões suspeitas	planejado
+INF-19	Ameaças digitais e engenharia social	alta	INF-19-005	Resposta inicial e comunicação de incidentes	planejado
+INF-20	Higiene digital e proteção de dados	alta	INF-20-001	Controles de acesso e bloqueio de sessão	planejado
+INF-20	Higiene digital e proteção de dados	alta	INF-20-002	Atualizações, instalação confiável e permissões	planejado
+INF-20	Higiene digital e proteção de dados	alta	INF-20-003	Criptografia, HTTPS e armazenamento protegido	planejado
+INF-20	Higiene digital e proteção de dados	alta	INF-20-004	Backup, restauração e continuidade do trabalho	planejado
+INF-20	Higiene digital e proteção de dados	alta	INF-20-005	Dados pessoais, compartilhamento e boas práticas	planejado
+INF-21	Microsoft Word — edição e formatação	media	INF-21-001	Interface, criação e edição de documentos	planejado
+INF-21	Microsoft Word — edição e formatação	media	INF-21-002	Formatação de fontes e parágrafos	planejado
+INF-21	Microsoft Word — edição e formatação	media	INF-21-003	Estilos, títulos, cabeçalhos e rodapés	planejado
+INF-21	Microsoft Word — edição e formatação	media	INF-21-004	Tabelas, listas e inserção de objetos	planejado
+INF-21	Microsoft Word — edição e formatação	media	INF-21-005	Configuração de páginas, impressão e PDF	planejado
+INF-22	Microsoft Excel — fundamentos e organização	media	INF-22-001	Pasta de trabalho, planilhas, células e intervalos	planejado
+INF-22	Microsoft Excel — fundamentos e organização	media	INF-22-002	Referências, preenchimento e edição	planejado
+INF-22	Microsoft Excel — fundamentos e organização	media	INF-22-003	Tipos de dados e formatações numéricas	planejado
+INF-22	Microsoft Excel — fundamentos e organização	media	INF-22-004	Classificação, filtros e tabelas	planejado
+INF-22	Microsoft Excel — fundamentos e organização	media	INF-22-005	Impressão, exportação e conferência	planejado
+INF-23	Microsoft Excel — fórmulas e análise	media	INF-23-001	Operadores e referências absolutas/mistas	planejado
+INF-23	Microsoft Excel — fórmulas e análise	media	INF-23-002	SOMA, MÉDIA, CONT.SE e SOMASE	planejado
+INF-23	Microsoft Excel — fórmulas e análise	media	INF-23-003	SE, E, OU e tratamento de condições	planejado
+INF-23	Microsoft Excel — fórmulas e análise	media	INF-23-004	Gráficos, formatação condicional e validação	planejado
+INF-23	Microsoft Excel — fórmulas e análise	media	INF-23-005	Mensagens de erro e auditoria básica de fórmulas	planejado
+INF-24	Apresentações e ferramentas de escritório	media	INF-24-001	Microsoft PowerPoint: slides, layouts e temas	planejado
+INF-24	Apresentações e ferramentas de escritório	media	INF-24-002	Inserção de tabelas, imagens e gráficos	planejado
+INF-24	Apresentações e ferramentas de escritório	media	INF-24-003	Transições, animações e apresentação	planejado
+INF-24	Apresentações e ferramentas de escritório	media	INF-24-004	LibreOffice Impress e compatibilidade de arquivos	planejado
+INF-24	Apresentações e ferramentas de escritório	media	INF-24-005	Compartilhamento, exportação e acessibilidade básica	planejado
+INF-25	LibreOffice, Linux e interoperabilidade	media	INF-25-001	LibreOffice Writer: edição, estilos e formatos	planejado
+INF-25	LibreOffice, Linux e interoperabilidade	media	INF-25-002	LibreOffice Calc: células, referências e funções	planejado
+INF-25	LibreOffice, Linux e interoperabilidade	media	INF-25-003	Compatibilidade ODF, DOCX, XLSX e PDF	planejado
+INF-25	LibreOffice, Linux e interoperabilidade	media	INF-25-004	Linux: arquivos, diretórios, permissões e interface	planejado
+INF-25	LibreOffice, Linux e interoperabilidade	media	INF-25-005	Interoperabilidade e escolha da ferramenta adequada	planejado

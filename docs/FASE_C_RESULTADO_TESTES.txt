@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: 25 módulos e 125 subtópicos planejados
+ok 1 - 25 módulos e 125 subtópicos planejados
+  ---
+  duration_ms: 1.219828
+  type: 'test'
+  ...
+# Subtest: IDs, área e status consistentes; nada publicado como disponível
+ok 2 - IDs, área e status consistentes; nada publicado como disponível
+  ---
+  duration_ms: 1.451186
+  type: 'test'
+  ...
+# Subtest: Pré-requisitos acíclicos e existentes
+ok 3 - Pré-requisitos acíclicos e existentes
+  ---
+  duration_ms: 0.269036
+  type: 'test'
+  ...
+# Subtest: Cada um dos cinco módulos iniciais possui um cartão por subtópico
+ok 4 - Cada um dos cinco módulos iniciais possui um cartão por subtópico
+  ---
+  duration_ms: 1.055757
+  type: 'test'
+  ...
+# Subtest: Perguntas e respostas diagnósticas não repetidas
+ok 5 - Perguntas e respostas diagnósticas não repetidas
+  ---
+  duration_ms: 0.208524
+  type: 'test'
+  ...
+# Subtest: Matriz mantém meta matemática: 4 questões por subtópico
+ok 6 - Matriz mantém meta matemática: 4 questões por subtópico
+  ---
+  duration_ms: 0.122632
+  type: 'test'
+  ...
+# Subtest: INF-01: cinco aulas compatíveis com campos existentes
+ok 7 - INF-01: cinco aulas compatíveis com campos existentes
+  ---
+  duration_ms: 0.232505
+  type: 'test'
+  ...
+# Subtest: INF-01: quatro questões/subtópico, duas médias e duas difíceis
+ok 8 - INF-01: quatro questões/subtópico, duas médias e duas difíceis
+  ---
+  duration_ms: 0.149966
+  type: 'test'
+  ...
+# Subtest: INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+ok 9 - INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+  ---
+  duration_ms: 0.887744
+  type: 'test'
+  ...
+# Subtest: INF-01: segunda verificação de gabarito contra resolução independente
+ok 10 - INF-01: segunda verificação de gabarito contra resolução independente
+  ---
+  duration_ms: 0.611599
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 97.295887

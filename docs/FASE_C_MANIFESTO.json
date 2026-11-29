@@ -1,0 +1,87 @@
+{
+  "phase": "C",
+  "status": "curriculo_e_inicio_de_conteudo_sem_integracao",
+  "baseBranch": "nova-arquitetura",
+  "baseCommitObserved": "5b228f5734a93e5fbd7c93249266d96f81536a34",
+  "requiredPriorPhase": "B",
+  "structuralFilesModified": [],
+  "newFiles": [
+    {
+      "path": "LEIA-ME-FASE-C.md",
+      "sha256": "25a15ce6e73f972b57f4dc5446e903875801970413f3e04e855b3262c349bb61",
+      "bytes": 1040
+    },
+    {
+      "path": "docs/FASE_C_MATRIZ_CURRICULAR.json",
+      "sha256": "6d0ae71e07f0db38cceaa0af5b0d27ff60840a4737b2d6da4189430c27099af4",
+      "bytes": 27915
+    },
+    {
+      "path": "docs/FASE_C_MATRIZ_CURRICULAR.tsv",
+      "sha256": "8f6f19b9fc11a0279a92383a54dc8ca89ce6a0a3071f0e14820637ebfe0e57aa",
+      "bytes": 15796
+    },
+    {
+      "path": "docs/FASE_C_RELATORIO.md",
+      "sha256": "425f204ac4ab6605a5f2b076732bce68cf08809906cbfb3085d0a832f8d7d5f9",
+      "bytes": 12020
+    },
+    {
+      "path": "docs/FASE_C_RESULTADO_TESTES.txt",
+      "sha256": "4e2d0842e6c888bc11c3fc53ae6c4eafafe234968d84c33ceb2d9c81a67e069e",
+      "bytes": 1998
+    },
+    {
+      "path": "js/data/informatica/inf-01-diagnostics.js",
+      "sha256": "33dad8eb12fc591c21a8251f5368f278ab280bd34bf99ffbf2cad6bd4811366b",
+      "bytes": 2876
+    },
+    {
+      "path": "js/data/informatica/inf-01-lessons.js",
+      "sha256": "56a432dd12ad1788da31e6ece5863a2c0d1408dfa34ee65b3f4e7326dff8dc06",
+      "bytes": 12994
+    },
+    {
+      "path": "js/data/informatica/inf-01-questions.js",
+      "sha256": "4157f1de37c1f92b14fe8837a4c0f91a399f34160c20152696599e2b85823aac",
+      "bytes": 30878
+    },
+    {
+      "path": "js/data/informatica/inf-02-diagnostics.js",
+      "sha256": "191b112d54750f41b44e7c0857e7c133e64c1583761cb5965a311d1fc0a2cb3a",
+      "bytes": 2683
+    },
+    {
+      "path": "js/data/informatica/inf-03-diagnostics.js",
+      "sha256": "248ed603fd33266c5426f17b26f11b4a7cd79f51ebb09ed673969d34f5332efc",
+      "bytes": 2771
+    },
+    {
+      "path": "js/data/informatica/inf-04-diagnostics.js",
+      "sha256": "0def654bb22c011bf96355abaface70854d7229d2111d534ab76c3557c803ff2",
+      "bytes": 2623
+    },
+    {
+      "path": "js/data/informatica/inf-05-diagnostics.js",
+      "sha256": "98de78dbd1973de150b12744ff7b5245304e50e08d4df49993acea2bf8a40040",
+      "bytes": 2972
+    },
+    {
+      "path": "js/data/informatica/matriz-curricular.js",
+      "sha256": "ea42283201e9a57b1ee272c722a1442f9feefef5d37f28dbb6240209fa029cb9",
+      "bytes": 26048
+    },
+    {
+      "path": "tests/info-fase-c-matriz.test.mjs",
+      "sha256": "42059a09e8ec660b370ee45a4448c51befdd8fd48a1cd64dd2dce89117d3f251",
+      "bytes": 5286
+    }
+  ],
+  "plannedModules": 25,
+  "plannedSubtopics": 125,
+  "completedDiagnostics": 25,
+  "completedLessons": 5,
+  "completedQuestions": 20,
+  "verifiedTests": 10,
+  "failedTests": 0
+}
