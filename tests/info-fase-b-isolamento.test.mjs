@@ -130,11 +130,11 @@ test('Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
 
 test('Catálogo INF: dezessete módulos disponíveis, 8 planejados e nenhum dado PT/ADM carregado',()=>{
   assert.deepEqual(Object.keys(AREAS),['INFO']);
-  assert.deepEqual(MODULES.map(x=>x.id),['INF-01','INF-02','INF-03','INF-04','INF-05','INF-06','INF-07','INF-08','INF-09','INF-10','INF-11','INF-12','INF-13','INF-14','INF-15','INF-16','INF-17']);
-  assert.equal(PENDING_MODULES.length,8);
-  assert.equal(QUESTIONS.length,340);
-  assert.equal(Object.keys(LESSONS).length,85);
-  assert.deepEqual(Object.keys(DIAGNOSTICS),['INF-01','INF-02','INF-03','INF-04','INF-05','INF-06','INF-07','INF-08','INF-09','INF-10','INF-11','INF-12','INF-13','INF-14','INF-15','INF-16','INF-17']);
+  assert.deepEqual(MODULES.map(x=>x.id),['INF-01','INF-02','INF-03','INF-04','INF-05','INF-06','INF-07','INF-08','INF-09','INF-10','INF-11','INF-12','INF-13','INF-14','INF-15','INF-16','INF-17','INF-18','INF-19','INF-20','INF-21']);
+  assert.equal(PENDING_MODULES.length,4);
+  assert.equal(QUESTIONS.length,420);
+  assert.equal(Object.keys(LESSONS).length,105);
+  assert.deepEqual(Object.keys(DIAGNOSTICS),['INF-01','INF-02','INF-03','INF-04','INF-05','INF-06','INF-07','INF-08','INF-09','INF-10','INF-11','INF-12','INF-13','INF-14','INF-15','INF-16','INF-17','INF-18','INF-19','INF-20','INF-21']);
   assert.deepEqual(validateCatalog(),[]);
 });
 

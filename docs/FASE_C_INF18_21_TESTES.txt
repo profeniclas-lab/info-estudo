@@ -1,0 +1,228 @@
+# INFO-ESTUDO — Fase C · INF-18 a INF-21 | Testes locais
+
+- Node.js executado com `--experimental-default-type=module --test tests/info-*.test.mjs` em uma cópia local completa do aplicativo.
+- Resultado final: **93 testes, 93 aprovados, 0 falhas**. Inclui regressão dos módulos INF-01..17, cursos INF-18..21, simulados, exercícios, backup, filtros globais e renderização de detalhes.
+- Análise estática: **23 arquivos JavaScript/MJS do ZIP passaram em `node --check`**.
+- Auditoria dos dados: 20 aulas, 20 diagnósticos e 80 questões; 7 tipos por módulo; média/média/difícil/difícil por subtópico; 10 CERTO / 10 ERRADO; IDs únicos, comentários por alternativa e gabaritos indexados de forma consistente.
+- Não houve execução em navegador gráfico nem operações reais de Google Drive. Não houve auditoria pedagógica externa independente.
+- O teste inicial identificou questões de associação entre colunas representadas incorretamente e contagens globais obsoletas; ambos foram corrigidos antes da suíte final. Nenhuma verificação foi suprimida.
+
+## Registros do executor Node
+
+- # Subtest: Constantes de identidade são exclusivas de Informática
+- ok 1 - Constantes de identidade são exclusivas de Informática
+- # Subtest: Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+- ok 2 - Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+- # Subtest: Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+- ok 3 - Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+- # Subtest: Validação profunda bloqueia referências cruzadas e aceita texto livre
+- ok 4 - Validação profunda bloqueia referências cruzadas e aceita texto livre
+- # Subtest: Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+- ok 5 - Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+- # Subtest: Catálogo INF: dezessete módulos disponíveis, 8 planejados e nenhum dado PT/ADM carregado
+- ok 6 - Catálogo INF: dezessete módulos disponíveis, 8 planejados e nenhum dado PT/ADM carregado
+- # Subtest: Primeira pintura e botão de tema usam exclusivamente a chave INFO
+- ok 7 - Primeira pintura e botão de tema usam exclusivamente a chave INFO
+- # Subtest: Catálogo publicado: INF-01 a INF-21 completos; INF-22 a INF-25 indisponíveis
+- ok 8 - Catálogo publicado: INF-01 a INF-21 completos; INF-22 a INF-25 indisponíveis
+- # Subtest: Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+- ok 9 - Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+- # Subtest: Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+- ok 10 - Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+- # Subtest: INF é permitido; INFO, Português, Redação e Administração são bloqueados
+- ok 11 - INF é permitido; INFO, Português, Redação e Administração são bloqueados
+- # Subtest: Backups INF registram quantitativos corretos sem alterar a identidade INFO
+- ok 12 - Backups INF registram quantitativos corretos sem alterar a identidade INFO
+- # Subtest: Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+- ok 13 - Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+- # Subtest: Banco preservado sem filtros de origem/subtópico/formato
+- ok 14 - Banco preservado sem filtros de origem/subtópico/formato
+- # Subtest: Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+- ok 15 - Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+- # Subtest: 25 módulos e 125 subtópicos planejados
+- ok 16 - 25 módulos e 125 subtópicos planejados
+- # Subtest: IDs, área e status consistentes; nada publicado como disponível
+- ok 17 - IDs, área e status consistentes; nada publicado como disponível
+- # Subtest: Pré-requisitos acíclicos e existentes
+- ok 18 - Pré-requisitos acíclicos e existentes
+- # Subtest: Cada um dos cinco módulos iniciais possui um cartão por subtópico
+- ok 19 - Cada um dos cinco módulos iniciais possui um cartão por subtópico
+- # Subtest: Perguntas e respostas diagnósticas não repetidas
+- ok 20 - Perguntas e respostas diagnósticas não repetidas
+- # Subtest: Matriz mantém meta matemática: 4 questões por subtópico
+- ok 21 - Matriz mantém meta matemática: 4 questões por subtópico
+- # Subtest: INF-01: cinco aulas compatíveis com campos existentes
+- ok 22 - INF-01: cinco aulas compatíveis com campos existentes
+- # Subtest: INF-01: quatro questões/subtópico, duas médias e duas difíceis
+- ok 23 - INF-01: quatro questões/subtópico, duas médias e duas difíceis
+- # Subtest: INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+- ok 24 - INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+- # Subtest: INF-01: segunda verificação de gabarito contra resolução independente
+- ok 25 - INF-01: segunda verificação de gabarito contra resolução independente
+- # Subtest: Matriz: 25 planejados, vinte e um publicados e os demais indisponíveis
+- ok 26 - Matriz: 25 planejados, vinte e um publicados e os demais indisponíveis
+- # Subtest: Aulas: 20 novas e uma para cada subtópico, com desenvolvimento próprio
+- ok 27 - Aulas: 20 novas e uma para cada subtópico, com desenvolvimento próprio
+- # Subtest: Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro módulos
+- ok 28 - Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro módulos
+- # Subtest: 80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos
+- ok 29 - 80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos
+- # Subtest: Exemplos e desafios inéditos não são duplicados no lote
+- ok 30 - Exemplos e desafios inéditos não são duplicados no lote
+- # Subtest: Conferência interna das 80 respostas em registro editorial separado
+- ok 31 - Conferência interna das 80 respostas em registro editorial separado
+- # Subtest: Geração de exercícios: 16 por módulo, 10 médias e 6 difíceis, 20 vezes
+- ok 32 - Geração de exercícios: 16 por módulo, 10 médias e 6 difíceis, 20 vezes
+- # Subtest: Correção de uma questão e autoavaliação preservam progresso válido
+- ok 33 - Correção de uma questão e autoavaliação preservam progresso válido
+- # Subtest: Simulados integrados: 20 IDs distintos, filtragem por módulo e área
+- ok 34 - Simulados integrados: 20 IDs distintos, filtragem por módulo e área
+- # Subtest: Isolamento: estado e backup INF válidos; PT/ADM recusados
+- ok 35 - Isolamento: estado e backup INF válidos; PT/ADM recusados
+- # Subtest: Tela dos novos módulos mantém aproveitamento no topo e demais indicadores no fim
+- ok 36 - Tela dos novos módulos mantém aproveitamento no topo e demais indicadores no fim
+- # Subtest: Catálogo: 25 módulos previstos, vinte e um publicados; INF-22 permanece indisponível
+- ok 37 - Catálogo: 25 módulos previstos, vinte e um publicados; INF-22 permanece indisponível
+- # Subtest: 20 aulas aprofundadas, uma por subtópico, com campos completos e material único
+- ok 38 - 20 aulas aprofundadas, uma por subtópico, com campos completos e material único
+- # Subtest: 20 diagnósticos explicativos completos, um por subtópico
+- ok 39 - 20 diagnósticos explicativos completos, um por subtópico
+- # Subtest: 80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos
+- ok 40 - 80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos
+- # Subtest: Enunciados, exemplos e desafios únicos e distribuição equilibrada de C/E
+- ok 41 - Enunciados, exemplos e desafios únicos e distribuição equilibrada de C/E
+- # Subtest: 80 registros de fundamentação interna de gabarito correspondem ao objeto publicado
+- ok 42 - 80 registros de fundamentação interna de gabarito correspondem ao objeto publicado
+- # Subtest: 80 sessões em memória: dez médias + seis difíceis sem repetição e sem corromper alternativas
+- ok 43 - 80 sessões em memória: dez médias + seis difíceis sem repetição e sem corromper alternativas
+- # Subtest: Respostas e autoavaliação constam do estado válido para cada módulo
+- ok 44 - Respostas e autoavaliação constam do estado válido para cada módulo
+- # Subtest: Simulados selecionam 20 questões distintas por módulo e corrigem respostas
+- ok 45 - Simulados selecionam 20 questões distintas por módulo e corrigem respostas
+- # Subtest: Banco preserva filtros existentes, não introduz origem nem subtópico/formato
+- ok 46 - Banco preserva filtros existentes, não introduz origem nem subtópico/formato
+- # Subtest: Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados
+- ok 47 - Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados
+- # Subtest: Telas de módulos novos mantêm índice no topo e estatísticas adicionais ao final
+- ok 48 - Telas de módulos novos mantêm índice no topo e estatísticas adicionais ao final
+- # Subtest: Fórmulas: resolução aritmética reproduzível e deslocamentos mistos
+- ok 49 - Fórmulas: resolução aritmética reproduzível e deslocamentos mistos
+- # Subtest: Catálogo: 25 planejados, 21 disponíveis e INF-18 a INF-25 ainda bloqueados
+- ok 50 - Catálogo: 25 planejados, 21 disponíveis e INF-18 a INF-25 ainda bloqueados
+- # Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+- ok 51 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+- # Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+- ok 52 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+- # Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+- ok 53 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+- # Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+- ok 54 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+- # Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+- ok 55 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+- # Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+- ok 56 - Registro editorial completo com 80 gabaritos e índices coerentes
+- # Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+- ok 57 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+- # Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+- ok 58 - Resposta e autoavaliação do exercício preservam os identificadores originais
+- # Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+- ok 59 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+- # Subtest: Banco global tem 260 itens e preserva apenas filtros previamente aprovados
+- ok 60 - Banco global tem 260 itens e preserva apenas filtros previamente aprovados
+- # Subtest: Backup INFO aceita INF-13 e bloqueia registros PT/ADM/INFO antigos
+- ok 61 - Backup INFO aceita INF-13 e bloqueia registros PT/ADM/INFO antigos
+- # Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+- ok 62 - Module-detail preserva aproveitamento acima e informações finais abaixo
+- # Subtest: Conferência de três armadilhas conceituais diretamente nas opções corretas
+- ok 63 - Conferência de três armadilhas conceituais diretamente nas opções corretas
+- # Subtest: Catálogo: 25 planejados, 21 disponíveis e INF-22 a INF-25 bloqueados
+- ok 64 - Catálogo: 25 planejados, 21 disponíveis e INF-22 a INF-25 bloqueados
+- # Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+- ok 65 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+- # Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+- ok 66 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+- # Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+- ok 67 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+- # Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+- ok 68 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+- # Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+- ok 69 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+- # Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+- ok 70 - Registro editorial completo com 80 gabaritos e índices coerentes
+- # Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+- ok 71 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+- # Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+- ok 72 - Resposta e autoavaliação do exercício preservam os identificadores originais
+- # Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+- ok 73 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+- # Subtest: Banco global tem 420 itens e preserva apenas filtros previamente aprovados
+- ok 74 - Banco global tem 420 itens e preserva apenas filtros previamente aprovados
+- # Subtest: Backup INFO aceita INF-17 e bloqueia registros PT/ADM/INFO antigos
+- ok 75 - Backup INFO aceita INF-17 e bloqueia registros PT/ADM/INFO antigos
+- # Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+- ok 76 - Module-detail preserva aproveitamento acima e informações finais abaixo
+- # Subtest: Conferência de três armadilhas conceituais diretamente nas opções corretas do novo lote
+- ok 77 - Conferência de três armadilhas conceituais diretamente nas opções corretas do novo lote
+- # Subtest: Conferência conceitual dirigida: campos de e-mail, conversões e protocolos
+- ok 78 - Conferência conceitual dirigida: campos de e-mail, conversões e protocolos
+- # Subtest: Catálogo: 25 planejados, 21 disponíveis e INF-22 a INF-25 bloqueados
+- ok 79 - Catálogo: 25 planejados, 21 disponíveis e INF-22 a INF-25 bloqueados
+- # Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+- ok 80 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+- # Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+- ok 81 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+- # Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+- ok 82 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+- # Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+- ok 83 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+- # Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+- ok 84 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+- # Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+- ok 85 - Registro editorial completo com 80 gabaritos e índices coerentes
+- # Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+- ok 86 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+- # Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+- ok 87 - Resposta e autoavaliação do exercício preservam os identificadores originais
+- # Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+- ok 88 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+- # Subtest: Banco global tem 420 itens e preserva apenas filtros previamente aprovados
+- ok 89 - Banco global tem 420 itens e preserva apenas filtros previamente aprovados
+- # Subtest: Backup INFO aceita INF-21 e bloqueia registros PT/ADM/INFO antigos
+- ok 90 - Backup INFO aceita INF-21 e bloqueia registros PT/ADM/INFO antigos
+- # Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+- ok 91 - Module-detail preserva aproveitamento acima e informações finais abaixo
+- # Subtest: Quatro gabaritos conceituais independentes por comparação ao conhecimento de referência
+- ok 92 - Quatro gabaritos conceituais independentes por comparação ao conhecimento de referência
+- # Subtest: Associações possuem mapeamento semanticamente conferido e explicações individualizadas
+- ok 93 - Associações possuem mapeamento semanticamente conferido e explicações individualizadas
+- # tests 93
+- # pass 93
+- # fail 0
+- # skipped 0
+- # duration_ms 559.415105
+
+## Arquivos de sintaxe verificados
+
+- `js/data/diagnostics.js`: OK
+- `js/data/informatica/inf-18-diagnostics.js`: OK
+- `js/data/informatica/inf-18-lessons.js`: OK
+- `js/data/informatica/inf-18-questions.js`: OK
+- `js/data/informatica/inf-19-diagnostics.js`: OK
+- `js/data/informatica/inf-19-lessons.js`: OK
+- `js/data/informatica/inf-19-questions.js`: OK
+- `js/data/informatica/inf-20-diagnostics.js`: OK
+- `js/data/informatica/inf-20-lessons.js`: OK
+- `js/data/informatica/inf-20-questions.js`: OK
+- `js/data/informatica/inf-21-diagnostics.js`: OK
+- `js/data/informatica/inf-21-lessons.js`: OK
+- `js/data/informatica/inf-21-questions.js`: OK
+- `js/data/lessons.js`: OK
+- `js/data/modules.js`: OK
+- `js/data/questions.js`: OK
+- `tests/info-fase-b-isolamento.test.mjs`: OK
+- `tests/info-fase-c-integracao.test.mjs`: OK
+- `tests/info-lote-inf02-05.test.mjs`: OK
+- `tests/info-lote-inf06-09.test.mjs`: OK
+- `tests/info-lote-inf10-13.test.mjs`: OK
+- `tests/info-lote-inf14-17.test.mjs`: OK
+- `tests/info-lote-inf18-21.test.mjs`: OK
