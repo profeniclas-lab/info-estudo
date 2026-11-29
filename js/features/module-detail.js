@@ -19,7 +19,16 @@ const stages = [
   { id: 'exercises', title: 'Exercícios de aprendizagem', description: 'Pratique o que aprendeu com correções explicadas.' }
 ];
 
-function achievementMarkup(progress) {
+/** No topo apenas o índice ponderado: demais indicadores ficam em Informações. */
+function achievementSummaryMarkup(progress) {
+  const score = format(progress.earnedWeightedPoints);
+  return `<section class="module-achievement" aria-labelledby="achievementTitle">
+    <h2 id="achievementTitle">Aproveitamento</h2>
+    <p style="margin:8px 0;font-size:clamp(24px,4vw,36px);font-weight:800" aria-label="${score} de 100 pontos">${score} <small style="font-size:.5em;font-weight:500">/ 100 pontos</small></p>
+  </section>`;
+}
+
+function achievementDetailsMarkup(progress) {
   const c = progress.components;
   const sections = [
     {title:'Diagnóstico',keys:['diagnostic'],weight:20},
@@ -43,15 +52,15 @@ function achievementMarkup(progress) {
       </div>
     </div>`;
   }).join('');
-  const done=isModuleCompleted(progress,75);
-  return `<section class="module-achievement" aria-labelledby="achievementTitle">
-    <h2 id="achievementTitle">Aproveitamento do módulo</h2>
+  const done = isModuleCompleted(progress,75);
+  return `<div class="module-achievement" aria-labelledby="achievementDetailsTitle">
+    <h3 id="achievementDetailsTitle">Detalhamento do aproveitamento</h3>
     ${rows}
     <p><strong>Total conquistado: ${format(progress.earnedWeightedPoints)} de 100 pontos</strong>${progress.hasData?'':' · Sem atividades avaliadas'}</p>
     <p>${done?'Meta de 75 pontos atingida. Este módulo sai das pendências do Dashboard, mas permanece acessível.':`Faltam ${format(Math.max(0,75-progress.earnedWeightedPoints))} pontos para a meta de 75. Peso dos critérios com registro: ${format(progress.coveragePercentage)} de 100.`}</p>
-    <p class="page-subtitle">Banco de Questões: seus 20 pontos dependem da taxa de acerto entre questões distintas respondidas no Banco, sem quantidade mínima. Uma única resposta correta pode conceder 20/20 pontos; confira a cobertura e o domínio na seção abaixo.</p>
-    <p class="page-subtitle">Aproveitamento é uma medida ponderada de estudo, não uma prova definitiva de domínio. As etapas pendentes continuam disponíveis em Módulos e no menu lateral.</p>
-  </section>`;
+    <p class="page-subtitle">Banco de Questões: os 20 pontos dependem da taxa de acerto entre questões distintas respondidas no Banco, sem quantidade mínima. Uma resposta correta pode conceder 20/20 pontos; a cobertura é apresentada separadamente.</p>
+    <p class="page-subtitle">Aproveitamento ponderado, cobertura e domínio estimado são indicadores diferentes. As etapas pendentes permanecem disponíveis.</p>
+  </div>`;
 }
 
 function performanceMarkup(state, moduleId) {
@@ -91,8 +100,7 @@ export function renderModuleDetail(mainElement, moduleId, state) {
       <button type="button" class="btn" data-action="modules-back">← Todos os módulos</button>
       <h1 class="page-title" id="pageTitle" style="margin-top:18px">${escapeHtml(module.title)}</h1>
       <p class="page-subtitle">${escapeHtml(module.id)} · ${escapeHtml(AREAS[module.area])} · ${module.subtopics.length} subtópicos</p>
-      ${achievementMarkup(progress)}
-      ${performanceMarkup(state, moduleId)}
+      ${achievementSummaryMarkup(progress)}
       ${stages.map((stage, index) => {
         const available = stage.id === 'diagnostic' && diagnostic;
         const status = available ? (diagnostic.completed ? 'Concluído' : `${diagnostic.answered}/${diagnostic.total} respondidos`) : stage.id === 'exercises' && exercisePool(moduleId).length ? (exercise?.finished ? 'Concluído' : exercise ? `${exercise.answered}/${exercise.total} respondidas` : 'Disponível') : stage.id === 'lesson' && stats ? `${stats.completed}/${stats.total} estudadas` : 'Em preparação';
@@ -107,6 +115,8 @@ export function renderModuleDetail(mainElement, moduleId, state) {
       <section class="module-stage" aria-labelledby="moduleInfoTitle">
         <h2 id="moduleInfoTitle">Informações</h2>
         <dl class="module-info-list"><div><dt>Identificador</dt><dd>${escapeHtml(module.id)}</dd></div><div><dt>Área</dt><dd>${escapeHtml(AREAS[module.area])}</dd></div><div><dt>Subtópicos</dt><dd>${module.subtopics.length}</dd></div><div><dt>Prioridade</dt><dd>${escapeHtml(module.priority)}</dd></div><div><dt>Atividades disponíveis</dt><dd>${[diagnostic ? 'Diagnóstico' : null, stats ? 'Aulas' : null, exercisePool(moduleId).length ? 'Exercícios' : null].filter(Boolean).join(' e ') || 'Nenhuma nesta etapa'}</dd></div><div><dt>Diagnóstico</dt><dd>${diagnostic ? `${diagnostic.answered}/${diagnostic.total} respostas` : 'Em preparação'}</dd></div></dl>
+        ${achievementDetailsMarkup(progress)}
+        ${performanceMarkup(state, moduleId)}
       </section>
     </section>`;
 }

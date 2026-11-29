@@ -10,10 +10,10 @@ const MAX_NODES = 500000;
 const MAX_DEPTH = 64;
 const MAX_ISSUES = 12;
 
-// Um identificador de estudo com prefixo diferente de INFO é incompatível.
+// Os identificadores do conteúdo usam INF (appId permanece info-estudo).
 // SIM-<timestamp> é um identificador interno de tentativa, não uma matéria.
 // Exemplos rejeitados: POR-01, RED-02, ADM-01, DA-17, Q-REAL-POR-01-..., MAT-01.
-const OTHER_ID = /(?:^|[:|/])(?:Q-(?:(?:REAL|AUT|AUTORAL)-)?(?!INFO-)[A-Z]{2,8}-\d+|(?!(?:INFO|SIM)-)[A-Z]{2,8}-\d+)(?=$|[-:|/])/i;
+const OTHER_ID = /(?:^|[:|/])(?:Q-(?:(?:REAL|AUT|AUTORAL)-)?(?!INF-)[A-Z]{2,8}-\d+|(?!(?:INF|SIM)-)[A-Z]{2,8}-\d+)(?=$|[-:|/])/i;
 const OTHER_AREA = /^(?:POR|RED|ADM|AP|DA|MAT|RL|CONST|DCO)$/i;
 const badIdentifier = value => typeof value === 'string' && OTHER_ID.test(value.trim());
 const badArea = value => typeof value === 'string' && OTHER_AREA.test(value.trim());

@@ -13,9 +13,9 @@ const isDate = x => typeof x === 'string' && Number.isFinite(Date.parse(x));
 export function summarizeRecordedActivity(progress) {
   const p = isObject(progress) ? progress : {};
   const modules = new Set();
-  const include = id => {if (typeof id === 'string' && /^INFO-\d+$/.test(id)) modules.add(id);};
-  const fromTopic = id => {const match=/^(INFO-\d+)-\d+$/.exec(String(id));if(match)include(match[1]);};
-  const fromQuestion = id => {const match=/^Q-(?:(?:REAL|AUT|AUTORAL)-)?(INFO-\d+)-/.exec(String(id));if(match)include(match[1]);};
+  const include = id => {if (typeof id === 'string' && /^INF-\d{2}$/.test(id)) modules.add(id);};
+  const fromTopic = id => {const match=/^(INF-\d{2})-\d{3}$/.exec(String(id));if(match)include(match[1]);};
+  const fromQuestion = id => {const match=/^Q-(?:(?:REAL|AUT|AUTORAL)-)?(INF-\d{2})-/.exec(String(id));if(match)include(match[1]);};
   for(const id of Object.keys(isObject(p.modules)?p.modules:{}))include(id);
   for(const [id,diag] of Object.entries(isObject(p.diagnostics)?p.diagnostics:{}))if(Object.keys(isObject(diag?.answers)?diag.answers:{}).length)include(id);
   for(const [id,lesson] of Object.entries(isObject(p.lessons)?p.lessons:{}))if(lesson&&(lesson.completed===true||lesson.rating!==undefined))fromTopic(id);

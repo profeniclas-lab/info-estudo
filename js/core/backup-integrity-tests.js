@@ -9,7 +9,7 @@ const envelope=state=>({format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date(
 export function runBackupIntegrityChecks(storage=window.localStorage){
  const checks=[];const check=(label,pass,details='')=>checks.push({label,pass:!!pass,details});
  try{
-  const state=createInitialState();state.progress.modules['INFO-01']={example:true};const backup=envelope(state);
+  const state=createInitialState();state.progress.modules['INF-01']={example:true};const backup=envelope(state);
   check('Backup de Informática é aceito',validateProgressBackup(backup).valid);
   check('Serialização preserva o progresso',validateProgressBackup(JSON.parse(JSON.stringify(backup))).valid);
   check('Backup ADM é rejeitado',!validateProgressBackup({...backup,format:'adm-estudo-progress-backup',storageKey:'admEstudo.v2.state'}).valid);
@@ -36,7 +36,7 @@ export function runBackupIntegrityChecks(storage=window.localStorage){
     check(name,!validateProgressBackup(envelope(candidate)).valid);
   }
   check('Validação local bloqueia IDs administrativos aninhados',(()=>{const candidate=JSON.parse(JSON.stringify(state));candidate.progress.reviewQueue=[{questionId:'Q-ADM-01-001-01'}];return !validateStateForSaving(candidate);})());
-  check('Texto explicativo que menciona ADM não é bloqueado',(()=>{const candidate=JSON.parse(JSON.stringify(state));candidate.progress.questionHistory['Q-INFO-01-001-01']={note:'Exemplo textual: ADM-01 é um código antigo.'};return inspectProgressIdentity(candidate).ok&&validateProgressBackup(envelope(candidate)).valid;})());
+  check('Texto explicativo que menciona ADM não é bloqueado',(()=>{const candidate=JSON.parse(JSON.stringify(state));candidate.progress.questionHistory['Q-INF-01-001-01']={note:'Exemplo textual: ADM-01 é um código antigo.'};return inspectProgressIdentity(candidate).ok&&validateProgressBackup(envelope(candidate)).valid;})());
   const fake={getItem:k=>k===STORAGE_KEY?JSON.stringify({...state,progress:{...state.progress,reviewQueue:[{moduleId:'ADM-01'}]}}):null};
   check('Inspeção local não altera progresso incompatível',!inspectStoredProgress(fake).ok);
 

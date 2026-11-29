@@ -1,0 +1,162 @@
+Comando: node --experimental-default-type=module --test tests/info-fase-b-isolamento.test.mjs tests/info-fase-c-matriz.test.mjs tests/info-fase-c-integracao.test.mjs
+
+TAP version 13
+# Subtest: Constantes de identidade são exclusivas de Informática
+ok 1 - Constantes de identidade são exclusivas de Informática
+  ---
+  duration_ms: 0.800086
+  type: 'test'
+  ...
+# Subtest: Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+ok 2 - Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+  ---
+  duration_ms: 4.098338
+  type: 'test'
+  ...
+# Subtest: Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+ok 3 - Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+  ---
+  duration_ms: 1.771782
+  type: 'test'
+  ...
+# Subtest: Validação profunda bloqueia referências cruzadas e aceita texto livre
+ok 4 - Validação profunda bloqueia referências cruzadas e aceita texto livre
+  ---
+  duration_ms: 3.008774
+  type: 'test'
+  ...
+# Subtest: Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+ok 5 - Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+  ---
+  duration_ms: 1.185996
+  type: 'test'
+  ...
+# Subtest: Catálogo INF: um módulo completo disponível, 24 planejados e nenhum dado PT/ADM carregado
+ok 6 - Catálogo INF: um módulo completo disponível, 24 planejados e nenhum dado PT/ADM carregado
+  ---
+  duration_ms: 0.755488
+  type: 'test'
+  ...
+# Subtest: Primeira pintura e botão de tema usam exclusivamente a chave INFO
+ok 7 - Primeira pintura e botão de tema usam exclusivamente a chave INFO
+  ---
+  duration_ms: 16.809719
+  type: 'test'
+  ...
+# Subtest: Catálogo publicado: INF-01 completo; INF-02 a INF-25 sem publicação prematura
+ok 8 - Catálogo publicado: INF-01 completo; INF-02 a INF-25 sem publicação prematura
+  ---
+  duration_ms: 3.127787
+  type: 'test'
+  ...
+# Subtest: Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+ok 9 - Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+  ---
+  duration_ms: 0.774356
+  type: 'test'
+  ...
+# Subtest: Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+ok 10 - Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+  ---
+  duration_ms: 8.509879
+  type: 'test'
+  ...
+# Subtest: INF é permitido; INFO, Português, Redação e Administração são bloqueados
+ok 11 - INF é permitido; INFO, Português, Redação e Administração são bloqueados
+  ---
+  duration_ms: 8.050966
+  type: 'test'
+  ...
+# Subtest: Backups INF registram quantitativos corretos sem alterar a identidade INFO
+ok 12 - Backups INF registram quantitativos corretos sem alterar a identidade INFO
+  ---
+  duration_ms: 1.278196
+  type: 'test'
+  ...
+# Subtest: Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+ok 13 - Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+  ---
+  duration_ms: 33.309506
+  type: 'test'
+  ...
+# Subtest: Banco preservado sem filtros de origem/subtópico/formato
+ok 14 - Banco preservado sem filtros de origem/subtópico/formato
+  ---
+  duration_ms: 3.228001
+  type: 'test'
+  ...
+# Subtest: Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+ok 15 - Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+  ---
+  duration_ms: 8.319939
+  type: 'test'
+  ...
+# Subtest: 25 módulos e 125 subtópicos planejados
+ok 16 - 25 módulos e 125 subtópicos planejados
+  ---
+  duration_ms: 2.057064
+  type: 'test'
+  ...
+# Subtest: IDs, área e status consistentes; nada publicado como disponível
+ok 17 - IDs, área e status consistentes; nada publicado como disponível
+  ---
+  duration_ms: 2.198215
+  type: 'test'
+  ...
+# Subtest: Pré-requisitos acíclicos e existentes
+ok 18 - Pré-requisitos acíclicos e existentes
+  ---
+  duration_ms: 0.480202
+  type: 'test'
+  ...
+# Subtest: Cada um dos cinco módulos iniciais possui um cartão por subtópico
+ok 19 - Cada um dos cinco módulos iniciais possui um cartão por subtópico
+  ---
+  duration_ms: 1.570921
+  type: 'test'
+  ...
+# Subtest: Perguntas e respostas diagnósticas não repetidas
+ok 20 - Perguntas e respostas diagnósticas não repetidas
+  ---
+  duration_ms: 0.265568
+  type: 'test'
+  ...
+# Subtest: Matriz mantém meta matemática: 4 questões por subtópico
+ok 21 - Matriz mantém meta matemática: 4 questões por subtópico
+  ---
+  duration_ms: 0.229054
+  type: 'test'
+  ...
+# Subtest: INF-01: cinco aulas compatíveis com campos existentes
+ok 22 - INF-01: cinco aulas compatíveis com campos existentes
+  ---
+  duration_ms: 0.601504
+  type: 'test'
+  ...
+# Subtest: INF-01: quatro questões/subtópico, duas médias e duas difíceis
+ok 23 - INF-01: quatro questões/subtópico, duas médias e duas difíceis
+  ---
+  duration_ms: 0.344447
+  type: 'test'
+  ...
+# Subtest: INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+ok 24 - INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+  ---
+  duration_ms: 1.325873
+  type: 'test'
+  ...
+# Subtest: INF-01: segunda verificação de gabarito contra resolução independente
+ok 25 - INF-01: segunda verificação de gabarito contra resolução independente
+  ---
+  duration_ms: 1.889203
+  type: 'test'
+  ...
+1..25
+# tests 25
+# suites 0
+# pass 25
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 248.615822

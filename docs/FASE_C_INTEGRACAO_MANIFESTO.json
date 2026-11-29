@@ -1,0 +1,105 @@
+{
+  "app": "INFO-ESTUDO",
+  "phase": "C",
+  "lot": "Integração autorizada pós-instalação do conteúdo preliminar",
+  "branch": "nova-arquitetura",
+  "base_commit": "86c68a8b53769da24b94ec51fdab5919f528f40c",
+  "appId": "info-estudo",
+  "pedagogicalPrefix": "INF",
+  "catalog": {
+    "planned": 25,
+    "available": 1,
+    "pending": 24,
+    "activeQuestions": 20
+  },
+  "existing_content_sha_verified": true,
+  "filtersUnchanged": true,
+  "sourceFilterStatus": "ausente; nenhuma alteração autorizada",
+  "browserTest": "pendente, bloqueado pelo ambiente",
+  "files": [
+    {
+      "path": "js/data/modules.js",
+      "action": "substituir",
+      "bytes": 2202,
+      "sha256": "d3574b15db058ffe767dae2d223fb92104837804b0dcdcfb733dc045893ac305"
+    },
+    {
+      "path": "js/data/lessons.js",
+      "action": "substituir",
+      "bytes": 250,
+      "sha256": "da781deec5657362c7568a332e7c215e1bacfe2e91cd6e2954095d1187a3fdc7"
+    },
+    {
+      "path": "js/data/diagnostics.js",
+      "action": "substituir",
+      "bytes": 853,
+      "sha256": "9dc9ab383d1e8b6010af0087de1487f9af22084b20944f7a2cf0f69f95f0057e"
+    },
+    {
+      "path": "js/data/questions.js",
+      "action": "substituir",
+      "bytes": 396,
+      "sha256": "ad3c32d08971158839bca90125e3ed6d0a29d177b220c041a4716b344520c7b8"
+    },
+    {
+      "path": "js/core/progress-identity.js",
+      "action": "substituir",
+      "bytes": 3221,
+      "sha256": "d18dcda9b16800b7c1fd8618a222abf8a0c3a9a53f13e27899ec68df9923ee67"
+    },
+    {
+      "path": "js/core/progress-backup-validator.js",
+      "action": "substituir",
+      "bytes": 6600,
+      "sha256": "498942e591c0b039217d306af8ba5d5b26d13792ae387113864b39ba62312c82"
+    },
+    {
+      "path": "js/features/module-detail.js",
+      "action": "substituir",
+      "bytes": 10564,
+      "sha256": "fb113df239015c6dd4c90b3b874f6441f923650f1e32b8f6d7781aedf5a64ff3"
+    },
+    {
+      "path": "js/core/backup-integrity-tests.js",
+      "action": "substituir",
+      "bytes": 5419,
+      "sha256": "0c4dadf39ebfe17abffde9152677ff9b2226569107f57df3dc221a1491bff292"
+    },
+    {
+      "path": "js/core/persistence-diagnostics.js",
+      "action": "substituir",
+      "bytes": 5901,
+      "sha256": "64beee40e76a67c0d97e71e2bdf38c3fd3c11698d6f9f152e1bc0a8ae95849a3"
+    },
+    {
+      "path": "js/core/storage-roundtrip-tests.js",
+      "action": "substituir",
+      "bytes": 5416,
+      "sha256": "cafeefd7d192d8d9cb93696e54ed02e7e61e47e42ec4eb7ee45d645971862279"
+    },
+    {
+      "path": "tests/info-fase-b-isolamento.test.mjs",
+      "action": "substituir",
+      "bytes": 8303,
+      "sha256": "4bf7d33bfa8e38c29fb615eff728d76a8f75fb2d32330a283b019bfead2c4346"
+    },
+    {
+      "path": "tests/info-fase-c-integracao.test.mjs",
+      "action": "adicionar",
+      "bytes": 7751,
+      "sha256": "c06162b30662dae655c9a4cce0090ee8566a0e0ae85dc1195cb3671dc7db88e3"
+    },
+    {
+      "path": "docs/FASE_C_INTEGRACAO_AUTORIZADA.md",
+      "action": "adicionar",
+      "bytes": 5902,
+      "sha256": "6997fc50ca52699e03044be17d650490587bc6b6ebf23f53f23c42b14c6348ee"
+    },
+    {
+      "path": "docs/FASE_C_TESTES_EXECUTADOS.txt",
+      "action": "adicionar",
+      "bytes": 5464,
+      "sha256": "016f7b8571b56d2fccec98f2fc11f29ffffa017747fa849c269009997d8184a0"
+    }
+  ]
+}

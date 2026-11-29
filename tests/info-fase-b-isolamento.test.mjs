@@ -55,10 +55,10 @@ test('Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM',()=>{
   assert.equal(state.appId,APP_ID);
   assert.deepEqual(state.progress.modules,{});
   storage.assertProtectedUnchanged();
-  state.progress.modules['INFO-01']={percent:75};
+  state.progress.modules['INF-01']={percent:75};
   assert.equal(saveState(state).ok,true);
   storage.assertProtectedUnchanged();
-  assert.equal(inspectStoredProgress(storage).state.progress.modules['INFO-01'].percent,75);
+  assert.equal(inspectStoredProgress(storage).state.progress.modules['INF-01'].percent,75);
   const reset=executeProgressReset({scope:'total',confirmed:true},storage);
   assert.equal(reset.ok,true);
   assert.deepEqual(JSON.parse(storage.getItem(STORAGE_KEY)).progress.modules,{});
@@ -67,8 +67,8 @@ test('Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM',()=>{
 
 test('Backups INFO são válidos; PT e ADM são rejeitados sem escrita',()=>{
   const s=createInitialState();
-  s.progress.modules['INFO-01']={started:true};
-  s.progress.questionHistory['Q-INFO-01-001-01']={attempts:[]};
+  s.progress.modules['INF-01']={started:true};
+  s.progress.questionHistory['Q-INF-01-001-01']={attempts:[]};
   assert.ok(validateStateForSaving(s));
   const result=validateProgressBackup(envelope(s));
   assert.equal(result.valid,true,result.errors.join(' / '));
@@ -87,6 +87,7 @@ test('Backups INFO são válidos; PT e ADM são rejeitados sem escrita',()=>{
 test('Validação profunda bloqueia referências cruzadas e aceita texto livre',()=>{
   const mutations=[
     s=>s.progress.modules['POR-01']={},
+    s=>s.progress.modules['INFO-01']={},
     s=>s.progress.diagnostics['RED-02']={answers:{}},
     s=>s.progress.errors.push({questionId:'Q-REAL-POR-02-001'}),
     s=>s.progress.questionHistory['Q-ADM-01-001-01']={},
@@ -105,7 +106,7 @@ test('Validação profunda bloqueia referências cruzadas e aceita texto livre',
     assert.equal(validateProgressBackup(envelope(s)).valid,false,'Aceitou backup misto');
   }
   const s=createInitialState();
-  s.progress.questionHistory['Q-INFO-01-001-01']={note:'Texto explicativo: ADM-01 e POR-01 são antigos.'};
+  s.progress.questionHistory['Q-INF-01-001-01']={note:'Texto explicativo: ADM-01 e POR-01 são antigos.'};
   assert.equal(inspectProgressIdentity(s).ok,true);
   assert.equal(validateProgressBackup(envelope(s)).valid,true);
 });
@@ -114,26 +115,26 @@ test('Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
   const storage=new TrackedStorage(original);
   globalThis.window={localStorage:storage,addEventListener:()=>{}};
   loadState(); // baseline vazia inicial
-  const s=createInitialState();s.progress.modules['INFO-01']={started:true};
+  const s=createInitialState();s.progress.modules['INF-01']={started:true};
   const content=JSON.stringify(envelope(s));
   const fakeFile={name:'info-estudo-backup.json',size:new TextEncoder().encode(content).length,text:async()=>content};
   const prepared=await prepareProgressRestore(fakeFile);
   assert.equal(prepared.ok,true);
   const result=restoreProgressBackup(prepared,true,storage);
   assert.equal(result.ok,true,result.message);
-  assert.deepEqual(JSON.parse(storage.getItem(STORAGE_KEY)).progress.modules['INFO-01'],{started:true});
+  assert.deepEqual(JSON.parse(storage.getItem(STORAGE_KEY)).progress.modules['INF-01'],{started:true});
   const ptFile={...fakeFile,text:async()=>JSON.stringify({...envelope(s),format:'pt-estudo-progress-backup'})};
   assert.equal((await prepareProgressRestore(ptFile)).ok,false);
   storage.assertProtectedUnchanged();
 });
 
-test('Catálogo e agregadores PT/ADM desativados, preservados nos arquivos antigos',()=>{
+test('Catálogo INF: um módulo completo disponível, 24 planejados e nenhum dado PT/ADM carregado',()=>{
   assert.deepEqual(Object.keys(AREAS),['INFO']);
-  assert.equal(MODULES.length,0);
-  assert.equal(PENDING_MODULES.length,0);
-  assert.equal(QUESTIONS.length,0);
-  assert.equal(Object.keys(LESSONS).length,0);
-  assert.equal(Object.keys(DIAGNOSTICS).length,0);
+  assert.deepEqual(MODULES.map(x=>x.id),['INF-01']);
+  assert.equal(PENDING_MODULES.length,24);
+  assert.equal(QUESTIONS.length,20);
+  assert.equal(Object.keys(LESSONS).length,5);
+  assert.deepEqual(Object.keys(DIAGNOSTICS),['INF-01']);
   assert.deepEqual(validateCatalog(),[]);
 });
 

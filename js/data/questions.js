@@ -1,5 +1,7 @@
-/** INFO-ESTUDO — banco ativo vazio até a implantação dos módulos de Informática.
- * Nenhuma questão herdada de Português ou Administração é importada.
+/** INFO-ESTUDO — questões apenas dos módulos publicados de Informática.
+ * A origem AUTORAL/REAL está identificada em cada item; o Banco atual ainda não filtra origem.
  */
-export const QUESTIONS = [];
-export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);
+import { INF_01_QUESTIONS } from './informatica/inf-01-questions.js';
+
+export const QUESTIONS = Object.freeze([...INF_01_QUESTIONS]);
+export const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);

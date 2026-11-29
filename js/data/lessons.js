@@ -1,5 +1,5 @@
-/** INFO-ESTUDO — aulas ativas (Fase C/D adicionará conteúdo).
- * Os arquivos antigos de Português permanecem preservados e inativos.
- */
-export const LESSONS = Object.freeze({});
+/** INFO-ESTUDO — aulas dos módulos publicados de Informática. */
+import { INF_01_LESSONS } from './informatica/inf-01-lessons.js';
+
+export const LESSONS = Object.freeze({ ...INF_01_LESSONS });
 export const getLesson = id => LESSONS[id] || null;
