@@ -16,5 +16,10 @@ import { INF_11_QUESTIONS } from './informatica/inf-11-questions.js';
 import { INF_12_QUESTIONS } from './informatica/inf-12-questions.js';
 import { INF_13_QUESTIONS } from './informatica/inf-13-questions.js';
 
-export const QUESTIONS = Object.freeze([...INF_01_QUESTIONS, ...INF_02_QUESTIONS, ...INF_03_QUESTIONS, ...INF_04_QUESTIONS, ...INF_05_QUESTIONS, ...INF_06_QUESTIONS, ...INF_07_QUESTIONS, ...INF_08_QUESTIONS, ...INF_09_QUESTIONS, ...INF_10_QUESTIONS, ...INF_11_QUESTIONS, ...INF_12_QUESTIONS, ...INF_13_QUESTIONS]);
+import { INF_14_QUESTIONS } from './informatica/inf-14-questions.js';
+import { INF_15_QUESTIONS } from './informatica/inf-15-questions.js';
+import { INF_16_QUESTIONS } from './informatica/inf-16-questions.js';
+import { INF_17_QUESTIONS } from './informatica/inf-17-questions.js';
+
+export const QUESTIONS = Object.freeze([...INF_01_QUESTIONS, ...INF_02_QUESTIONS, ...INF_03_QUESTIONS, ...INF_04_QUESTIONS, ...INF_05_QUESTIONS, ...INF_06_QUESTIONS, ...INF_07_QUESTIONS, ...INF_08_QUESTIONS, ...INF_09_QUESTIONS, ...INF_10_QUESTIONS, ...INF_11_QUESTIONS, ...INF_12_QUESTIONS, ...INF_13_QUESTIONS, ...INF_14_QUESTIONS, ...INF_15_QUESTIONS, ...INF_16_QUESTIONS, ...INF_17_QUESTIONS]);
 export const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);

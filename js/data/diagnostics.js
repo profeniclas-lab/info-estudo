@@ -16,7 +16,12 @@ import { INF_11_DIAGNOSTICS } from './informatica/inf-11-diagnostics.js';
 import { INF_12_DIAGNOSTICS } from './informatica/inf-12-diagnostics.js';
 import { INF_13_DIAGNOSTICS } from './informatica/inf-13-diagnostics.js';
 
-export const DIAGNOSTICS = Object.freeze({ ...INF_01_DIAGNOSTICS, ...INF_02_DIAGNOSTICS, ...INF_03_DIAGNOSTICS, ...INF_04_DIAGNOSTICS, ...INF_05_DIAGNOSTICS, ...INF_06_DIAGNOSTICS, ...INF_07_DIAGNOSTICS, ...INF_08_DIAGNOSTICS, ...INF_09_DIAGNOSTICS, ...INF_10_DIAGNOSTICS, ...INF_11_DIAGNOSTICS, ...INF_12_DIAGNOSTICS, ...INF_13_DIAGNOSTICS });
+import { INF_14_DIAGNOSTICS } from './informatica/inf-14-diagnostics.js';
+import { INF_15_DIAGNOSTICS } from './informatica/inf-15-diagnostics.js';
+import { INF_16_DIAGNOSTICS } from './informatica/inf-16-diagnostics.js';
+import { INF_17_DIAGNOSTICS } from './informatica/inf-17-diagnostics.js';
+
+export const DIAGNOSTICS = Object.freeze({ ...INF_01_DIAGNOSTICS, ...INF_02_DIAGNOSTICS, ...INF_03_DIAGNOSTICS, ...INF_04_DIAGNOSTICS, ...INF_05_DIAGNOSTICS, ...INF_06_DIAGNOSTICS, ...INF_07_DIAGNOSTICS, ...INF_08_DIAGNOSTICS, ...INF_09_DIAGNOSTICS, ...INF_10_DIAGNOSTICS, ...INF_11_DIAGNOSTICS, ...INF_12_DIAGNOSTICS, ...INF_13_DIAGNOSTICS, ...INF_14_DIAGNOSTICS, ...INF_15_DIAGNOSTICS, ...INF_16_DIAGNOSTICS, ...INF_17_DIAGNOSTICS });
 export function getDiagnosticCards(module) {
   const entries = DIAGNOSTICS[module?.id];
   if (!entries || entries.length !== module.subtopics.length) return null;

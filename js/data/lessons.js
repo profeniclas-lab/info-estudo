@@ -14,5 +14,10 @@ import { INF_11_LESSONS } from './informatica/inf-11-lessons.js';
 import { INF_12_LESSONS } from './informatica/inf-12-lessons.js';
 import { INF_13_LESSONS } from './informatica/inf-13-lessons.js';
 
-export const LESSONS = Object.freeze({ ...INF_01_LESSONS, ...INF_02_LESSONS, ...INF_03_LESSONS, ...INF_04_LESSONS, ...INF_05_LESSONS, ...INF_06_LESSONS, ...INF_07_LESSONS, ...INF_08_LESSONS, ...INF_09_LESSONS, ...INF_10_LESSONS, ...INF_11_LESSONS, ...INF_12_LESSONS, ...INF_13_LESSONS });
+import { INF_14_LESSONS } from './informatica/inf-14-lessons.js';
+import { INF_15_LESSONS } from './informatica/inf-15-lessons.js';
+import { INF_16_LESSONS } from './informatica/inf-16-lessons.js';
+import { INF_17_LESSONS } from './informatica/inf-17-lessons.js';
+
+export const LESSONS = Object.freeze({ ...INF_01_LESSONS, ...INF_02_LESSONS, ...INF_03_LESSONS, ...INF_04_LESSONS, ...INF_05_LESSONS, ...INF_06_LESSONS, ...INF_07_LESSONS, ...INF_08_LESSONS, ...INF_09_LESSONS, ...INF_10_LESSONS, ...INF_11_LESSONS, ...INF_12_LESSONS, ...INF_13_LESSONS, ...INF_14_LESSONS, ...INF_15_LESSONS, ...INF_16_LESSONS, ...INF_17_LESSONS });
 export const getLesson = id => LESSONS[id] || null;

@@ -1,0 +1,169 @@
+{
+  "stage": "Fase C",
+  "lot": "INF-14 a INF-17",
+  "repository": "profeniclas-lab/info-estudo",
+  "branch": "nova-arquitetura",
+  "base_commit": "7234fcb70379527d3907d9361e85284b4ffc65e9",
+  "test_passes": 78,
+  "test_fails": 0,
+  "javascript_syntax_files_checked": 22,
+  "files": [
+    {
+      "path": "LEIA-ME-INSTALACAO.md",
+      "operation": "replace",
+      "bytes": 713,
+      "sha256": "c40d9457da45105d7ef267c3ffdb20f12749e435025b626bb0326407230ebf82"
+    },
+    {
+      "path": "docs/FASE_C_INF14_17_GABARITOS.json",
+      "operation": "add",
+      "bytes": 57659,
+      "sha256": "f071c0f2ced537db217bf4155013e77fbeac5c69f610158934ec8ab01c2ba18e"
+    },
+    {
+      "path": "docs/FASE_C_INF14_17_RELATORIO.md",
+      "operation": "add",
+      "bytes": 5917,
+      "sha256": "f61c4dc548bdf2c16701199aa4dd6d0375590bf414417e1362e7eceb7039dfa7"
+    },
+    {
+      "path": "docs/FASE_C_INF14_17_TESTES.txt",
+      "operation": "add",
+      "bytes": 17225,
+      "sha256": "c5142381bdf4b3f0ba2be0353e58da08e4dff4248363afdc9aa869b960da6cef"
+    },
+    {
+      "path": "js/data/diagnostics.js",
+      "operation": "replace",
+      "bytes": 2362,
+      "sha256": "96d50561fc313d2e262002619b0d9197126cea63e5ec73124fb450e6c8234057"
+    },
+    {
+      "path": "js/data/informatica/inf-14-diagnostics.js",
+      "operation": "add",
+      "bytes": 2323,
+      "sha256": "4d0916652be8523f98b9f51899e855a505ea12b971f9c2a475b362ee71b380d4"
+    },
+    {
+      "path": "js/data/informatica/inf-14-lessons.js",
+      "operation": "add",
+      "bytes": 17310,
+      "sha256": "341282eedd86f8f56e3c42c4f8d188d4a8fde7195022be639183542b1e83a05b"
+    },
+    {
+      "path": "js/data/informatica/inf-14-questions.js",
+      "operation": "add",
+      "bytes": 57545,
+      "sha256": "8a60ea98a655d7daea1629622a98561903aeae5f0c08d969e6ace346e07ae2d6"
+    },
+    {
+      "path": "js/data/informatica/inf-15-diagnostics.js",
+      "operation": "add",
+      "bytes": 2155,
+      "sha256": "be37fefff9d9f9f70554633f8b42d871b58b862a972b025a95f47e95ef8218ef"
+    },
+    {
+      "path": "js/data/informatica/inf-15-lessons.js",
+      "operation": "add",
+      "bytes": 17279,
+      "sha256": "1f28f228f4acc91872ca7f97f24f337cc179bc233d47f1e3cba6bdf902178db6"
+    },
+    {
+      "path": "js/data/informatica/inf-15-questions.js",
+      "operation": "add",
+      "bytes": 58651,
+      "sha256": "f2d1f7dee6963951c3c2c1ee274a015530e343efe94f3921293ed5702b84fd66"
+    },
+    {
+      "path": "js/data/informatica/inf-16-diagnostics.js",
+      "operation": "add",
+      "bytes": 2059,
+      "sha256": "9080d47f41c29587ad5cab4bc0a6617afa3826fabaae0c4b6ddd736a58b23560"
+    },
+    {
+      "path": "js/data/informatica/inf-16-lessons.js",
+      "operation": "add",
+      "bytes": 16822,
+      "sha256": "f2c6e325e5df8524a0cdf52c7c415ffaf26b57aebbfb0b257eb28846170d1191"
+    },
+    {
+      "path": "js/data/informatica/inf-16-questions.js",
+      "operation": "add",
+      "bytes": 56043,
+      "sha256": "f9f61c15a53afb6b34be935780fa0ad33967cd4668fc638538437e249399734d"
+    },
+    {
+      "path": "js/data/informatica/inf-17-diagnostics.js",
+      "operation": "add",
+      "bytes": 2043,
+      "sha256": "5486445687eda3ddef67b6d475a24e556214133e59695ceb428079218000956b"
+    },
+    {
+      "path": "js/data/informatica/inf-17-lessons.js",
+      "operation": "add",
+      "bytes": 16991,
+      "sha256": "ebb5b424ae6dafc29099c130edbeaa176d9a97dcf4cf92ef588c730b60e4cf4f"
+    },
+    {
+      "path": "js/data/informatica/inf-17-questions.js",
+      "operation": "add",
+      "bytes": 57199,
+      "sha256": "1eca3cd0acae98cf759b60909a145879439390e22ba0f56c66ff6efac4636736"
+    },
+    {
+      "path": "js/data/lessons.js",
+      "operation": "replace",
+      "bytes": 1612,
+      "sha256": "da9831ed8d1261f8f3736afdd8751663bc9e43ec09e4c0b89dd13d0203ac3240"
+    },
+    {
+      "path": "js/data/modules.js",
+      "operation": "replace",
+      "bytes": 2362,
+      "sha256": "06b75c83e73f0f914f670daab08dc7c76cf2667dcc27dcbc9fd7f769d92bd0bb"
+    },
+    {
+      "path": "js/data/questions.js",
+      "operation": "replace",
+      "bytes": 1854,
+      "sha256": "bc7cfc00909bd610fdb6f2f7539fc7430f4bc64042fa0332b39add8ba14ad219"
+    },
+    {
+      "path": "tests/info-fase-b-isolamento.test.mjs",
+      "operation": "replace",
+      "bytes": 8591,
+      "sha256": "6259742ce8f13285fef20f2a7dace5c442221c743dfb7a67a92ddd23d0b444ae"
+    },
+    {
+      "path": "tests/info-fase-c-integracao.test.mjs",
+      "operation": "replace",
+      "bytes": 7959,
+      "sha256": "e85deba57d1841aadc258bea9b72d40694611052007de6a091fc090c3dbda1a1"
+    },
+    {
+      "path": "tests/info-lote-inf02-05.test.mjs",
+      "operation": "replace",
+      "bytes": 8347,
+      "sha256": "6b978da52da8e78034f27540207b4b90b2c3678802259810af454d2849a2e51e"
+    },
+    {
+      "path": "tests/info-lote-inf06-09.test.mjs",
+      "operation": "replace",
+      "bytes": 10153,
+      "sha256": "e5fa3cd91503b904341779dc3210dba47cf346a8dee19c7840a612deb58d88d9"
+    },
+    {
+      "path": "tests/info-lote-inf10-13.test.mjs",
+      "operation": "replace",
+      "bytes": 10299,
+      "sha256": "9e60097b4e7087288a4168c668ee8601d1d97d05afa2465e8ec4e20725e4f646"
+    },
+    {
+      "path": "tests/info-lote-inf14-17.test.mjs",
+      "operation": "add",
+      "bytes": 10951,
+      "sha256": "7e72a56893bf5d6482548b0f0b2f1c87a095f54fa5823c18a4cf93aca25e9a7c"
+    }
+  ],
+  "count_including_manifest": 27
+}
