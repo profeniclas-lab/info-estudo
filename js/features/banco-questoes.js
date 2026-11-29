@@ -1,5 +1,5 @@
 /**
- * PT-ESTUDO — Banco de Questões.
+ * INFO-ESTUDO — Banco de Questões.
  * Filtros, alternativas, gabaritos e histórico preservados; nomes de formatos corrigidos.
  */
 import { MODULES, AREAS } from '../data/modules.js';

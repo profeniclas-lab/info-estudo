@@ -1,0 +1,218 @@
+{
+  "fase": "B — Isolamento de identidade, persistência, backup e Google Drive",
+  "base_repository": "profeniclas-lab/info-estudo",
+  "branch": "nova-arquitetura",
+  "base_commit": "5b228f5734a93e5fbd7c93249266d96f81536a34",
+  "source_snapshot": "GitHub Pages deployment artifact associated with base commit",
+  "repository_write_performed": false,
+  "original_pt_repository_modified": false,
+  "delivery_type": "incremental full-file replacements",
+  "changes": [
+    {
+      "path": "README.md",
+      "sha256": "b75fe783d4877849c4e891a829b56192755559407d4137d6095c65053a2d9eab",
+      "bytes": 1927
+    },
+    {
+      "path": "config.js",
+      "sha256": "35f4a28aeec3ecc7269c6e8492d0654566ae16b7754dbb65b6f43aae4282134d",
+      "bytes": 5574
+    },
+    {
+      "path": "docs/FASE_B_ISOLAMENTO.md",
+      "sha256": "050dd86fcfd7d20846b7f0b9b438c05502d7aabd2e5551099bb4372ded94ce68",
+      "bytes": 6191
+    },
+    {
+      "path": "index.html",
+      "sha256": "39e18e5608599934806d9fba3fd3a085f8ecdb31f2d6a24746ca2306c1a78d69",
+      "bytes": 3880
+    },
+    {
+      "path": "js/app.js",
+      "sha256": "a20a30eb42dc7fc2d27f26e6729deaeb46519b686168781bead1862219865c90",
+      "bytes": 19016
+    },
+    {
+      "path": "js/config/google-drive-oauth.js",
+      "sha256": "5406311ecec8dafe0067e9039864eb1c1e07d4f81f5f681ab7a2fbd9819079ca",
+      "bytes": 459
+    },
+    {
+      "path": "js/core/backup-integrity-tests.js",
+      "sha256": "37a4bf4fd539baca2318f0efa4979f1530e6515bd0cec53dc79eeb61ef3c739c",
+      "bytes": 5421
+    },
+    {
+      "path": "js/core/drive-backup-guide.js",
+      "sha256": "0ce6b852a21b829dbb9abc51c7438a4ea9195cd276a6d33249ef304f7730ce0a",
+      "bytes": 1742
+    },
+    {
+      "path": "js/core/google-drive-backup.js",
+      "sha256": "fc2ba5aed7aba62839eda82b0d1cd6cf6bbc56757680cb310b0962e48e575fe9",
+      "bytes": 15674
+    },
+    {
+      "path": "js/core/info-identity.js",
+      "sha256": "56bbd632c19a3230e8a02588bed42742d205e389161bfae733ac1661aec22466",
+      "bytes": 677
+    },
+    {
+      "path": "js/core/integration-report.js",
+      "sha256": "cd9e939c30cf876b39f7f2dc3b2d6f4ba5eed52c0493289c6ac0597659186674",
+      "bytes": 3772
+    },
+    {
+      "path": "js/core/persistence-diagnostics.js",
+      "sha256": "40fb15efd8ee3e6364c3ea13f4de6024648c55c2ebf8c8d23bdc0f04b72ee3bf",
+      "bytes": 5900
+    },
+    {
+      "path": "js/core/progress-backup-validator.js",
+      "sha256": "e0e24fabaa29e55cb820a1a7e5f171d871013f7a00dfd5e039b7d044b154a879",
+      "bytes": 6595
+    },
+    {
+      "path": "js/core/progress-backup.js",
+      "sha256": "abbd247846e080667f929973f39d15e365e135049227682cdac93e9eb4b969fa",
+      "bytes": 1664
+    },
+    {
+      "path": "js/core/progress-identity.js",
+      "sha256": "cd323ba5ebbe3b35ed969641a21d378077ac69e608902aa2462082f549b57210",
+      "bytes": 3226
+    },
+    {
+      "path": "js/core/progress-recovery-guard.js",
+      "sha256": "b3c3306af257797ba5e3a38080184d24335a8190adb3431328eb28c487e40ab2",
+      "bytes": 3176
+    },
+    {
+      "path": "js/core/progress-restore.js",
+      "sha256": "fe2ef99f669ea3e9665734bf9624e422df70db752b3c351be4ab09532ea8de0d",
+      "bytes": 4800
+    },
+    {
+      "path": "js/core/progress.js",
+      "sha256": "926134db35ca1989436aa108a44815caa5aeb9f235d6221568509820deb7dbab",
+      "bytes": 2541
+    },
+    {
+      "path": "js/core/pt-title-sync.js",
+      "sha256": "e37c9567eb83b15780e3e2363d4afac68b312f2d1da65410bbcd6174848ecda0",
+      "bytes": 632
+    },
+    {
+      "path": "js/core/recovery-manager.js",
+      "sha256": "45b068246c2118a8c071005af427bc5710fe47792f85c248e723276c02460922",
+      "bytes": 3581
+    },
+    {
+      "path": "js/core/reset-progress.js",
+      "sha256": "dd8037763ab5c3f18e31871d304cb6b4d9ce5ef54fd026ccf93edddd302217c6",
+      "bytes": 9423
+    },
+    {
+      "path": "js/core/state.js",
+      "sha256": "beca32a1b5bdb1e3769ac224368644fa07967a61417c4496e15ea9dfb00f05f7",
+      "bytes": 1429
+    },
+    {
+      "path": "js/core/storage-roundtrip-tests.js",
+      "sha256": "5f9611481cd7960583bd0c104ba77cbfea527cf7dde6c8c32721b449845d63a9",
+      "bytes": 5419
+    },
+    {
+      "path": "js/core/storage-safety.js",
+      "sha256": "e50a98dad5be66f0dd9a0181a6074a162ebc63bf63d3dfe573da5142530030a9",
+      "bytes": 3964
+    },
+    {
+      "path": "js/core/storage.js",
+      "sha256": "0149226330a3bb2c765879c6066ea02b32867e9f2b3feadaf71a8bbead47f965",
+      "bytes": 2212
+    },
+    {
+      "path": "js/core/theme-toggle.js",
+      "sha256": "66379f6a55a051d44ad81afdc53f6f2dd712b31c7582538d27872ab8020621f3",
+      "bytes": 1783
+    },
+    {
+      "path": "js/data/diagnostics.js",
+      "sha256": "6d5a2ed18b3f55f16db199c6bcb4bbcaaf73f2dc32b8accfc1e1f93568e75c17",
+      "bytes": 690
+    },
+    {
+      "path": "js/data/lessons.js",
+      "sha256": "042863e9bb5fd213fb3e25e98c4758d30cdee6dcafc8ec76069378b96a576da0",
+      "bytes": 237
+    },
+    {
+      "path": "js/data/modules.js",
+      "sha256": "5049663d35f6aa472e7f2e5567c10ae080f98c86139e576b2a872fcc5a651678",
+      "bytes": 1489
+    },
+    {
+      "path": "js/data/questions.js",
+      "sha256": "f7ea91d6b759fcf1c49a2e04263229485f1425bc6b13bc72ce5fa66951c308f2",
+      "bytes": 275
+    },
+    {
+      "path": "js/features/about.js",
+      "sha256": "0f0c0cb3c380752335786ea953e2e90c498336afe2ffe146aa50d58f373aee65",
+      "bytes": 2217
+    },
+    {
+      "path": "js/features/banco-questoes.js",
+      "sha256": "c82b0ae5aa9d6435c2a62d7d46b0fa2f375710650de5e9d0d2594751667a427b",
+      "bytes": 16956
+    },
+    {
+      "path": "js/features/dashboard.js",
+      "sha256": "1521f3f42b078b186c93f70fb9ba3b2d996525bb65df4b9da2144c01f0f3562c",
+      "bytes": 10270
+    },
+    {
+      "path": "js/features/maintenance.js",
+      "sha256": "3cc900697e1c8ad2657e2f38ba85d8fb005dee0f140ed86cfb355a25fdd6b035",
+      "bytes": 5748
+    },
+    {
+      "path": "js/features/modules.js",
+      "sha256": "3c0fba3bd60e74ed9b240ded8c8d3c509c47a61730967e3b2c7af3fa8baad3ff",
+      "bytes": 3122
+    },
+    {
+      "path": "js/features/phase22-audit.js",
+      "sha256": "fcf0139c6fe838b8915de01e5bc6122b77bdbcacc88206d2871111b781c2cfbf",
+      "bytes": 13388
+    },
+    {
+      "path": "js/features/settings.js",
+      "sha256": "aad73c6d327e1ab436f56816aa9ab0c8099ecf49c0c01236fa8e6978a35a37cd",
+      "bytes": 7510
+    },
+    {
+      "path": "js/start-f25-lote04.js",
+      "sha256": "d1a22cef2f5d397d9cba00c2d937959941ec7bb9b5413dfc290e99278c2cddec",
+      "bytes": 180
+    },
+    {
+      "path": "tests/info-fase-b-isolamento.test.mjs",
+      "sha256": "074e9c09d1f1316a8a469d0464ff691e2c8a9eee6f560c594cdd9fe81ed83ec5",
+      "bytes": 8226
+    }
+  ],
+  "automatic_tests": {
+    "info_isolation_tests": "7/7 passed",
+    "active_import_graph_resolved": 72,
+    "active_legacy_imports": 0,
+    "javascript_syntax_checks": 35
+  },
+  "manual_pending": [
+    "Browser end-to-end check after upload",
+    "Google OAuth/Drive real account backup and restore tests"
+  ],
+  "installation": "Unpack and upload only the listed files to the same paths in info-estudo/nova-arquitetura."
+}

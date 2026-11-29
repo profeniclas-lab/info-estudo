@@ -1,4 +1,4 @@
-/** PT-ESTUDO — entrada exclusiva; carrega o motor que define o título e os conteúdos PT na origem.
- * Os arquivos administrativos antigos não entram no banco ativo nem são importados por esta entrada.
+/** INFO-ESTUDO — entrada exclusiva; carrega o motor modular ativo.
+ * A herança pedagógica de Português permanece arquivada e fora do catálogo ativo.
  */
 import './app.js';

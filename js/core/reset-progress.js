@@ -1,4 +1,4 @@
-/** PT-ESTUDO — reinício simples por decisão explícita, sem upload obrigatório.
+/** INFO-ESTUDO — reinício simples por decisão explícita, sem upload obrigatório.
  * Opera sobre a versão mais recente do navegador, nunca sobre snapshot antigo.
  */
 import { STORAGE_KEY } from './storage.js';
@@ -122,14 +122,14 @@ export function installResetUI(main) {
   let report='';const output=card.querySelector('#reset-audit-result');const download=card.querySelector('#reset-audit-download');
   card.querySelector('#reset-audit').addEventListener('click',()=>{
     const r=inspectResetReadOnly();
-    report=['PT-ESTUDO | VERIFICAÇÃO DE REINÍCIO',r.date,
+    report=['INFO-ESTUDO | VERIFICAÇÃO DE REINÍCIO',r.date,
       ...r.checks.map(x=>(x.passed?'OK':'FALHA')+' — '+x.name),'Somente leitura.'].join('\n');
     output.textContent=report;download.disabled=false;
   });
   download.addEventListener('click',()=>{
     if(!report)return;
     const blob=new Blob([report],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=url;a.download='pt-estudo-verificacao-reinicio.txt';document.body.appendChild(a);
+    a.href=url;a.download='info-estudo-verificacao-reinicio.txt';document.body.appendChild(a);
     try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

@@ -1,25 +1,22 @@
 /* ============================================================
-   CONFIGURAÇÃO — App de Administração + Direito Administrativo
+   CONFIGURAÇÃO LEGADA (NÃO CARREGADA) — INFO-ESTUDO
    v1.1 — adiciona blocos para as 4 melhorias pedagógicas
    ============================================================ */
 
 window.APP_CONFIG = {
 
   /* ---------- Identidade visual ---------- */
-  appName: 'ADM-ESTUDO',
-  appSubtitle: 'Administração + Direito Administrativo',
-  appVersion: '1.1',
-  schemaVersion: 2,
+  appName: 'INFO-ESTUDO',
+  appSubtitle: 'Informática para Concursos',
+  appVersion: '2.0.0',
+  schemaVersion: 3,
 
   /* ---------- Persistência ---------- */
-  storageKey: 'admDireitoAdm.state',
+  storageKey: 'infoEstudo.v1.state',
 
   /* ---------- Áreas da matéria ---------- */
   areaLabels: {
-    ADM: 'Administração',
-    AP:  'Administração Pública',
-    DA:  'Direito Administrativo',
-    REV: 'Revisão Integrada'
+    INFO: 'Informática'
   },
 
   /* ---------- Rótulos de prioridade ---------- */
@@ -37,7 +34,7 @@ window.APP_CONFIG = {
   /* ---------- Página "Sobre" ---------- */
   sobre: {
     publicoAlvo: 'Concursos de nível médio (Administrativo / Técnico / Assistente)',
-    baseLegal:   'Programa de Administração + Direito Administrativo',
+    baseLegal:   'Programa de Informática para concursos de nível médio',
     observacoes: 'App offline. Dados salvos neste navegador. Sem servidor, sem IA externa.'
   },
 

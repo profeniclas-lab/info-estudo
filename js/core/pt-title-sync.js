@@ -8,7 +8,7 @@ if (title) {
   const sync = () => {
     if (updating || !title.textContent.includes('ADM-ESTUDO')) return;
     updating = true;
-    title.textContent = title.textContent.replace(/ADM-ESTUDO/g, 'PT-ESTUDO');
+    title.textContent = title.textContent.replace(/ADM-ESTUDO/g, 'INFO-ESTUDO');
     updating = false;
   };
   new MutationObserver(sync).observe(title,{childList:true,subtree:true,characterData:true});

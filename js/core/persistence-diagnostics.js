@@ -1,4 +1,4 @@
-/** PT-ESTUDO — ensaios isolados de persistência; o progresso real é somente lido. */
+/** INFO-ESTUDO — ensaios isolados de persistência; o progresso real é somente lido. */
 import { STORAGE_KEY } from './storage.js';
 import { createInitialState } from './state.js';
 import { inspectStoredProgress, validateStateForSaving } from './storage-safety.js';
@@ -23,7 +23,7 @@ export function runPersistenceDiagnostics(storage = window.localStorage) {
   const checks = [];
   const check = (label, passed, detail = '') => checks.push({ label, passed: !!passed, detail });
   const original = createInitialState();
-  original.progress.modules['POR-01'] = { diagnostic: { answered: 2 } };
+  original.progress.modules['INFO-01'] = { diagnostic: { answered: 2 } };
   const raw = JSON.stringify(original);
   const replacement = JSON.stringify(envelope({ ...original, metadata: { ...original.metadata, updatedAt: new Date().toISOString() } }));
   try {
@@ -74,7 +74,7 @@ export function runPersistenceDiagnostics(storage = window.localStorage) {
   return { ok: checks.every(c => c.passed), readOnlyOnRealStorage: true, checks };
 }
 export function formatPersistenceDiagnostics(report) {
-  return ['DIAGNÓSTICO DE PERSISTÊNCIA — PT-ESTUDO',
+  return ['DIAGNÓSTICO DE PERSISTÊNCIA — INFO-ESTUDO',
     'Testes de escrita somente em armazenamento simulado. Armazenamento real: somente leitura.', '',
     ...report.checks.map(c => `${c.passed ? 'OK' : 'FALHA'} — ${c.label}${c.detail ? ': ' + c.detail : ''}`), '',
     report.ok ? 'Verificações concluídas sem alertas.' : 'Existem falhas: preserve backups e investigue antes de restaurar.',
