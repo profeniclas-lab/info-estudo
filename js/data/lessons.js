@@ -9,5 +9,10 @@ import { INF_07_LESSONS } from './informatica/inf-07-lessons.js';
 import { INF_08_LESSONS } from './informatica/inf-08-lessons.js';
 import { INF_09_LESSONS } from './informatica/inf-09-lessons.js';
 
-export const LESSONS = Object.freeze({ ...INF_01_LESSONS, ...INF_02_LESSONS, ...INF_03_LESSONS, ...INF_04_LESSONS, ...INF_05_LESSONS, ...INF_06_LESSONS, ...INF_07_LESSONS, ...INF_08_LESSONS, ...INF_09_LESSONS });
+import { INF_10_LESSONS } from './informatica/inf-10-lessons.js';
+import { INF_11_LESSONS } from './informatica/inf-11-lessons.js';
+import { INF_12_LESSONS } from './informatica/inf-12-lessons.js';
+import { INF_13_LESSONS } from './informatica/inf-13-lessons.js';
+
+export const LESSONS = Object.freeze({ ...INF_01_LESSONS, ...INF_02_LESSONS, ...INF_03_LESSONS, ...INF_04_LESSONS, ...INF_05_LESSONS, ...INF_06_LESSONS, ...INF_07_LESSONS, ...INF_08_LESSONS, ...INF_09_LESSONS, ...INF_10_LESSONS, ...INF_11_LESSONS, ...INF_12_LESSONS, ...INF_13_LESSONS });
 export const getLesson = id => LESSONS[id] || null;

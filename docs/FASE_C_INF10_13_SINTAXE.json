@@ -1,0 +1,107 @@
+[
+  {
+    "file": "js/data/diagnostics.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-10-diagnostics.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-10-lessons.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-10-questions.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-11-diagnostics.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-11-lessons.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-11-questions.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-12-diagnostics.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-12-lessons.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-12-questions.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-13-diagnostics.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-13-lessons.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/informatica/inf-13-questions.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/lessons.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/modules.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "js/data/questions.js",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "tests/info-fase-b-isolamento.test.mjs",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "tests/info-fase-c-integracao.test.mjs",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "tests/info-lote-inf02-05.test.mjs",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "tests/info-lote-inf06-09.test.mjs",
+    "ok": true,
+    "diagnostic": null
+  },
+  {
+    "file": "tests/info-lote-inf10-13.test.mjs",
+    "ok": true,
+    "diagnostic": null
+  }
+]
