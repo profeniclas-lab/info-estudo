@@ -1,0 +1,28 @@
+# INFO-ESTUDO — testes exclusivos do aplicativo de Informática.
+# Os testes PT herdados permanecem no repositório, mas não integram esta suíte.
+name: INFO-ESTUDO CI
+
+on:
+  push:
+    branches: [nova-arquitetura, main]
+  pull_request:
+    branches: [nova-arquitetura, main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-info:
+    name: Testes de Informática (Node 22)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Executar todas as suítes INFO
+        run: node --test tests/info*.mjs
