@@ -14,15 +14,15 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Aparelhos integrados podem exercer comutação local, roteamento entre redes e associação Wi-Fi, que continuam funções distintas. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Aparelhos integrados podem exercer comutação local, roteamento entre redes e associação Wi-Fi, que continuam funções distintas. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Aparelhos integrados podem exercer comutação local, roteamento entre redes e associação Wi-Fi, que continuam funções distintas.",
+      "Incorreta: Um único aparelho comercial pode combinar comutação, roteamento e Wi-Fi sem tornar essas operações equivalentes; negá-lo confunde integração física com identidade funcional."
     ],
-    "explanation": "CERTO: Aparelhos integrados podem exercer comutação local, roteamento entre redes e associação Wi-Fi, que continuam funções distintas. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: Aparelhos integrados podem exercer comutação local, roteamento entre redes e associação Wi-Fi, que continuam funções distintas. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
     "concept": "Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
-    "trap": "Evite o erro conceitual: Aparelhos integrados podem exercer comutação local, roteamento entre redes e associação Wi-Fi, que continuam funções distintas. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Um único aparelho comercial pode combinar comutação, roteamento e Wi-Fi sem tornar essas operações equivalentes; negá-lo confunde integração física com identidade funcional.",
     "examTip": "As bancas trocam dispositivo e função: roteador entre redes; switch na LAN; AP para Wi-Fi; modem/terminal para o acesso do provedor.",
-    "newExample": "Na unidade de atendimento, o suporte separa problemas de rede local e conexão externa. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: Aparelhos integrados podem exercer comutação local, roteamento entre redes e associação Wi-Fi, que continuam funções distintas.",
-    "challenge": "No tema modem, roteador, switch e ponto de acesso, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "O equipamento da pequena unidade tem portas para computadores, distribui Wi-Fi e encaminha tráfego para outra rede. Embora estejam na mesma caixa, suas funções de comutação, acesso sem fio e roteamento são distintas.",
+    "challenge": "Uma etiqueta comercial diz “roteador Wi-Fi com quatro portas”. Que funções diferentes podem existir nesse aparelho e por que não devem ser definidas apenas pelo seu nome de venda?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -42,17 +42,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Ponto de acesso corresponde a Oferece associação de clientes sem fio, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Cada dispositivo tem função principal distinta, embora equipamentos integrados possam reuni-las. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Roteador corresponde a Interliga redes IP e encaminha tráfego entre elas, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Switch corresponde a Conecta portas e encaminha quadros em LAN típica, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Ponto de acesso corresponde a Oferece associação de clientes sem fio, não à definição designada pela letra B.",
+      "Correta: Cada dispositivo tem função principal distinta, embora equipamentos integrados possam reuni-las.",
+      "Incorreta: Roteador corresponde a Interliga redes IP e encaminha tráfego entre elas, não à definição designada pela letra D.",
+      "Incorreta: Switch corresponde a Conecta portas e encaminha quadros em LAN típica, não à definição designada pela letra A."
     ],
-    "explanation": "Cada dispositivo tem função principal distinta, embora equipamentos integrados possam reuni-las. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Cada dispositivo tem função principal distinta, embora equipamentos integrados possam reuni-las. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
     "concept": "Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
-    "trap": "Evite o erro conceitual: Ponto de acesso corresponde a Oferece associação de clientes sem fio, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Ponto de acesso corresponde a Oferece associação de clientes sem fio, não à definição designada pela letra B.",
     "examTip": "As bancas trocam dispositivo e função: roteador entre redes; switch na LAN; AP para Wi-Fi; modem/terminal para o acesso do provedor.",
-    "newExample": "No setor de cadastro, um equipamento novo precisa de comunicação confiável. Para comparar o problema, o setor emprega a seguinte regra técnica: Cada dispositivo tem função principal distinta, embora equipamentos integrados possam reuni-las.",
-    "challenge": "No tema modem, roteador, switch e ponto de acesso, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “1–C; 2–A; 3–B; 4–D” e apresente uma consequência prática.",
+    "newExample": "No novo prédio, um switch conecta desktops, o ponto de acesso atende tablets, o roteador liga sub-redes e o terminal do provedor faz a interface com o serviço contratado.",
+    "challenge": "Se o Wi-Fi funciona, mas a saída para a rede externa falha, por que é útil reconhecer separadamente os papéis de ponto de acesso, roteador e terminal do provedor?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -72,17 +72,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar III é V, pois Equipamentos combinados são comuns em redes pequenas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: O nome da caixa não substitui análise das funções de rede. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Roteamento encaminha tráfego entre redes IP. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois AP puro oferece acesso sem fio sem precisar realizar funções de roteamento e NAT. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: Equipamentos combinados são comuns em redes pequenas.",
+      "Correta: O nome da caixa não substitui análise das funções de rede.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: Roteamento encaminha tráfego entre redes IP.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: AP puro oferece acesso sem fio sem precisar realizar funções de roteamento e NAT."
     ],
-    "explanation": "Sequência V – F – V. O nome da caixa não substitui análise das funções de rede. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. O nome da caixa não substitui análise das funções de rede. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
     "concept": "Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar III é V, pois Equipamentos combinados são comuns em redes pequenas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: Equipamentos combinados são comuns em redes pequenas.",
     "examTip": "As bancas trocam dispositivo e função: roteador entre redes; switch na LAN; AP para Wi-Fi; modem/terminal para o acesso do provedor.",
-    "newExample": "Na sala de reuniões, usuários relatam problema ao acessar servidor institucional. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. O nome da caixa não substitui análise das funções de rede.",
-    "challenge": "No tema modem, roteador, switch e ponto de acesso, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – F – F” e apresente uma consequência prática.",
+    "newExample": "Uma unidade usa aparelho integrado que oferece Wi-Fi e roteamento entre redes; outra usa ponto de acesso dedicado apenas para associar clientes sem fio. A integração física não torna os serviços equivalentes.",
+    "challenge": "Como avaliar a frase “todo ponto de acesso substitui qualquer roteador” considerando redes que usam AP dedicado sem tradução de endereços?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -102,17 +102,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: O switch oferece comutação local de quadros. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: AP oferece infraestrutura de conexão sem fio. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Roteadores conectam redes ou sub-redes diferentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Switch de camada 2 encaminha quadros locais; roteamento entre sub-redes depende de dispositivo ou função de camada 3. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: O switch oferece comutação local de quadros.",
+      "Incorreta: AP oferece infraestrutura de conexão sem fio.",
+      "Incorreta: Roteadores conectam redes ou sub-redes diferentes.",
+      "Correta: Switch de camada 2 encaminha quadros locais; roteamento entre sub-redes depende de dispositivo ou função de camada 3."
     ],
-    "explanation": "É incorreto atribuir funções de aplicação e gestão documental a um modem. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "É incorreto atribuir funções de aplicação e gestão documental a um modem. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
     "concept": "Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
-    "trap": "Evite o erro conceitual: O switch oferece comutação local de quadros. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O switch oferece comutação local de quadros.",
     "examTip": "As bancas trocam dispositivo e função: roteador entre redes; switch na LAN; AP para Wi-Fi; modem/terminal para o acesso do provedor.",
-    "newExample": "No prédio administrativo, a equipe registra os sintomas antes de acionar a TI. Para decidir o problema, o setor emprega a seguinte regra técnica: É incorreto atribuir funções de aplicação e gestão documental a um modem.",
-    "challenge": "No tema modem, roteador, switch e ponto de acesso, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Switch típico — comunicação entre dispositivos da LAN” e apresente uma consequência prática.",
+    "newExample": "Uma sala dispõe de switch Ethernet convencional para conectar estações da mesma LAN e de roteador para encaminhar pacotes entre redes. O switch comum não assume obrigatoriamente o roteamento de camada 3.",
+    "challenge": "Ao desenhar a rede, qual equívoco pode ocorrer se alguém atribuir a todo switch a função de gateway, sem verificar as capacidades específicas do equipamento?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -130,15 +130,15 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: MAC atua no endereçamento de enlace; IP fornece endereçamento lógico para comunicação e roteamento entre redes. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: MAC atua no endereçamento de enlace; IP fornece endereçamento lógico para comunicação e roteamento entre redes. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: MAC identifica uma interface no contexto de enlace, enquanto IP participa do endereçamento lógico e do roteamento; aceitar que são o mesmo conceito apaga essa distinção.",
+      "Correta: MAC atua no endereçamento de enlace; IP fornece endereçamento lógico para comunicação e roteamento entre redes."
     ],
-    "explanation": "ERRADO: MAC atua no endereçamento de enlace; IP fornece endereçamento lógico para comunicação e roteamento entre redes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: MAC atua no endereçamento de enlace; IP fornece endereçamento lógico para comunicação e roteamento entre redes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
     "concept": "IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
-    "trap": "Evite o erro conceitual: MAC atua no endereçamento de enlace; IP fornece endereçamento lógico para comunicação e roteamento entre redes. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: MAC identifica uma interface no contexto de enlace, enquanto IP participa do endereçamento lógico e do roteamento; aceitar que são o mesmo conceito apaga essa distinção.",
     "examTip": "Separe identificador de enlace (MAC), endereço lógico para redes (IP), limite de sub-rede (prefixo) e saída para outras redes (gateway).",
-    "newExample": "Na unidade de atendimento, o suporte separa problemas de rede local e conexão externa. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: MAC atua no endereçamento de enlace; IP fornece endereçamento lógico para comunicação e roteamento entre redes.",
-    "challenge": "No tema endereço ip, endereço mac e gateway, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Um computador apresenta um endereço IP para comunicação lógica e um endereço MAC de sua interface de rede. Eles cumprem papéis diferentes, ainda que ambos apareçam nos dados de configuração do dispositivo.",
+    "challenge": "Por que registrar apenas o MAC de uma estação não basta, em uma situação comum, para determinar por qual endereço IP ela alcançará um servidor em outra sub-rede?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -158,17 +158,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Atalhos de arquivos não constituem rota IP para destinos externos à sub-rede. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: DNS resolve nomes, mas o cenário de acesso a redes distintas também exige investigar o roteamento e o gateway. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Permissão de impressão não substitui encaminhamento de pacotes a redes diferentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: O gateway fornece caminho para destinos fora da sub-rede local. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Atalhos de arquivos não constituem rota IP para destinos externos à sub-rede.",
+      "Incorreta: DNS resolve nomes, mas o cenário de acesso a redes distintas também exige investigar o roteamento e o gateway.",
+      "Incorreta: Permissão de impressão não substitui encaminhamento de pacotes a redes diferentes.",
+      "Correta: O gateway fornece caminho para destinos fora da sub-rede local."
     ],
-    "explanation": "Acesso local preservado e falha externa tornam gateway e rotas hipóteses relevantes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Acesso local preservado e falha externa tornam gateway e rotas hipóteses relevantes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
     "concept": "IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
-    "trap": "Evite o erro conceitual: Atalhos de arquivos não constituem rota IP para destinos externos à sub-rede. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Atalhos de arquivos não constituem rota IP para destinos externos à sub-rede.",
     "examTip": "Separe identificador de enlace (MAC), endereço lógico para redes (IP), limite de sub-rede (prefixo) e saída para outras redes (gateway).",
-    "newExample": "No setor de cadastro, um equipamento novo precisa de comunicação confiável. Para comparar o problema, o setor emprega a seguinte regra técnica: Acesso local preservado e falha externa tornam gateway e rotas hipóteses relevantes.",
-    "challenge": "No tema endereço ip, endereço mac e gateway, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “A configuração de atalho do Explorador de Arquivos” e apresente uma consequência prática.",
+    "newExample": "A recepção imprime em equipamento da própria rede, mas não abre o sistema de patrimônio de outra sub-rede. A equipe examina gateway e rotas antes de atribuir o problema à impressora ou à placa de rede.",
+    "challenge": "Que evidência diferencia uma falha de acesso a destinos externos da falha de comunicação com dispositivos locais, e qual configuração lógica merece prioridade na investigação?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -188,17 +188,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: A máscara delimita parte de rede do endereço. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: I e III são verdadeiras; IP e MAC têm funções diferentes. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: A saída para outra rede costuma passar por roteador designado. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: MAC é associado ao enlace local e não equivale a IP entre redes. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: A máscara delimita parte de rede do endereço.",
+      "Correta: I e III são verdadeiras; IP e MAC têm funções diferentes.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: A saída para outra rede costuma passar por roteador designado.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: MAC é associado ao enlace local e não equivale a IP entre redes."
     ],
-    "explanation": "I e III são verdadeiras; IP e MAC têm funções diferentes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são verdadeiras; IP e MAC têm funções diferentes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
     "concept": "IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: A máscara delimita parte de rede do endereço. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva I: A máscara delimita parte de rede do endereço.",
     "examTip": "Separe identificador de enlace (MAC), endereço lógico para redes (IP), limite de sub-rede (prefixo) e saída para outras redes (gateway).",
-    "newExample": "Na sala de reuniões, usuários relatam problema ao acessar servidor institucional. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são verdadeiras; IP e MAC têm funções diferentes.",
-    "challenge": "No tema endereço ip, endereço mac e gateway, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas III” e apresente uma consequência prática.",
+    "newExample": "A máscara de sub-rede define quais endereços são tratados como locais; para alcançar uma rede externa, a estação pode usar o gateway configurado. O MAC não substitui o endereçamento IP inter-redes.",
+    "challenge": "Se dois computadores têm endereços IP aparentemente semelhantes, como o prefixo da rede ajuda a determinar se precisam recorrer ao roteador para comunicar-se?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -218,17 +218,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: URL identifica recurso, e switch de acesso não é necessariamente saída roteada entre sub-redes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: IP participa do roteamento e o gateway encaminha tráfego destinado a outras redes. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: DNS resolve nomes e máscara delimita sub-rede, sem funcionar como gateway. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: MAC endereça enlaces locais e DNS resolve nomes; nenhum deles substitui o gateway de outra rede. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: URL identifica recurso, e switch de acesso não é necessariamente saída roteada entre sub-redes.",
+      "Correta: IP participa do roteamento e o gateway encaminha tráfego destinado a outras redes.",
+      "Incorreta: DNS resolve nomes e máscara delimita sub-rede, sem funcionar como gateway.",
+      "Incorreta: MAC endereça enlaces locais e DNS resolve nomes; nenhum deles substitui o gateway de outra rede."
     ],
-    "explanation": "IP e gateway ocupam papéis diferentes: identificação lógica e encaminhamento para outras redes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "IP e gateway ocupam papéis diferentes: identificação lógica e encaminhamento para outras redes. IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
     "concept": "IP participa do endereçamento e roteamento em redes; MAC identifica interface em enlace local; gateway é saída para outras redes.",
-    "trap": "Evite o erro conceitual: URL identifica recurso, e switch de acesso não é necessariamente saída roteada entre sub-redes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: URL identifica recurso, e switch de acesso não é necessariamente saída roteada entre sub-redes.",
     "examTip": "Separe identificador de enlace (MAC), endereço lógico para redes (IP), limite de sub-rede (prefixo) e saída para outras redes (gateway).",
-    "newExample": "No prédio administrativo, a equipe registra os sintomas antes de acionar a TI. Para decidir o problema, o setor emprega a seguinte regra técnica: IP e gateway ocupam papéis diferentes: identificação lógica e encaminhamento para outras redes.",
-    "challenge": "No tema endereço ip, endereço mac e gateway, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “URL; switch de acesso” e apresente uma consequência prática.",
+    "newExample": "Um notebook recebe endereço IP e máscara de rede e utiliza um gateway padrão para alcançar serviços externos ao segmento local. A interface pode ter MAC sem que ele determine sozinho a rota entre redes.",
+    "challenge": "Uma estação conecta-se à rede local, mas não alcança outro campus. Que papel têm o endereço IP e o gateway na explicação desse comportamento?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -246,15 +246,15 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A atribuição de configuração de rede é papel do DHCP; DNS realiza resolução de nomes e registros. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A atribuição de configuração de rede é papel do DHCP; DNS realiza resolução de nomes e registros. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A proposição inverte as funções: DHCP entrega configuração de rede, e DNS auxilia na resolução de nomes; aceitá-la trocaria atribuição de IP por resolução de domínio.",
+      "Correta: A atribuição de configuração de rede é papel do DHCP; DNS realiza resolução de nomes e registros."
     ],
-    "explanation": "ERRADO: A atribuição de configuração de rede é papel do DHCP; DNS realiza resolução de nomes e registros. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: A atribuição de configuração de rede é papel do DHCP; DNS realiza resolução de nomes e registros. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
     "concept": "DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
-    "trap": "Evite o erro conceitual: A atribuição de configuração de rede é papel do DHCP; DNS realiza resolução de nomes e registros. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A proposição inverte as funções: DHCP entrega configuração de rede, e DNS auxilia na resolução de nomes; aceitá-la trocaria atribuição de IP por resolução de domínio.",
     "examTip": "DHCP pode entregar configuração; DNS resolve nomes. Ambos podem coexistir no mesmo aparelho sem serem equivalentes.",
-    "newExample": "Na unidade de atendimento, o suporte separa problemas de rede local e conexão externa. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: A atribuição de configuração de rede é papel do DHCP; DNS realiza resolução de nomes e registros.",
-    "challenge": "No tema dns, dhcp e atribuição de endereços, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Ao iniciar, uma estação recebe IP, máscara e gateway de um serviço DHCP. Depois, quando o usuário informa o nome de um portal, um resolvedor DNS ajuda a obter o endereço correspondente.",
+    "challenge": "Um colega afirma que a falta de DNS impede necessariamente a atribuição automática de IP. Como distinguir as funções e identificar o que pode continuar funcionando?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -274,17 +274,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: HTTP e FTP não correspondem a atribuição de IP e resolução de nomes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A opção troca as funções: DNS não é o serviço usual de concessão de IP. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: DHCP atribui parâmetros de rede e DNS resolve nomes para registros apropriados. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: São protocolos de correio, não as funções solicitadas de rede. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: HTTP e FTP não correspondem a atribuição de IP e resolução de nomes.",
+      "Incorreta: A opção troca as funções: DNS não é o serviço usual de concessão de IP.",
+      "Correta: DHCP atribui parâmetros de rede e DNS resolve nomes para registros apropriados.",
+      "Incorreta: São protocolos de correio, não as funções solicitadas de rede."
     ],
-    "explanation": "A atribuição automática pode usar DHCP, enquanto a consulta de nome pode usar DNS. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A atribuição automática pode usar DHCP, enquanto a consulta de nome pode usar DNS. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
     "concept": "DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
-    "trap": "Evite o erro conceitual: HTTP e FTP não correspondem a atribuição de IP e resolução de nomes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: HTTP e FTP não correspondem a atribuição de IP e resolução de nomes.",
     "examTip": "DHCP pode entregar configuração; DNS resolve nomes. Ambos podem coexistir no mesmo aparelho sem serem equivalentes.",
-    "newExample": "No setor de cadastro, um equipamento novo precisa de comunicação confiável. Para comparar o problema, o setor emprega a seguinte regra técnica: A atribuição automática pode usar DHCP, enquanto a consulta de nome pode usar DNS.",
-    "challenge": "No tema dns, dhcp e atribuição de endereços, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “HTTP; FTP” e apresente uma consequência prática.",
+    "newExample": "No laboratório, o cliente recebe configuração de rede automaticamente por DHCP e consulta DNS para localizar o serviço de biblioteca pelo nome. A disponibilidade de uma função não garante a outra.",
+    "challenge": "Uma estação tem IP válido e abre um serviço pelo endereço numérico, mas não pelo nome. Qual serviço se torna suspeito e por quê?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -304,17 +304,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é F, pois Coexistir fisicamente não elimina distinção entre protocolos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Resolução de nomes é função importante do DNS. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois Conectividade IP e disponibilidade DNS podem divergir. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: DNS e DHCP são serviços distintos e podem falhar de modo independente. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Coexistir fisicamente não elimina distinção entre protocolos.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: Resolução de nomes é função importante do DNS.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: Conectividade IP e disponibilidade DNS podem divergir.",
+      "Correta: DNS e DHCP são serviços distintos e podem falhar de modo independente."
     ],
-    "explanation": "Sequência V – F – V. DNS e DHCP são serviços distintos e podem falhar de modo independente. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. DNS e DHCP são serviços distintos e podem falhar de modo independente. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
     "concept": "DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Coexistir fisicamente não elimina distinção entre protocolos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Coexistir fisicamente não elimina distinção entre protocolos.",
     "examTip": "DHCP pode entregar configuração; DNS resolve nomes. Ambos podem coexistir no mesmo aparelho sem serem equivalentes.",
-    "newExample": "Na sala de reuniões, usuários relatam problema ao acessar servidor institucional. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. DNS e DHCP são serviços distintos e podem falhar de modo independente.",
-    "challenge": "No tema dns, dhcp e atribuição de endereços, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – V – V” e apresente uma consequência prática.",
+    "newExample": "Um computador continua com a configuração de endereço correta, embora não consiga resolver o nome do portal interno. O mesmo equipamento do prédio pode hospedar DHCP e DNS, mas isso não os transforma no mesmo serviço.",
+    "challenge": "Se DHCP e DNS estiverem instalados no mesmo servidor físico, como você demonstraria que uma falha de resolução de nomes pode ocorrer sem anular o IP já atribuído?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -334,17 +334,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: DHCP pode fornecer endereço e parâmetros em redes configuradas para isso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Falha de nomes não demonstra necessariamente rompimento físico ou perda total da LAN. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: DNS é uma hipótese relevante quando o acesso por nome falha. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: O gateway pode orientar pacotes destinados a outras redes. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: DHCP pode fornecer endereço e parâmetros em redes configuradas para isso.",
+      "Correta: Falha de nomes não demonstra necessariamente rompimento físico ou perda total da LAN.",
+      "Incorreta: DNS é uma hipótese relevante quando o acesso por nome falha.",
+      "Incorreta: O gateway pode orientar pacotes destinados a outras redes."
     ],
-    "explanation": "A exceção deduz falha física global a partir de sintoma de DNS. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção deduz falha física global a partir de sintoma de DNS. DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
     "concept": "DNS resolve nomes e fornece registros associados; DHCP pode atribuir IP, máscara, gateway e servidores DNS automaticamente.",
-    "trap": "Evite o erro conceitual: DHCP pode fornecer endereço e parâmetros em redes configuradas para isso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: DHCP pode fornecer endereço e parâmetros em redes configuradas para isso.",
     "examTip": "DHCP pode entregar configuração; DNS resolve nomes. Ambos podem coexistir no mesmo aparelho sem serem equivalentes.",
-    "newExample": "No prédio administrativo, a equipe registra os sintomas antes de acionar a TI. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção deduz falha física global a partir de sintoma de DNS.",
-    "challenge": "No tema dns, dhcp e atribuição de endereços, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “IP obtido automaticamente — verificar concessão DHCP conforme configuração” e apresente uma consequência prática.",
+    "newExample": "Um usuário consegue acessar serviço por IP, mas não por nome. Isso sugere investigar resolução DNS, não concluir que todos os cabos de rede foram rompidos; outras conexões podem seguir funcionando.",
+    "challenge": "O diagnóstico informa DNS indisponível, mas a impressão na LAN permanece normal. Qual parte da afirmação “todos os cabos estão rompidos” é logicamente incompatível com as evidências?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -362,15 +362,15 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: SMTP é usado no envio e transporte de e-mail; IMAP permite acesso e sincronização de mensagens mantidas no servidor. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: SMTP é usado no envio e transporte de e-mail; IMAP permite acesso e sincronização de mensagens mantidas no servidor. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A proposição troca os papéis: SMTP atua no envio/transporte de mensagens, e IMAP no acesso e sincronização da caixa; considerá-la correta inverteria os serviços.",
+      "Correta: SMTP é usado no envio e transporte de e-mail; IMAP permite acesso e sincronização de mensagens mantidas no servidor."
     ],
-    "explanation": "ERRADO: SMTP é usado no envio e transporte de e-mail; IMAP permite acesso e sincronização de mensagens mantidas no servidor. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: SMTP é usado no envio e transporte de e-mail; IMAP permite acesso e sincronização de mensagens mantidas no servidor. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
     "concept": "SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
-    "trap": "Evite o erro conceitual: SMTP é usado no envio e transporte de e-mail; IMAP permite acesso e sincronização de mensagens mantidas no servidor. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A proposição troca os papéis: SMTP atua no envio/transporte de mensagens, e IMAP no acesso e sincronização da caixa; considerá-la correta inverteria os serviços.",
     "examTip": "Questões pedem função: SMTP envia, IMAP acessa/sincroniza, FTP transfere, HTTPS protege HTTP com TLS; segurança depende da configuração real.",
-    "newExample": "Na unidade de atendimento, o suporte separa problemas de rede local e conexão externa. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: SMTP é usado no envio e transporte de e-mail; IMAP permite acesso e sincronização de mensagens mantidas no servidor.",
-    "challenge": "No tema protocolos e serviços: smtp, imap, ftp, https, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Na configuração de correio eletrônico, o cliente usa IMAP para consultar pastas da caixa e SMTP para enviar a mensagem. Trocar seus papéis causa interpretação incorreta do fluxo de e-mail.",
+    "challenge": "Se alguém consegue ler mensagens antigas no cliente, mas falha ao enviar novas, por que é necessário investigar o serviço de envio separadamente do acesso IMAP?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -390,17 +390,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Cada protocolo está ligado a uma função; HTTPS não é sinônimo de serviço de correio nem de FTP. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: IMAP corresponde a Acesso e sincronização de mensagens, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: SMTP corresponde a Envio e transporte de e-mail, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: FTP tradicional corresponde a Transferência de arquivos sem proteção criptográfica nativa, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Cada protocolo está ligado a uma função; HTTPS não é sinônimo de serviço de correio nem de FTP.",
+      "Incorreta: IMAP corresponde a Acesso e sincronização de mensagens, não à definição designada pela letra D.",
+      "Incorreta: SMTP corresponde a Envio e transporte de e-mail, não à definição designada pela letra A.",
+      "Incorreta: FTP tradicional corresponde a Transferência de arquivos sem proteção criptográfica nativa, não à definição designada pela letra B."
     ],
-    "explanation": "Cada protocolo está ligado a uma função; HTTPS não é sinônimo de serviço de correio nem de FTP. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Cada protocolo está ligado a uma função; HTTPS não é sinônimo de serviço de correio nem de FTP. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
     "concept": "SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
-    "trap": "Evite o erro conceitual: IMAP corresponde a Acesso e sincronização de mensagens, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: IMAP corresponde a Acesso e sincronização de mensagens, não à definição designada pela letra D.",
     "examTip": "Questões pedem função: SMTP envia, IMAP acessa/sincroniza, FTP transfere, HTTPS protege HTTP com TLS; segurança depende da configuração real.",
-    "newExample": "No setor de cadastro, um equipamento novo precisa de comunicação confiável. Para comparar o problema, o setor emprega a seguinte regra técnica: Cada protocolo está ligado a uma função; HTTPS não é sinônimo de serviço de correio nem de FTP.",
-    "challenge": "No tema protocolos e serviços: smtp, imap, ftp, https, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “1–C; 2–D; 3–A; 4–B” e apresente uma consequência prática.",
+    "newExample": "Um setor envia avisos por SMTP, acessa mensagens com IMAP, consulta páginas via HTTPS e reconhece que FTP tradicional não fornece criptografia nativa. Os protocolos respondem a necessidades diferentes.",
+    "challenge": "Uma pessoa confunde transferência de arquivos, sincronização de e-mail e navegação protegida. Como associaria cada tarefa ao protocolo correspondente sem assumir que toda comunicação é cifrada?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -420,17 +420,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: A conexão emprega TLS para proteger tráfego HTTP. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O protocolo suporta submissão e transporte de correio. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: I e III são corretas; FTP tradicional não oferece criptografia nativa. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: FTP sem proteção adicional não fornece criptografia nativa. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: A conexão emprega TLS para proteger tráfego HTTP.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O protocolo suporta submissão e transporte de correio.",
+      "Correta: I e III são corretas; FTP tradicional não oferece criptografia nativa.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: FTP sem proteção adicional não fornece criptografia nativa."
     ],
-    "explanation": "I e III são corretas; FTP tradicional não oferece criptografia nativa. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são corretas; FTP tradicional não oferece criptografia nativa. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
     "concept": "SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva III: A conexão emprega TLS para proteger tráfego HTTP. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva III: A conexão emprega TLS para proteger tráfego HTTP.",
     "examTip": "Questões pedem função: SMTP envia, IMAP acessa/sincroniza, FTP transfere, HTTPS protege HTTP com TLS; segurança depende da configuração real.",
-    "newExample": "Na sala de reuniões, usuários relatam problema ao acessar servidor institucional. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são corretas; FTP tradicional não oferece criptografia nativa.",
-    "challenge": "No tema protocolos e serviços: smtp, imap, ftp, https, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas I” e apresente uma consequência prática.",
+    "newExample": "Uma página do órgão utiliza HTTPS com TLS, enquanto o envio de e-mail depende de SMTP. Em contrapartida, uma conexão FTP tradicional não é criptografada apenas por receber esse nome.",
+    "challenge": "Se um edital exigir transferência segura de arquivos, que suposição sobre FTP tradicional seria incorreta e qual propriedade de HTTPS precisa ser analisada separadamente?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -441,7 +441,7 @@ export const INF_17_QUESTIONS = Object.freeze([
     "topic": "Protocolos e serviços: SMTP, IMAP, FTP, HTTPS",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Ao relacionar protocolos, assinale a correspondência INCORRETA:",
+    "stem": "Ao relacionar protocolos às suas funções, as correspondências a seguir são corretas, EXCETO:",
     "options": [
       "SFTP — o mesmo protocolo que FTP tradicional, bastando adicionar prefixo HTTP.",
       "SMTP — envio ou retransmissão de mensagens de correio.",
@@ -450,17 +450,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: SFTP é protocolo distinto associado a SSH; não é FTP com HTTP ou HTTPS. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: SMTP participa do transporte de e-mail. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A sigla indica HTTP transportado sob TLS. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: IMAP permite consultar e organizar mensagens do servidor. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: SFTP é protocolo distinto associado a SSH; não é FTP com HTTP ou HTTPS.",
+      "Incorreta: SMTP participa do transporte de e-mail.",
+      "Incorreta: A sigla indica HTTP transportado sob TLS.",
+      "Incorreta: IMAP permite consultar e organizar mensagens do servidor."
     ],
-    "explanation": "A exceção confunde SFTP com FTP/HTTPS; SFTP tem arquitetura distinta. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção confunde SFTP com FTP/HTTPS; SFTP tem arquitetura distinta. SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
     "concept": "SMTP é usado para envio/transporte de e-mail; IMAP para acesso a mensagens no servidor; FTP transfere arquivos sem criptografia nativa; HTTPS usa HTTP sobre TLS.",
-    "trap": "Evite o erro conceitual: SMTP participa do transporte de e-mail. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: SMTP participa do transporte de e-mail.",
     "examTip": "Questões pedem função: SMTP envia, IMAP acessa/sincroniza, FTP transfere, HTTPS protege HTTP com TLS; segurança depende da configuração real.",
-    "newExample": "No prédio administrativo, a equipe registra os sintomas antes de acionar a TI. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção confunde SFTP com FTP/HTTPS; SFTP tem arquitetura distinta.",
-    "challenge": "No tema protocolos e serviços: smtp, imap, ftp, https, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “SMTP — envio ou retransmissão de mensagens de correio” e apresente uma consequência prática.",
+    "newExample": "Ao escolher tecnologia para mover arquivos, a equipe diferencia FTP tradicional de SFTP, que opera sobre SSH. Acrescentar a sigla HTTP ao nome de um protocolo não transforma seu funcionamento.",
+    "challenge": "Um fornecedor afirma que SFTP é simplesmente FTP com um prefixo de nome diferente. Qual diferença conceitual e de protocolo permite contestar a afirmação?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -478,15 +478,15 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A ausência isolada de resposta ICMP não prova desligamento do destino; é necessário combinar indícios de diferentes serviços. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A ausência isolada de resposta ICMP não prova desligamento do destino; é necessário combinar indícios de diferentes serviços. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: A ausência isolada de resposta ICMP não prova desligamento do destino; é necessário combinar indícios de diferentes serviços.",
+      "Incorreta: Uma regra de filtragem pode bloquear respostas ICMP sem impedir HTTP ou outros serviços; negar a afirmação atribui ao ping capacidade universal de indicar indisponibilidade."
     ],
-    "explanation": "CERTO: A ausência isolada de resposta ICMP não prova desligamento do destino; é necessário combinar indícios de diferentes serviços. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: A ausência isolada de resposta ICMP não prova desligamento do destino; é necessário combinar indícios de diferentes serviços. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
     "concept": "Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
-    "trap": "Evite o erro conceitual: A ausência isolada de resposta ICMP não prova desligamento do destino; é necessário combinar indícios de diferentes serviços. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Uma regra de filtragem pode bloquear respostas ICMP sem impedir HTTP ou outros serviços; negar a afirmação atribui ao ping capacidade universal de indicar indisponibilidade.",
     "examTip": "Diagnostique por escopo: enlace, IP/gateway, DNS, aplicação e autorização; um único teste raramente confirma causa definitiva.",
-    "newExample": "Na unidade de atendimento, o suporte separa problemas de rede local e conexão externa. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: A ausência isolada de resposta ICMP não prova desligamento do destino; é necessário combinar indícios de diferentes serviços.",
-    "challenge": "No tema diagnóstico básico e situações de conectividade, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Um serviço web atende normalmente às requisições, mesmo quando seu administrador bloqueia respostas ICMP a ping. A ausência de resposta ao teste não prova, isoladamente, que o servidor está desligado.",
+    "challenge": "Um computador não responde a ping, mas sua página institucional continua acessível. Que conclusão deve ser evitada e que evidência é mais diretamente ligada ao serviço que se deseja usar?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -506,17 +506,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: O erro de autorização específica não sustenta uma mudança global de resolução de nomes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Acesso negado aponta possível questão de permissões ou serviço específico, não necessariamente queda geral da rede. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O acesso negado exige conferir as permissões válidas, não eliminar o controle de acesso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Outros recursos de rede estão funcionando, e a indisponibilidade da aplicação pode ter causa própria. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: O erro de autorização específica não sustenta uma mudança global de resolução de nomes.",
+      "Correta: Acesso negado aponta possível questão de permissões ou serviço específico, não necessariamente queda geral da rede.",
+      "Incorreta: O acesso negado exige conferir as permissões válidas, não eliminar o controle de acesso.",
+      "Incorreta: Outros recursos de rede estão funcionando, e a indisponibilidade da aplicação pode ter causa própria."
     ],
-    "explanation": "Diagnóstico começa pelo escopo do problema e pelo erro concreto da aplicação. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Diagnóstico começa pelo escopo do problema e pelo erro concreto da aplicação. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
     "concept": "Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
-    "trap": "Evite o erro conceitual: O erro de autorização específica não sustenta uma mudança global de resolução de nomes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O erro de autorização específica não sustenta uma mudança global de resolução de nomes.",
     "examTip": "Diagnostique por escopo: enlace, IP/gateway, DNS, aplicação e autorização; um único teste raramente confirma causa definitiva.",
-    "newExample": "No setor de cadastro, um equipamento novo precisa de comunicação confiável. Para comparar o problema, o setor emprega a seguinte regra técnica: Diagnóstico começa pelo escopo do problema e pelo erro concreto da aplicação.",
-    "challenge": "No tema diagnóstico básico e situações de conectividade, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Alterar imediatamente o endereço DNS de toda a rede institucional” e apresente uma consequência prática.",
+    "newExample": "A servidora consegue acessar outros portais e recebe “acesso negado” apenas no sistema de protocolo. O setor verifica sua conta e as permissões do sistema antes de atribuir o problema ao link de internet.",
+    "challenge": "Que dados você reuniria para distinguir falha de autenticação ou autorização de um problema geral de conectividade, sem tentar contornar permissões do sistema?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -536,17 +536,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Diagnosticar requer combinar indícios; ping sozinho não é prova conclusiva. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois LAN e saída externa são dependências diferentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois Diferenças de escopo orientam o diagnóstico. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois Bloqueios de ICMP podem impedir resposta sem desligar servidor. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Diagnosticar requer combinar indícios; ping sozinho não é prova conclusiva.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: LAN e saída externa são dependências diferentes.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: Diferenças de escopo orientam o diagnóstico.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Bloqueios de ICMP podem impedir resposta sem desligar servidor."
     ],
-    "explanation": "Sequência V – F – V. Diagnosticar requer combinar indícios; ping sozinho não é prova conclusiva. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. Diagnosticar requer combinar indícios; ping sozinho não é prova conclusiva. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
     "concept": "Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar I é V, pois LAN e saída externa são dependências diferentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: LAN e saída externa são dependências diferentes.",
     "examTip": "Diagnostique por escopo: enlace, IP/gateway, DNS, aplicação e autorização; um único teste raramente confirma causa definitiva.",
-    "newExample": "Na sala de reuniões, usuários relatam problema ao acessar servidor institucional. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. Diagnosticar requer combinar indícios; ping sozinho não é prova conclusiva.",
-    "challenge": "No tema diagnóstico básico e situações de conectividade, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “F – F – V” e apresente uma consequência prática.",
+    "newExample": "Uma unidade imprime localmente, mas não acessa portal externo. Em outra situação, só um usuário falha na autenticação, enquanto os colegas conseguem entrar. Comparar a extensão do sintoma orienta o diagnóstico.",
+    "challenge": "Por que saber se a falha ocorre em uma pessoa, em uma sala ou em todos os setores é mais informativo do que declarar indisponibilidade total após um único teste malsucedido?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -566,17 +566,17 @@ export const INF_17_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Evidências permitem diferenciar problema local de incidente abrangente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Mudanças indiscriminadas podem causar novos problemas e violar políticas institucionais. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A comparação ajuda a localizar a dependência afetada. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Políticas e comunicados podem explicar indisponibilidade temporária. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Evidências permitem diferenciar problema local de incidente abrangente.",
+      "Correta: Mudanças indiscriminadas podem causar novos problemas e violar políticas institucionais.",
+      "Incorreta: A comparação ajuda a localizar a dependência afetada.",
+      "Incorreta: Políticas e comunicados podem explicar indisponibilidade temporária."
     ],
-    "explanation": "A exceção é mudar vários componentes críticos sem análise, autorização e registro. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção é mudar vários componentes críticos sem análise, autorização e registro. Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
     "concept": "Um diagnóstico eficiente compara sintomas e testa hipóteses por camadas, sem atribuir toda falha ao provedor de internet.",
-    "trap": "Evite o erro conceitual: Evidências permitem diferenciar problema local de incidente abrangente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Evidências permitem diferenciar problema local de incidente abrangente.",
     "examTip": "Diagnostique por escopo: enlace, IP/gateway, DNS, aplicação e autorização; um único teste raramente confirma causa definitiva.",
-    "newExample": "No prédio administrativo, a equipe registra os sintomas antes de acionar a TI. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção é mudar vários componentes críticos sem análise, autorização e registro.",
-    "challenge": "No tema diagnóstico básico e situações de conectividade, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Registrar mensagem de erro, horário e alcance da falha” e apresente uma consequência prática.",
+    "newExample": "Diante de queda intermitente de um sistema, a equipe registra horários, verifica o alcance da falha e encaminha informações ao suporte. Evita modificar roteador, DNS e firewall ao mesmo tempo sem autorização.",
+    "challenge": "Uma pessoa propõe mudar três configurações críticas simultaneamente para descobrir a causa de uma instabilidade. Por que a prática prejudica a rastreabilidade e qual procedimento institucional é mais seguro?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }

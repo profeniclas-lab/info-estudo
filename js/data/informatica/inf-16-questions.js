@@ -14,15 +14,15 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A conectividade entre dispositivos de uma rede local pode funcionar independentemente do caminho de saída à internet. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A conectividade entre dispositivos de uma rede local pode funcionar independentemente do caminho de saída à internet. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: A conectividade entre dispositivos de uma rede local pode funcionar independentemente do caminho de saída à internet.",
+      "Incorreta: A LAN pode manter serviços internos mesmo sem conexão com redes externas; negar a assertiva confunde disponibilidade de internet com funcionamento da rede local."
     ],
-    "explanation": "CERTO: A conectividade entre dispositivos de uma rede local pode funcionar independentemente do caminho de saída à internet. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: A conectividade entre dispositivos de uma rede local pode funcionar independentemente do caminho de saída à internet. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
     "concept": "LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
-    "trap": "Evite o erro conceitual: A conectividade entre dispositivos de uma rede local pode funcionar independentemente do caminho de saída à internet. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A LAN pode manter serviços internos mesmo sem conexão com redes externas; negar a assertiva confunde disponibilidade de internet com funcionamento da rede local.",
     "examTip": "LAN/WLAN/WAN indicam escopo e meio de conexão; internet é interligação global, não qualquer conexão por Wi-Fi.",
-    "newExample": "No laboratório de informática, os computadores precisam acessar impressora e sistema local. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: A conectividade entre dispositivos de uma rede local pode funcionar independentemente do caminho de saída à internet.",
-    "challenge": "No tema redes lan, wan, wlan e internet, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Durante uma interrupção no link do provedor, os computadores da biblioteca continuam imprimindo em equipamento conectado à rede interna. O serviço local não depende necessariamente da conectividade externa.",
+    "challenge": "Se o portal público estiver inacessível, mas as pastas internas abrirem normalmente, o que essa diferença permite concluir sobre LAN e acesso à internet?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -42,17 +42,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Wi-Fi descreve comunicação de rede sem fio, não garantia de conectividade externa. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A LAN e a conexão à internet são componentes e dependências diferentes. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O acesso a recursos locais demonstra que há conectividade interna. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: WAN descreve interligação de redes amplas, não uma condição de falha. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Wi-Fi descreve comunicação de rede sem fio, não garantia de conectividade externa.",
+      "Correta: A LAN e a conexão à internet são componentes e dependências diferentes.",
+      "Incorreta: O acesso a recursos locais demonstra que há conectividade interna.",
+      "Incorreta: WAN descreve interligação de redes amplas, não uma condição de falha."
     ],
-    "explanation": "Conectividade local e saída para a internet devem ser diagnosticadas separadamente. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Conectividade local e saída para a internet devem ser diagnosticadas separadamente. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
     "concept": "LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
-    "trap": "Evite o erro conceitual: Wi-Fi descreve comunicação de rede sem fio, não garantia de conectividade externa. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Wi-Fi descreve comunicação de rede sem fio, não garantia de conectividade externa.",
     "examTip": "LAN/WLAN/WAN indicam escopo e meio de conexão; internet é interligação global, não qualquer conexão por Wi-Fi.",
-    "newExample": "Na secretaria escolar, notebooks e estações fixas apresentam conexões diferentes. Para comparar o problema, o setor emprega a seguinte regra técnica: Conectividade local e saída para a internet devem ser diagnosticadas separadamente.",
-    "challenge": "No tema redes lan, wan, wlan e internet, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “O Wi-Fi deixa de existir sem acesso à internet” e apresente uma consequência prática.",
+    "newExample": "Um laboratório usa o servidor interno para consultar arquivos mesmo quando o equipamento de borda perde conexão com o provedor. A equipe separa a verificação da rede local da verificação da saída para redes externas.",
+    "challenge": "Como investigar uma falha de acesso a sites sem afirmar que toda a rede da escola está inoperante? Cite um serviço local que ajudaria a delimitar o problema.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -72,17 +72,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é F, pois WAN pode operar em infraestrutura privada ou com controles de acesso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: WLAN, WAN e internet descrevem atributos diferentes; WAN não exige acesso público. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Wireless LAN é uma forma de LAN com transmissão sem fio. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois A internet é composta de redes interconectadas. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: WAN pode operar em infraestrutura privada ou com controles de acesso.",
+      "Correta: WLAN, WAN e internet descrevem atributos diferentes; WAN não exige acesso público.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: Wireless LAN é uma forma de LAN com transmissão sem fio.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: A internet é composta de redes interconectadas."
     ],
-    "explanation": "Sequência V – F – V. WLAN, WAN e internet descrevem atributos diferentes; WAN não exige acesso público. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. WLAN, WAN e internet descrevem atributos diferentes; WAN não exige acesso público. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
     "concept": "LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois WAN pode operar em infraestrutura privada ou com controles de acesso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: WAN pode operar em infraestrutura privada ou com controles de acesso.",
     "examTip": "LAN/WLAN/WAN indicam escopo e meio de conexão; internet é interligação global, não qualquer conexão por Wi-Fi.",
-    "newExample": "Na biblioteca digital, a equipe investiga lentidão e disponibilidade de serviços. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. WLAN, WAN e internet descrevem atributos diferentes; WAN não exige acesso público.",
-    "challenge": "No tema redes lan, wan, wlan e internet, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – V – V” e apresente uma consequência prática.",
+    "newExample": "Uma unidade tem rede sem fio interna para tablets, uma rede institucional entre cidades e acesso à internet. A rede ampla pode ter acesso restrito, e a rede local sem fio continua sendo uma LAN.",
+    "challenge": "Uma rede liga exclusivamente três unidades administrativas por conexão contratada e fechada. Por que seu alcance geográfico não implica que seja uma rede pública?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -102,17 +102,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A associação Wi-Fi pode existir sem saída externa ou sem disponibilidade do serviço remoto. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: É um exemplo frequente de abrangência local. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: O termo identifica uma LAN baseada em tecnologia sem fio. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Redes de longa distância atendem áreas geográficas maiores. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: A associação Wi-Fi pode existir sem saída externa ou sem disponibilidade do serviço remoto.",
+      "Incorreta: É um exemplo frequente de abrangência local.",
+      "Incorreta: O termo identifica uma LAN baseada em tecnologia sem fio.",
+      "Incorreta: Redes de longa distância atendem áreas geográficas maiores."
     ],
-    "explanation": "É incorreto igualar associação Wi-Fi à disponibilidade da internet. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "É incorreto igualar associação Wi-Fi à disponibilidade da internet. LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
     "concept": "LAN conecta dispositivos em área local; WLAN é LAN sem fio; WAN interliga áreas distantes; internet é a rede global de redes.",
-    "trap": "Evite o erro conceitual: É um exemplo frequente de abrangência local. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: É um exemplo frequente de abrangência local.",
     "examTip": "LAN/WLAN/WAN indicam escopo e meio de conexão; internet é interligação global, não qualquer conexão por Wi-Fi.",
-    "newExample": "Num campus remoto, o setor compara infraestrutura interna com serviço externo. Para decidir o problema, o setor emprega a seguinte regra técnica: É incorreto igualar associação Wi-Fi à disponibilidade da internet.",
-    "challenge": "No tema redes lan, wan, wlan e internet, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “LAN pode atender computadores no mesmo prédio” e apresente uma consequência prática.",
+    "newExample": "O notebook mostra que está associado ao Wi-Fi do prédio, mas o site de matrícula permanece fora do ar. A associação à rede sem fio não informa se o DNS, a rota externa ou o serviço de destino funcionam.",
+    "challenge": "Que testes conceituais ajudariam a distinguir estar conectado ao ponto de acesso de conseguir utilizar um serviço externo específico?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -130,15 +130,15 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Cliente e servidor são papéis de comunicação definidos por solicitar ou disponibilizar serviços, não identidades físicas permanentes. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Cliente e servidor são papéis de comunicação definidos por solicitar ou disponibilizar serviços, não identidades físicas permanentes. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Cliente e servidor são papéis de comunicação definidos por solicitar ou disponibilizar serviços, não identidades físicas permanentes.",
+      "Incorreta: Cliente e servidor descrevem papéis no uso de um serviço; negar que a mesma máquina possa exercer ambos transformaria papéis lógicos em categorias físicas fixas."
     ],
-    "explanation": "CERTO: Cliente e servidor são papéis de comunicação definidos por solicitar ou disponibilizar serviços, não identidades físicas permanentes. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: Cliente e servidor são papéis de comunicação definidos por solicitar ou disponibilizar serviços, não identidades físicas permanentes. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
     "concept": "No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
-    "trap": "Evite o erro conceitual: Cliente e servidor são papéis de comunicação definidos por solicitar ou disponibilizar serviços, não identidades físicas permanentes. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Cliente e servidor descrevem papéis no uso de um serviço; negar que a mesma máquina possa exercer ambos transformaria papéis lógicos em categorias físicas fixas.",
     "examTip": "Cliente é papel na comunicação, não necessariamente tipo físico; P2P permite papéis distribuídos e cliente-servidor reúne serviços em componentes definidos.",
-    "newExample": "No laboratório de informática, os computadores precisam acessar impressora e sistema local. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: Cliente e servidor são papéis de comunicação definidos por solicitar ou disponibilizar serviços, não identidades físicas permanentes.",
-    "challenge": "No tema modelos cliente-servidor e ponto a ponto, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Uma estação solicita arquivo a um servidor central e, em outro momento, disponibiliza uma pasta autorizada a outro computador. O papel cliente ou servidor depende da operação analisada, não do nome da máquina.",
+    "challenge": "Em uma rede pequena, por que chamar uma estação de “cliente” não prova que ela seja incapaz de oferecer algum recurso autorizado?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -158,17 +158,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Cliente corresponde a Solicita serviço ou recurso, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Os papéis e a arquitetura descrevem relações de prestação e consumo de serviços. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Ponto a ponto corresponde a Permite participantes oferecerem recursos diretamente, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Servidor corresponde a Disponibiliza serviço a solicitantes, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Cliente corresponde a Solicita serviço ou recurso, não à definição designada pela letra A.",
+      "Correta: Os papéis e a arquitetura descrevem relações de prestação e consumo de serviços.",
+      "Incorreta: Ponto a ponto corresponde a Permite participantes oferecerem recursos diretamente, não à definição designada pela letra B.",
+      "Incorreta: Servidor corresponde a Disponibiliza serviço a solicitantes, não à definição designada pela letra D."
     ],
-    "explanation": "Os papéis e a arquitetura descrevem relações de prestação e consumo de serviços. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Os papéis e a arquitetura descrevem relações de prestação e consumo de serviços. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
     "concept": "No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
-    "trap": "Evite o erro conceitual: Cliente corresponde a Solicita serviço ou recurso, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Cliente corresponde a Solicita serviço ou recurso, não à definição designada pela letra A.",
     "examTip": "Cliente é papel na comunicação, não necessariamente tipo físico; P2P permite papéis distribuídos e cliente-servidor reúne serviços em componentes definidos.",
-    "newExample": "Na secretaria escolar, notebooks e estações fixas apresentam conexões diferentes. Para comparar o problema, o setor emprega a seguinte regra técnica: Os papéis e a arquitetura descrevem relações de prestação e consumo de serviços.",
-    "challenge": "No tema modelos cliente-servidor e ponto a ponto, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “1–A; 2–C; 3–D; 4–B” e apresente uma consequência prática.",
+    "newExample": "No atendimento interno, um programa solicita documentos ao servidor; outro aplicativo central recebe os pedidos. Em uma troca direta de arquivos entre participantes, a organização se aproxima do modelo ponto a ponto.",
+    "challenge": "Uma equipe pretende compartilhar arquivos sem servidor central e outra quer autenticação uniforme em serviço único. Que características dos modelos P2P e cliente-servidor interessam a cada caso?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -188,17 +188,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: No P2P, os participantes podem atuar como fornecedores e consumidores. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O serviço central é característico de arquitetura cliente-servidor. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Disponibilidade do serviço e conectividade local não são idênticas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: I e III são corretas; P2P admite compartilhamento direto. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: No P2P, os participantes podem atuar como fornecedores e consumidores.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O serviço central é característico de arquitetura cliente-servidor.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Disponibilidade do serviço e conectividade local não são idênticas.",
+      "Correta: I e III são corretas; P2P admite compartilhamento direto."
     ],
-    "explanation": "I e III são corretas; P2P admite compartilhamento direto. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são corretas; P2P admite compartilhamento direto. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
     "concept": "No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva II: No P2P, os participantes podem atuar como fornecedores e consumidores. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva II: No P2P, os participantes podem atuar como fornecedores e consumidores.",
     "examTip": "Cliente é papel na comunicação, não necessariamente tipo físico; P2P permite papéis distribuídos e cliente-servidor reúne serviços em componentes definidos.",
-    "newExample": "Na biblioteca digital, a equipe investiga lentidão e disponibilidade de serviços. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são corretas; P2P admite compartilhamento direto.",
-    "challenge": "No tema modelos cliente-servidor e ponto a ponto, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “I, II e III” e apresente uma consequência prática.",
+    "newExample": "Um sistema de protocolo roda em servidor central acessado por dezenas de estações. Se o serviço desse servidor falhar, as impressoras locais podem continuar funcionando, embora o sistema de protocolo fique indisponível.",
+    "challenge": "Um serviço central parou, mas a rede física continua ativa. Explique por que a falha do serviço não prova a perda de comunicação entre todos os computadores.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -218,17 +218,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: O papel de cliente depende da operação solicitada. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Servir recursos a clientes é função típica de servidor. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Um equipamento pode desempenhar diferentes papéis conforme o aplicativo e a operação. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Os pares podem oferecer e consumir recursos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: O papel de cliente depende da operação solicitada.",
+      "Incorreta: Servir recursos a clientes é função típica de servidor.",
+      "Correta: Um equipamento pode desempenhar diferentes papéis conforme o aplicativo e a operação.",
+      "Incorreta: Os pares podem oferecer e consumir recursos."
     ],
-    "explanation": "A exceção fixa papel de cliente à máquina de forma absoluta, o que não é correto. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção fixa papel de cliente à máquina de forma absoluta, o que não é correto. No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
     "concept": "No modelo cliente-servidor, clientes requisitam serviços centralizados; ponto a ponto admite compartilhamento direto entre participantes.",
-    "trap": "Evite o erro conceitual: O papel de cliente depende da operação solicitada. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O papel de cliente depende da operação solicitada.",
     "examTip": "Cliente é papel na comunicação, não necessariamente tipo físico; P2P permite papéis distribuídos e cliente-servidor reúne serviços em componentes definidos.",
-    "newExample": "Num campus remoto, o setor compara infraestrutura interna com serviço externo. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção fixa papel de cliente à máquina de forma absoluta, o que não é correto.",
-    "challenge": "No tema modelos cliente-servidor e ponto a ponto, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Cliente pode ser aplicativo que solicita uma página” e apresente uma consequência prática.",
+    "newExample": "Um computador solicita relatórios a um servidor e também disponibiliza uma impressora compartilhada para a equipe. A mesma máquina alterna papéis de acordo com a aplicação usada.",
+    "challenge": "Se uma estação de trabalho disponibilizar uma pasta com permissão de leitura, como isso afeta a afirmação de que clientes nunca oferecem serviços?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -246,15 +246,15 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A autenticação controla acesso; obstáculos e interferências continuam afetando a propagação de rádio. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A autenticação controla acesso; obstáculos e interferências continuam afetando a propagação de rádio. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Senha de acesso não elimina atenuação do sinal por paredes nem interferência de rádio; aceitar a afirmação confunde segurança da associação com propriedades físicas do meio.",
+      "Correta: A autenticação controla acesso; obstáculos e interferências continuam afetando a propagação de rádio."
     ],
-    "explanation": "ERRADO: A autenticação controla acesso; obstáculos e interferências continuam afetando a propagação de rádio. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: A autenticação controla acesso; obstáculos e interferências continuam afetando a propagação de rádio. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
     "concept": "Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
-    "trap": "Evite o erro conceitual: A autenticação controla acesso; obstáculos e interferências continuam afetando a propagação de rádio. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Senha de acesso não elimina atenuação do sinal por paredes nem interferência de rádio; aceitar a afirmação confunde segurança da associação com propriedades físicas do meio.",
     "examTip": "Uma rede Wi-Fi pode estar conectada e lenta por interferências; comunicação cabeada e sem fio diferem no meio e no comportamento físico.",
-    "newExample": "No laboratório de informática, os computadores precisam acessar impressora e sistema local. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: A autenticação controla acesso; obstáculos e interferências continuam afetando a propagação de rádio.",
-    "challenge": "No tema transmissão cabeada e wi-fi, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Em uma sala separada por paredes espessas, os dispositivos conseguem autenticar-se na rede Wi-Fi, mas a intensidade do sinal diminui. Senha e criptografia não eliminam obstáculos físicos.",
+    "challenge": "Uma rede apresenta boa autenticação e cobertura irregular entre salas. Por que trocar a senha não seria, por si só, uma resposta ao problema de propagação do sinal?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -274,17 +274,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A opção inverte os meios de transmissão e atribui cabo obrigatório à conexão Wi-Fi. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Ethernet também pode usar par trançado, e Wi-Fi emprega radiofrequência em vez de coaxial até o cliente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A primeira parte descreve outro meio e Wi-Fi não exige cabo até cada cliente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: O Ethernet cabeado pode usar pares metálicos e Wi-Fi utiliza sinais de rádio. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A opção inverte os meios de transmissão e atribui cabo obrigatório à conexão Wi-Fi.",
+      "Incorreta: Ethernet também pode usar par trançado, e Wi-Fi emprega radiofrequência em vez de coaxial até o cliente.",
+      "Incorreta: A primeira parte descreve outro meio e Wi-Fi não exige cabo até cada cliente.",
+      "Correta: O Ethernet cabeado pode usar pares metálicos e Wi-Fi utiliza sinais de rádio."
     ],
-    "explanation": "Cabeamento e transmissão sem fio diferem no meio físico usado para transportar sinais. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Cabeamento e transmissão sem fio diferem no meio físico usado para transportar sinais. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
     "concept": "Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
-    "trap": "Evite o erro conceitual: A opção inverte os meios de transmissão e atribui cabo obrigatório à conexão Wi-Fi. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A opção inverte os meios de transmissão e atribui cabo obrigatório à conexão Wi-Fi.",
     "examTip": "Uma rede Wi-Fi pode estar conectada e lenta por interferências; comunicação cabeada e sem fio diferem no meio e no comportamento físico.",
-    "newExample": "Na secretaria escolar, notebooks e estações fixas apresentam conexões diferentes. Para comparar o problema, o setor emprega a seguinte regra técnica: Cabeamento e transmissão sem fio diferem no meio físico usado para transportar sinais.",
-    "challenge": "No tema transmissão cabeada e wi-fi, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “ondas de rádio; par trançado exclusivo” e apresente uma consequência prática.",
+    "newExample": "A secretaria usa cabeamento de par trançado para conectar desktops ao switch e ondas de rádio para dar acesso aos notebooks por Wi-Fi. São meios de transmissão diferentes que podem coexistir na mesma rede.",
+    "challenge": "Em uma mudança de sala, que diferenças de meio físico e de interferência você consideraria ao decidir entre conectar uma estação por cabo ou por Wi-Fi?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -304,17 +304,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar III é V, pois A integridade física do enlace influencia seu funcionamento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A qualidade dos enlaces depende do meio e da instalação, tanto no cabo quanto no rádio. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Obstáculos e propagação influenciam a recepção de rádio. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois Rádio pode sofrer interferência e disputa de canal. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: A integridade física do enlace influencia seu funcionamento.",
+      "Correta: A qualidade dos enlaces depende do meio e da instalação, tanto no cabo quanto no rádio.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: Obstáculos e propagação influenciam a recepção de rádio.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Rádio pode sofrer interferência e disputa de canal."
     ],
-    "explanation": "Sequência V – F – V. A qualidade dos enlaces depende do meio e da instalação, tanto no cabo quanto no rádio. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. A qualidade dos enlaces depende do meio e da instalação, tanto no cabo quanto no rádio. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
     "concept": "Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar III é V, pois A integridade física do enlace influencia seu funcionamento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: A integridade física do enlace influencia seu funcionamento.",
     "examTip": "Uma rede Wi-Fi pode estar conectada e lenta por interferências; comunicação cabeada e sem fio diferem no meio e no comportamento físico.",
-    "newExample": "Na biblioteca digital, a equipe investiga lentidão e disponibilidade de serviços. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. A qualidade dos enlaces depende do meio e da instalação, tanto no cabo quanto no rádio.",
-    "challenge": "No tema transmissão cabeada e wi-fi, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – F – F” e apresente uma consequência prática.",
+    "newExample": "Uma mesa perto do roteador mantém Wi-Fi estável, enquanto outra, atrás de divisória, perde sinal; em paralelo, um cabo danificado prejudica uma estação conectada por Ethernet.",
+    "challenge": "Por que a comparação entre sinal fraco e conector com mau contato ajuda a evitar a conclusão de que toda lentidão decorre do provedor de internet?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -334,17 +334,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Criptografia protege dados; não impede fenômenos de rádio como interferência. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A conectividade por cabo é uma opção frequente para estações fixas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Distância e obstáculos podem modificar as condições do enlace. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: O tráfego real depende de condições de rádio e outros fatores. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Criptografia protege dados; não impede fenômenos de rádio como interferência.",
+      "Incorreta: A conectividade por cabo é uma opção frequente para estações fixas.",
+      "Incorreta: Distância e obstáculos podem modificar as condições do enlace.",
+      "Incorreta: O tráfego real depende de condições de rádio e outros fatores."
     ],
-    "explanation": "A exceção confunde propriedade de segurança da informação com qualidade física do sinal. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção confunde propriedade de segurança da informação com qualidade física do sinal. Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
     "concept": "Cabos e rádio transportam dados por meios diferentes; desempenho depende de ambiente, tecnologia, distância e equipamentos.",
-    "trap": "Evite o erro conceitual: A conectividade por cabo é uma opção frequente para estações fixas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A conectividade por cabo é uma opção frequente para estações fixas.",
     "examTip": "Uma rede Wi-Fi pode estar conectada e lenta por interferências; comunicação cabeada e sem fio diferem no meio e no comportamento físico.",
-    "newExample": "Num campus remoto, o setor compara infraestrutura interna com serviço externo. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção confunde propriedade de segurança da informação com qualidade física do sinal.",
-    "challenge": "No tema transmissão cabeada e wi-fi, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Um equipamento fixo pode usar conexão Ethernet cabeada” e apresente uma consequência prática.",
+    "newExample": "Um departamento ativa proteção da rede sem fio, mas continua sofrendo interferência em ambiente com muitos equipamentos eletrônicos. A criptografia protege a comunicação, não a propagação do rádio.",
+    "challenge": "Que problemas uma configuração criptográfica adequada pode reduzir e quais aspectos físicos do enlace ainda precisam de avaliação separada?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -362,15 +362,15 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Oito bits formam um byte; o teto nominal básico de 80 megabits por segundo é cerca de 10 megabytes por segundo, sem considerar sobrecarga. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Oito bits formam um byte; o teto nominal básico de 80 megabits por segundo é cerca de 10 megabytes por segundo, sem considerar sobrecarga. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Um byte equivale a oito bits; aceitar a equivalência de 80 Mb/s com 80 MB/s multiplicaria a taxa em bytes por oito e invalidaria estimativas de transferência.",
+      "Correta: Oito bits formam um byte; o teto nominal básico de 80 megabits por segundo é cerca de 10 megabytes por segundo, sem considerar sobrecarga."
     ],
-    "explanation": "ERRADO: Oito bits formam um byte; o teto nominal básico de 80 megabits por segundo é cerca de 10 megabytes por segundo, sem considerar sobrecarga. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: Oito bits formam um byte; o teto nominal básico de 80 megabits por segundo é cerca de 10 megabytes por segundo, sem considerar sobrecarga. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
     "concept": "Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
-    "trap": "Evite o erro conceitual: Oito bits formam um byte; o teto nominal básico de 80 megabits por segundo é cerca de 10 megabytes por segundo, sem considerar sobrecarga. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Um byte equivale a oito bits; aceitar a equivalência de 80 Mb/s com 80 MB/s multiplicaria a taxa em bytes por oito e invalidaria estimativas de transferência.",
     "examTip": "Questões costumam cobrar 8 bits por byte e diferenciação entre taxa, latência, perda e instabilidade; declare as unidades usadas.",
-    "newExample": "No laboratório de informática, os computadores precisam acessar impressora e sistema local. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: Oito bits formam um byte; o teto nominal básico de 80 megabits por segundo é cerca de 10 megabytes por segundo, sem considerar sobrecarga.",
-    "challenge": "No tema taxas de transferência, latência e estabilidade, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Ao receber oferta de 80 megabits por segundo, o setor confere a unidade antes de comparar com o tamanho de arquivos em megabytes. O valor teórico equivale a 10 megabytes por segundo, antes das sobrecargas.",
+    "challenge": "Um arquivo tem 100 MB e a conexão nominal é 80 Mb/s. Qual é o menor tempo teórico para transmitir o arquivo, ignorando overhead, e por que não pode ser calculado usando 80 MB/s?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -390,17 +390,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A divisão de 40 megabits por 8 bits por byte resulta em 5 megabytes por segundo. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A resposta confunde megabits e megabytes, omitindo divisão por oito. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: O valor não corresponde à relação de oito bits para cada byte. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A multiplicação por oito é inversa à conversão pedida, que vai de bits a bytes. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: A divisão de 40 megabits por 8 bits por byte resulta em 5 megabytes por segundo.",
+      "Incorreta: A resposta confunde megabits e megabytes, omitindo divisão por oito.",
+      "Incorreta: O valor não corresponde à relação de oito bits para cada byte.",
+      "Incorreta: A multiplicação por oito é inversa à conversão pedida, que vai de bits a bytes."
     ],
-    "explanation": "40 ÷ 8 = 5 MB/s é o teto nominal básico, não a taxa real garantida. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "40 ÷ 8 = 5 MB/s é o teto nominal básico, não a taxa real garantida. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
     "concept": "Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
-    "trap": "Evite o erro conceitual: A resposta confunde megabits e megabytes, omitindo divisão por oito. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A resposta confunde megabits e megabytes, omitindo divisão por oito.",
     "examTip": "Questões costumam cobrar 8 bits por byte e diferenciação entre taxa, latência, perda e instabilidade; declare as unidades usadas.",
-    "newExample": "Na secretaria escolar, notebooks e estações fixas apresentam conexões diferentes. Para comparar o problema, o setor emprega a seguinte regra técnica: 40 ÷ 8 = 5 MB/s é o teto nominal básico, não a taxa real garantida.",
-    "challenge": "No tema taxas de transferência, latência e estabilidade, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “40 MB/s” e apresente uma consequência prática.",
+    "newExample": "Na estimativa para transferir arquivos de um setor, 40 Mb/s são divididos por oito, resultando em 5 MB/s antes das perdas e da sobrecarga dos protocolos.",
+    "challenge": "Se um arquivo de 50 MB for transmitido numa taxa constante de 40 Mb/s sem overhead, qual duração teórica você esperaria e o que pode torná-la maior na prática?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -420,17 +420,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Variação de atraso e perdas podem comprometer comunicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O tempo de resposta é medida distinta de volume transferido. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: I e III são verdadeiras; perda de pacotes pode comprometer serviços. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Perdas podem prejudicar chamadas e outros serviços sensíveis. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Variação de atraso e perdas podem comprometer comunicação.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O tempo de resposta é medida distinta de volume transferido.",
+      "Correta: I e III são verdadeiras; perda de pacotes pode comprometer serviços.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Perdas podem prejudicar chamadas e outros serviços sensíveis."
     ],
-    "explanation": "I e III são verdadeiras; perda de pacotes pode comprometer serviços. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são verdadeiras; perda de pacotes pode comprometer serviços. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
     "concept": "Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva III: Variação de atraso e perdas podem comprometer comunicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva III: Variação de atraso e perdas podem comprometer comunicação.",
     "examTip": "Questões costumam cobrar 8 bits por byte e diferenciação entre taxa, latência, perda e instabilidade; declare as unidades usadas.",
-    "newExample": "Na biblioteca digital, a equipe investiga lentidão e disponibilidade de serviços. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são verdadeiras; perda de pacotes pode comprometer serviços.",
-    "challenge": "No tema taxas de transferência, latência e estabilidade, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas I” e apresente uma consequência prática.",
+    "newExample": "Uma reunião por vídeo apresenta atrasos e interrupções, embora o teste de velocidade mostre boa taxa de download. A equipe investiga latência, variação do atraso e perdas, não somente capacidade nominal.",
+    "challenge": "Duas conexões têm a mesma taxa em Mb/s, mas só uma suporta chamadas estáveis. Que indicadores além da taxa ajudariam a explicar a diferença?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -450,17 +450,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Atraso afeta interatividade independentemente de parte da capacidade nominal. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Perda e retransmissão podem degradar serviços. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Megabit e megabyte não são equivalentes; 8 bits compõem 1 byte. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Latência representa atraso de comunicação, não capacidade de armazenamento. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Atraso afeta interatividade independentemente de parte da capacidade nominal.",
+      "Incorreta: Perda e retransmissão podem degradar serviços.",
+      "Incorreta: Megabit e megabyte não são equivalentes; 8 bits compõem 1 byte.",
+      "Correta: Latência representa atraso de comunicação, não capacidade de armazenamento."
     ],
-    "explanation": "A exceção define latência erroneamente como capacidade de armazenamento. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção define latência erroneamente como capacidade de armazenamento. Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
     "concept": "Taxa mede dados por tempo, latência mede atraso de comunicação e estabilidade considera variações, perdas e continuidade.",
-    "trap": "Evite o erro conceitual: Atraso afeta interatividade independentemente de parte da capacidade nominal. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Atraso afeta interatividade independentemente de parte da capacidade nominal.",
     "examTip": "Questões costumam cobrar 8 bits por byte e diferenciação entre taxa, latência, perda e instabilidade; declare as unidades usadas.",
-    "newExample": "Num campus remoto, o setor compara infraestrutura interna com serviço externo. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção define latência erroneamente como capacidade de armazenamento.",
-    "challenge": "No tema taxas de transferência, latência e estabilidade, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Alta latência pode prejudicar chamada mesmo em enlace de boa capacidade” e apresente uma consequência prática.",
+    "newExample": "Um painel de monitoramento mostra latência de 35 ms; isso indica atraso de comunicação, não a quantidade de arquivos gravados no disco do servidor.",
+    "challenge": "Um relatório informa 150 ms de latência e 500 GB de armazenamento. Como distinguir as unidades e a função de cada indicador antes de avaliar o desempenho da rede?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -478,15 +478,15 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O arranjo em estrela caracteriza ligações dos nós a um ponto comum, sujeito a efeitos de falha desse ponto. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O arranjo em estrela caracteriza ligações dos nós a um ponto comum, sujeito a efeitos de falha desse ponto. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: O arranjo em estrela caracteriza ligações dos nós a um ponto comum, sujeito a efeitos de falha desse ponto.",
+      "Incorreta: Na estrela física, cada estação pode ligar-se ao switch central por conexão própria; negar essa possibilidade ignora a característica que define a topologia."
     ],
-    "explanation": "CERTO: O arranjo em estrela caracteriza ligações dos nós a um ponto comum, sujeito a efeitos de falha desse ponto. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: O arranjo em estrela caracteriza ligações dos nós a um ponto comum, sujeito a efeitos de falha desse ponto. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
     "concept": "Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
-    "trap": "Evite o erro conceitual: O arranjo em estrela caracteriza ligações dos nós a um ponto comum, sujeito a efeitos de falha desse ponto. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Na estrela física, cada estação pode ligar-se ao switch central por conexão própria; negar essa possibilidade ignora a característica que define a topologia.",
     "examTip": "Identifique o elemento central em estrela, as interligações redundantes em malha e a necessidade de permissões no compartilhamento.",
-    "newExample": "No laboratório de informática, os computadores precisam acessar impressora e sistema local. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: O arranjo em estrela caracteriza ligações dos nós a um ponto comum, sujeito a efeitos de falha desse ponto.",
-    "challenge": "No tema topologias e compartilhamento de recursos, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Computadores do setor de licitações ligam-se por cabos individuais a um switch central, formando uma estrela física. A falha do switch pode atingir diversos pontos, mesmo com cabos de cada estação íntegros.",
+    "challenge": "Em uma sala com estações ligadas a equipamento central, qual consequência você esperaria caso apenas um cabo individual falhasse, em comparação com a falha do equipamento central?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -506,17 +506,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A ligação de cada estação a um ponto central caracteriza topologia em estrela. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Malha completa exigiria interligações entre todos os pares de dispositivos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Em anel, os dispositivos seguem organização circular, não cada qual ao mesmo ponto central. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Um barramento compartilha meio linear, diferente das ligações individuais descritas. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: A ligação de cada estação a um ponto central caracteriza topologia em estrela.",
+      "Incorreta: Malha completa exigiria interligações entre todos os pares de dispositivos.",
+      "Incorreta: Em anel, os dispositivos seguem organização circular, não cada qual ao mesmo ponto central.",
+      "Incorreta: Um barramento compartilha meio linear, diferente das ligações individuais descritas."
     ],
-    "explanation": "Ligações individuais a elemento central caracterizam estrela na descrição apresentada. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Ligações individuais a elemento central caracterizam estrela na descrição apresentada. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
     "concept": "Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
-    "trap": "Evite o erro conceitual: Malha completa exigiria interligações entre todos os pares de dispositivos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Malha completa exigiria interligações entre todos os pares de dispositivos.",
     "examTip": "Identifique o elemento central em estrela, as interligações redundantes em malha e a necessidade de permissões no compartilhamento.",
-    "newExample": "Na secretaria escolar, notebooks e estações fixas apresentam conexões diferentes. Para comparar o problema, o setor emprega a seguinte regra técnica: Ligações individuais a elemento central caracterizam estrela na descrição apresentada.",
-    "challenge": "No tema topologias e compartilhamento de recursos, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Malha completa” e apresente uma consequência prática.",
+    "newExample": "Uma planta da rede representa doze mesas, cada uma com conexão própria a um switch no armário. O desenho descreve uma topologia física em estrela, independentemente do aplicativo usado.",
+    "challenge": "Um colega chama de barramento uma instalação com várias portas no switch central. Que característica do caminho físico dos cabos refuta essa classificação?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -536,17 +536,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é F, pois Serviço e usuários precisam respeitar configuração e acesso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois Dispositivos dependentes do ponto central podem perder comunicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Múltiplas interligações podem criar rotas redundantes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Compartilhamento requer configuração e topologia afeta pontos de falha. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Serviço e usuários precisam respeitar configuração e acesso.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: Dispositivos dependentes do ponto central podem perder comunicação.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: Múltiplas interligações podem criar rotas redundantes.",
+      "Correta: Compartilhamento requer configuração e topologia afeta pontos de falha."
     ],
-    "explanation": "Sequência V – F – V. Compartilhamento requer configuração e topologia afeta pontos de falha. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. Compartilhamento requer configuração e topologia afeta pontos de falha. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
     "concept": "Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Serviço e usuários precisam respeitar configuração e acesso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Serviço e usuários precisam respeitar configuração e acesso.",
     "examTip": "Identifique o elemento central em estrela, as interligações redundantes em malha e a necessidade de permissões no compartilhamento.",
-    "newExample": "Na biblioteca digital, a equipe investiga lentidão e disponibilidade de serviços. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. Compartilhamento requer configuração e topologia afeta pontos de falha.",
-    "challenge": "No tema topologias e compartilhamento de recursos, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – V – V” e apresente uma consequência prática.",
+    "newExample": "A rede do campus tem trajetos redundantes entre alguns prédios, enquanto a pequena sala administrativa usa estrela. Compartilhar impressora exige permissões, e a indisponibilidade do nó central impacta a sala.",
+    "challenge": "Em uma rede com alternativas de percurso, como a falha de um enlace pode ter efeito diferente daquela ocorrida em uma estrela simples com um único equipamento central?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -566,17 +566,17 @@ export const INF_16_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Anel corresponde a Conexões em percurso circular, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Os desenhos distinguem ligações centralizadas, circulares, lineares e interligadas. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Barramento corresponde a Meio compartilhado em linha típica, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Estrela corresponde a Nós ligados a elemento central, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Anel corresponde a Conexões em percurso circular, não à definição designada pela letra D.",
+      "Correta: Os desenhos distinguem ligações centralizadas, circulares, lineares e interligadas.",
+      "Incorreta: Barramento corresponde a Meio compartilhado em linha típica, não à definição designada pela letra B.",
+      "Incorreta: Estrela corresponde a Nós ligados a elemento central, não à definição designada pela letra A."
     ],
-    "explanation": "Os desenhos distinguem ligações centralizadas, circulares, lineares e interligadas. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Os desenhos distinguem ligações centralizadas, circulares, lineares e interligadas. Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
     "concept": "Topologia descreve organização das ligações; compartilhar recursos exige conectividade e controle de acesso.",
-    "trap": "Evite o erro conceitual: Anel corresponde a Conexões em percurso circular, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Anel corresponde a Conexões em percurso circular, não à definição designada pela letra D.",
     "examTip": "Identifique o elemento central em estrela, as interligações redundantes em malha e a necessidade de permissões no compartilhamento.",
-    "newExample": "Num campus remoto, o setor compara infraestrutura interna com serviço externo. Para decidir o problema, o setor emprega a seguinte regra técnica: Os desenhos distinguem ligações centralizadas, circulares, lineares e interligadas.",
-    "challenge": "No tema topologias e compartilhamento de recursos, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “1–C; 2–D; 3–A; 4–B” e apresente uma consequência prática.",
+    "newExample": "Em um esquema comparativo, barramento tem meio compartilhado, anel forma percurso circular, estrela possui elemento central e malha prevê múltiplas interligações. Os nomes descrevem organização das conexões.",
+    "challenge": "Uma equipe recebe diagramas de quatro redes sem identificação. Quais indícios visuais permitem distinguir estrela, anel, barramento e malha sem depender da marca dos equipamentos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }

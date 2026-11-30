@@ -14,15 +14,15 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Um nome visual não substitui verificação do endereço completo, do domínio e de canais oficiais; campos exibidos podem ser falsificados. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Um nome visual não substitui verificação do endereço completo, do domínio e de canais oficiais; campos exibidos podem ser falsificados. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Um nome visual não substitui verificação do endereço completo, do domínio e de canais oficiais; campos exibidos podem ser falsificados.",
+      "Incorreta: O nome do remetente pode ser definido livremente na interface de envio; negar isso atribui ao campo visual uma autenticação que ele não oferece."
     ],
-    "explanation": "CERTO: Um nome visual não substitui verificação do endereço completo, do domínio e de canais oficiais; campos exibidos podem ser falsificados. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: Um nome visual não substitui verificação do endereço completo, do domínio e de canais oficiais; campos exibidos podem ser falsificados. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
     "concept": "Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
-    "trap": "Evite o erro conceitual: Um nome visual não substitui verificação do endereço completo, do domínio e de canais oficiais; campos exibidos podem ser falsificados. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O nome do remetente pode ser definido livremente na interface de envio; negar isso atribui ao campo visual uma autenticação que ele não oferece.",
     "examTip": "Em prova, diferencie a finalidade de Responder, Responder a todos e Encaminhar, e não confunda nome visível do remetente com autenticação técnica.",
-    "newExample": "Na coordenação acadêmica, a equipe redige um aviso sobre matrícula e precisa identificar o destinatário correto. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: Um nome visual não substitui verificação do endereço completo, do domínio e de canais oficiais; campos exibidos podem ser falsificados.",
-    "challenge": "No tema endereços de e-mail, mensagens e cabeçalhos, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Uma servidora recebe um aviso assinado visualmente como “Direção”, mas o endereço de origem termina em um domínio não utilizado pelo instituto. Ela verifica a solicitação pelo contato institucional já conhecido antes de agir.",
+    "challenge": "Um comunicado sobre mudança de horário mostra o nome do diretor, mas nenhum dado de identificação além disso. Que evidências independentes você buscaria antes de repassá-lo à equipe?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -42,17 +42,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Divulgar link suspeito amplia exposição e não substitui verificação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A conferência independente verifica o contexto e evita confiar apenas no nome exibido. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Enviar credenciais em resposta não confirma remetente e aumenta o risco. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: O nome de exibição é configurável e não prova identidade. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Divulgar link suspeito amplia exposição e não substitui verificação.",
+      "Correta: A conferência independente verifica o contexto e evita confiar apenas no nome exibido.",
+      "Incorreta: Enviar credenciais em resposta não confirma remetente e aumenta o risco.",
+      "Incorreta: O nome de exibição é configurável e não prova identidade."
     ],
-    "explanation": "A origem não se comprova pelo nome de exibição; confirmar o domínio e a solicitação por canal confiável. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A origem não se comprova pelo nome de exibição; confirmar o domínio e a solicitação por canal confiável. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
     "concept": "Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
-    "trap": "Evite o erro conceitual: Divulgar link suspeito amplia exposição e não substitui verificação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Divulgar link suspeito amplia exposição e não substitui verificação.",
     "examTip": "Em prova, diferencie a finalidade de Responder, Responder a todos e Encaminhar, e não confunda nome visível do remetente com autenticação técnica.",
-    "newExample": "No setor de transporte, uma comunicação sobre veículos deve manter histórico e sigilo proporcional. Para comparar o problema, o setor emprega a seguinte regra técnica: A origem não se comprova pelo nome de exibição; confirmar o domínio e a solicitação por canal confiável.",
-    "challenge": "No tema endereços de e-mail, mensagens e cabeçalhos, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Encaminhar automaticamente a todos os colegas para que testem o link” e apresente uma consequência prática.",
+    "newExample": "O setor de pessoal recebe uma mensagem supostamente enviada pela tesouraria com um link para atualizar dados cadastrais. Em vez de abrir o link, o responsável telefona para a tesouraria pelo número registrado no diretório interno.",
+    "challenge": "Se o domínio escrito no campo De tiver uma letra trocada em relação ao domínio do órgão, como você distinguiria um erro de digitação de uma solicitação que exige tratamento como suspeita?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -72,17 +72,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar III é V, pois O assunto facilita triagem e pesquisa posterior. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Responder retorna à origem indicada pela mensagem. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois Encaminhar prepara envio a novos destinatários, sem essa obrigação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Responder, encaminhar e assunto cumprem funções distintas. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: O assunto facilita triagem e pesquisa posterior.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: Responder retorna à origem indicada pela mensagem.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Encaminhar prepara envio a novos destinatários, sem essa obrigação.",
+      "Correta: Responder, encaminhar e assunto cumprem funções distintas."
     ],
-    "explanation": "Sequência V – F – V. Responder, encaminhar e assunto cumprem funções distintas. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. Responder, encaminhar e assunto cumprem funções distintas. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
     "concept": "Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar III é V, pois O assunto facilita triagem e pesquisa posterior. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: O assunto facilita triagem e pesquisa posterior.",
     "examTip": "Em prova, diferencie a finalidade de Responder, Responder a todos e Encaminhar, e não confunda nome visível do remetente com autenticação técnica.",
-    "newExample": "Na secretaria de compras, a equipe revisa instruções antes de encaminhar anexos. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. Responder, encaminhar e assunto cumprem funções distintas.",
-    "challenge": "No tema endereços de e-mail, mensagens e cabeçalhos, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – F – F” e apresente uma consequência prática.",
+    "newExample": "Uma solicitação de compra chega à unidade: a resposta é enviada ao responsável indicado, enquanto o encaminhamento para a comissão inclui um novo destinatário escolhido manualmente e um assunto que identifica o processo.",
+    "challenge": "Descreva quando usar Responder, Responder a todos ou Encaminhar em uma troca de mensagens sobre licitação; explique o risco de adicionar destinatários sem revisão.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -102,17 +102,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Referências claras ajudam a organizar a comunicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: O nome exibido pode ser configurado ou falsificado; não autentica a solicitação. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Responder a todos pode incluir pessoas que não precisam da informação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Encaminhar mensagem pode expor anexos, logo é preciso conferir autorização. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Referências claras ajudam a organizar a comunicação.",
+      "Correta: O nome exibido pode ser configurado ou falsificado; não autentica a solicitação.",
+      "Incorreta: Responder a todos pode incluir pessoas que não precisam da informação.",
+      "Incorreta: Encaminhar mensagem pode expor anexos, logo é preciso conferir autorização."
     ],
-    "explanation": "A exceção é usar nome visível como autenticação suficiente do remetente. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção é usar nome visível como autenticação suficiente do remetente. Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
     "concept": "Um e-mail tem remetente e destinatários, cabeçalhos, assunto, corpo e eventuais anexos; remetente exibido não prova autenticidade.",
-    "trap": "Evite o erro conceitual: Referências claras ajudam a organizar a comunicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Referências claras ajudam a organizar a comunicação.",
     "examTip": "Em prova, diferencie a finalidade de Responder, Responder a todos e Encaminhar, e não confunda nome visível do remetente com autenticação técnica.",
-    "newExample": "Na biblioteca, uma mensagem sobre devoluções é revisada por outra servidora. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção é usar nome visível como autenticação suficiente do remetente.",
-    "challenge": "No tema endereços de e-mail, mensagens e cabeçalhos, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Identificar o processo no assunto sempre que isso for necessário e permitido” e apresente uma consequência prática.",
+    "newExample": "Antes de encaminhar o parecer de um processo, a assistente confere o endereço completo da pessoa que pediu a informação, revê os integrantes da mensagem e retira um documento confidencial que não pode circular.",
+    "challenge": "Um e-mail com nome conhecido solicita a retransmissão integral de uma conversa interna. Quais verificações devem anteceder o envio e por que o nome exibido não é suficiente?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -130,15 +130,15 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Cco é cópia oculta; a informação sobre endereços incluídos nesse campo não é exibida normalmente aos demais destinatários. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Cco é cópia oculta; a informação sobre endereços incluídos nesse campo não é exibida normalmente aos demais destinatários. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Cco é cópia oculta; a informação sobre endereços incluídos nesse campo não é exibida normalmente aos demais destinatários.",
+      "Incorreta: Quem recebe em Para ou Cc normalmente não vê os destinatários em Cco; negar a ocultação confunde Cco com a cópia visível Cc."
     ],
-    "explanation": "CERTO: Cco é cópia oculta; a informação sobre endereços incluídos nesse campo não é exibida normalmente aos demais destinatários. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: Cco é cópia oculta; a informação sobre endereços incluídos nesse campo não é exibida normalmente aos demais destinatários. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
     "concept": "Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
-    "trap": "Evite o erro conceitual: Cco é cópia oculta; a informação sobre endereços incluídos nesse campo não é exibida normalmente aos demais destinatários. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Quem recebe em Para ou Cc normalmente não vê os destinatários em Cco; negar a ocultação confunde Cco com a cópia visível Cc.",
     "examTip": "Memorize a distinção funcional: Para recebe a ação principal; Cc é ciência visível; Cco preserva a lista de destinatários perante os demais, mas não garante sigilo integral.",
-    "newExample": "Na coordenação acadêmica, a equipe redige um aviso sobre matrícula e precisa identificar o destinatário correto. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: Cco é cópia oculta; a informação sobre endereços incluídos nesse campo não é exibida normalmente aos demais destinatários.",
-    "challenge": "No tema destinatários: para, cc e cco, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Para comunicar o cronograma de um evento a convidados externos, a organização põe os responsáveis internos em Para e envia aos convidados em Cco, evitando expor a lista de contatos entre eles.",
+    "challenge": "Uma mensagem enviada em Cco é encaminhada por um dos destinatários a terceiros. O que a ocultação de endereços protege e o que ela não consegue impedir?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -158,17 +158,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Assunto e anexos não substituem os campos de endereçamento e visibilidade. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Para é destinatário principal; Cc visível e Cco oculta os endereços dos destinatários copiados. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Para não é campo de ocultação da lista e Cco não é ciência visível. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Cc deixa endereços visíveis e não protege a lista de contatos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Assunto e anexos não substituem os campos de endereçamento e visibilidade.",
+      "Correta: Para é destinatário principal; Cc visível e Cco oculta os endereços dos destinatários copiados.",
+      "Incorreta: Para não é campo de ocultação da lista e Cco não é ciência visível.",
+      "Incorreta: Cc deixa endereços visíveis e não protege a lista de contatos."
     ],
-    "explanation": "O preenchimento coerente é Para, Cc e Cco, segundo responsabilidade e privacidade. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "O preenchimento coerente é Para, Cc e Cco, segundo responsabilidade e privacidade. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
     "concept": "Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
-    "trap": "Evite o erro conceitual: Assunto e anexos não substituem os campos de endereçamento e visibilidade. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Assunto e anexos não substituem os campos de endereçamento e visibilidade.",
     "examTip": "Memorize a distinção funcional: Para recebe a ação principal; Cc é ciência visível; Cco preserva a lista de destinatários perante os demais, mas não garante sigilo integral.",
-    "newExample": "No setor de transporte, uma comunicação sobre veículos deve manter histórico e sigilo proporcional. Para comparar o problema, o setor emprega a seguinte regra técnica: O preenchimento coerente é Para, Cc e Cco, segundo responsabilidade e privacidade.",
-    "challenge": "No tema destinatários: para, cc e cco, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Assunto; Para; Anexos” e apresente uma consequência prática.",
+    "newExample": "Na preparação de uma reunião, a secretaria coloca a pessoa encarregada da ata em Para, os coordenadores em Cc e fornecedores externos em Cco, conforme a necessidade de visibilidade dos destinatários.",
+    "challenge": "Uma circular precisa de responsável pela execução, gestores para ciência e convidados externos sem exposição mútua de endereços. Distribua os três grupos entre Para, Cc e Cco e justifique.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -188,17 +188,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: O comando pode incluir destinatários sem necessidade de acesso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Cc representa cópia com endereços visíveis. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Cco oculta endereços, mas não criptografa o conteúdo recebido. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: I e III estão corretas; Cco não é criptografia do conteúdo. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: O comando pode incluir destinatários sem necessidade de acesso.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Cc representa cópia com endereços visíveis.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Cco oculta endereços, mas não criptografa o conteúdo recebido.",
+      "Correta: I e III estão corretas; Cco não é criptografia do conteúdo."
     ],
-    "explanation": "I e III estão corretas; Cco não é criptografia do conteúdo. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III estão corretas; Cco não é criptografia do conteúdo. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
     "concept": "Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva III: O comando pode incluir destinatários sem necessidade de acesso. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva III: O comando pode incluir destinatários sem necessidade de acesso.",
     "examTip": "Memorize a distinção funcional: Para recebe a ação principal; Cc é ciência visível; Cco preserva a lista de destinatários perante os demais, mas não garante sigilo integral.",
-    "newExample": "Na secretaria de compras, a equipe revisa instruções antes de encaminhar anexos. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III estão corretas; Cco não é criptografia do conteúdo.",
-    "challenge": "No tema destinatários: para, cc e cco, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas I” e apresente uma consequência prática.",
+    "newExample": "Um servidor recebe um comunicado com vários gestores copiados. Ele evita Responder a todos ao tratar de assunto individual; sabe que Cco esconde os endereços, mas não protege o texto do anexo com criptografia.",
+    "challenge": "Um documento reservado foi enviado a vários contatos em Cco. Explique por que esse campo não equivale a controle de acesso ao conteúdo e que providência adicional deve ser considerada.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -209,7 +209,7 @@ export const INF_14_QUESTIONS = Object.freeze([
     "topic": "Destinatários: Para, Cc e Cco",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Uma equipe enviará comunicado a parceiros que não precisam conhecer endereços uns dos outros. Qual opção NÃO é uma orientação correta?",
+    "stem": "Uma equipe enviará comunicado a parceiros que não precisam conhecer endereços uns dos outros. São orientações adequadas nessa situação, EXCETO:",
     "options": [
       "Revisar o conteúdo porque Cco não impede que ele seja encaminhado por quem o recebeu.",
       "Conferir se a lista de contatos está apropriada à finalidade.",
@@ -218,17 +218,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Ocultar o endereço não torna sigiloso o material distribuído. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Minimizar destinatários e dados é parte do cuidado institucional. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Cco pode preservar os endereços perante os demais participantes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Cc é visível para os demais destinatários, justamente o contrário do objetivo. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Ocultar o endereço não torna sigiloso o material distribuído.",
+      "Incorreta: Minimizar destinatários e dados é parte do cuidado institucional.",
+      "Incorreta: Cco pode preservar os endereços perante os demais participantes.",
+      "Correta: Cc é visível para os demais destinatários, justamente o contrário do objetivo."
     ],
-    "explanation": "É incorreto declarar que Cc oculta endereços. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "É incorreto declarar que Cc oculta endereços. Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
     "concept": "Para identifica destinatário principal; Cc dá ciência com endereços visíveis; Cco oculta esses destinatários dos demais recipientes habituais.",
-    "trap": "Evite o erro conceitual: Ocultar o endereço não torna sigiloso o material distribuído. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Ocultar o endereço não torna sigiloso o material distribuído.",
     "examTip": "Memorize a distinção funcional: Para recebe a ação principal; Cc é ciência visível; Cco preserva a lista de destinatários perante os demais, mas não garante sigilo integral.",
-    "newExample": "Na biblioteca, uma mensagem sobre devoluções é revisada por outra servidora. Para decidir o problema, o setor emprega a seguinte regra técnica: É incorreto declarar que Cc oculta endereços.",
-    "challenge": "No tema destinatários: para, cc e cco, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Revisar o conteúdo porque Cco não impede que ele seja encaminhado por quem o recebeu” e apresente uma consequência prática.",
+    "newExample": "Uma universidade divulga orientações de matrícula a centenas de interessados. Para preservar os endereços dos estudantes, não coloca toda a lista em Cc; usa um canal institucional apropriado com destinatários ocultos.",
+    "challenge": "Se uma pessoa afirmar que Cc e Cco são intercambiáveis porque ambos distribuem cópias, como demonstraria a diferença de privacidade em uma comunicação a candidatos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -246,15 +246,15 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: O anexo é uma cópia distribuída; alterações posteriores do arquivo de origem não reescrevem anexos já recebidos. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: O anexo é uma cópia distribuída; alterações posteriores do arquivo de origem não reescrevem anexos já recebidos. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Uma cópia PDF já anexada não mantém vínculo de atualização automática com a planilha de origem; aceitar a afirmação seria confundir anexo com acesso ao arquivo compartilhado.",
+      "Correta: O anexo é uma cópia distribuída; alterações posteriores do arquivo de origem não reescrevem anexos já recebidos."
     ],
-    "explanation": "ERRADO: O anexo é uma cópia distribuída; alterações posteriores do arquivo de origem não reescrevem anexos já recebidos. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: O anexo é uma cópia distribuída; alterações posteriores do arquivo de origem não reescrevem anexos já recebidos. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
     "concept": "Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
-    "trap": "Evite o erro conceitual: O anexo é uma cópia distribuída; alterações posteriores do arquivo de origem não reescrevem anexos já recebidos. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Uma cópia PDF já anexada não mantém vínculo de atualização automática com a planilha de origem; aceitar a afirmação seria confundir anexo com acesso ao arquivo compartilhado.",
     "examTip": "Questões de anexos e links costumam trocar “cópia” por “mesmo objeto na nuvem”; observe se há atualização sincronizada, limite de tamanho e controle de permissões.",
-    "newExample": "Na coordenação acadêmica, a equipe redige um aviso sobre matrícula e precisa identificar o destinatário correto. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: O anexo é uma cópia distribuída; alterações posteriores do arquivo de origem não reescrevem anexos já recebidos.",
-    "challenge": "No tema anexos, links e formatos de arquivos, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Uma planilha de controle de materiais é exportada em PDF e anexada ao e-mail da comissão. No dia seguinte, a origem é atualizada; o PDF já recebido continua com os números anteriores.",
+    "challenge": "Um relatório foi enviado como anexo na segunda-feira e corrigido na terça. Como garantir que os avaliadores não usem a versão desatualizada sem supor atualização automática do anexo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -274,17 +274,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O link dá acesso ao mesmo recurso atualizado, sujeito a permissões. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O PDF anexado é uma cópia estática daquela versão. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A edição não justifica divulgação indiscriminada de dados. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A extensão não controla permissões nem garante integridade. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: O link dá acesso ao mesmo recurso atualizado, sujeito a permissões.",
+      "Incorreta: O PDF anexado é uma cópia estática daquela versão.",
+      "Incorreta: A edição não justifica divulgação indiscriminada de dados.",
+      "Incorreta: A extensão não controla permissões nem garante integridade."
     ],
-    "explanation": "Link controlado pode manter acesso à mesma fonte de dados sem multiplicar cópias desatualizadas. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Link controlado pode manter acesso à mesma fonte de dados sem multiplicar cópias desatualizadas. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
     "concept": "Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
-    "trap": "Evite o erro conceitual: O PDF anexado é uma cópia estática daquela versão. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O PDF anexado é uma cópia estática daquela versão.",
     "examTip": "Questões de anexos e links costumam trocar “cópia” por “mesmo objeto na nuvem”; observe se há atualização sincronizada, limite de tamanho e controle de permissões.",
-    "newExample": "No setor de transporte, uma comunicação sobre veículos deve manter histórico e sigilo proporcional. Para comparar o problema, o setor emprega a seguinte regra técnica: Link controlado pode manter acesso à mesma fonte de dados sem multiplicar cópias desatualizadas.",
-    "challenge": "No tema anexos, links e formatos de arquivos, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Enviar PDF como anexo uma única vez e supor que ele acompanhará mudanças” e apresente uma consequência prática.",
+    "newExample": "O almoxarifado mantém uma única planilha de estoque no Drive, compartilhada com leitura para a chefia. Quando os saldos são atualizados, a chefia consulta o mesmo arquivo pelo link autorizado.",
+    "challenge": "Uma equipe precisa consultar a versão vigente de um inventário, mas não editar seus valores. Qual modalidade de entrega você adotaria e como verificaria o nível de acesso concedido?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -304,17 +304,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar III é V, pois O recurso é acessado conforme direitos concedidos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Anexo é cópia; extensão não autentica; link exige acesso adequado. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois O anexo representa cópia no instante do envio. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois Extensão indica formato, não autenticidade ou ausência de riscos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: O recurso é acessado conforme direitos concedidos.",
+      "Correta: Anexo é cópia; extensão não autentica; link exige acesso adequado.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: O anexo representa cópia no instante do envio.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Extensão indica formato, não autenticidade ou ausência de riscos."
     ],
-    "explanation": "Sequência V – F – V. Anexo é cópia; extensão não autentica; link exige acesso adequado. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. Anexo é cópia; extensão não autentica; link exige acesso adequado. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
     "concept": "Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar III é V, pois O recurso é acessado conforme direitos concedidos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: O recurso é acessado conforme direitos concedidos.",
     "examTip": "Questões de anexos e links costumam trocar “cópia” por “mesmo objeto na nuvem”; observe se há atualização sincronizada, limite de tamanho e controle de permissões.",
-    "newExample": "Na secretaria de compras, a equipe revisa instruções antes de encaminhar anexos. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. Anexo é cópia; extensão não autentica; link exige acesso adequado.",
-    "challenge": "No tema anexos, links e formatos de arquivos, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – F – F” e apresente uma consequência prática.",
+    "newExample": "Uma equipe recebe por e-mail um PDF e um link para a pasta da comissão. Ela reconhece que o PDF anexado é uma cópia e que a extensão do arquivo não comprova autoria, enquanto o link requer permissão apropriada.",
+    "challenge": "Um arquivo termina em .pdf e chega de remetente desconhecido. Que conclusões seriam indevidas apenas pela extensão e por que um link de nuvem demanda verificação distinta?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -334,17 +334,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A conferência evita distribuição de arquivo incompleto ou antigo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A permissão precisa corresponder à finalidade do compartilhamento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Links e anexos têm atualização e controle de acesso distintos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Compactação não autentica o conteúdo nem substitui verificações de segurança. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A conferência evita distribuição de arquivo incompleto ou antigo.",
+      "Incorreta: A permissão precisa corresponder à finalidade do compartilhamento.",
+      "Incorreta: Links e anexos têm atualização e controle de acesso distintos.",
+      "Correta: Compactação não autentica o conteúdo nem substitui verificações de segurança."
     ],
-    "explanation": "É incorreto associar compactação ZIP a garantia de segurança. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "É incorreto associar compactação ZIP a garantia de segurança. Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
     "concept": "Anexo transporta uma cópia/arquivo na mensagem; link aponta para recurso externo e depende de permissões e disponibilidade.",
-    "trap": "Evite o erro conceitual: A conferência evita distribuição de arquivo incompleto ou antigo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A conferência evita distribuição de arquivo incompleto ou antigo.",
     "examTip": "Questões de anexos e links costumam trocar “cópia” por “mesmo objeto na nuvem”; observe se há atualização sincronizada, limite de tamanho e controle de permissões.",
-    "newExample": "Na biblioteca, uma mensagem sobre devoluções é revisada por outra servidora. Para decidir o problema, o setor emprega a seguinte regra técnica: É incorreto associar compactação ZIP a garantia de segurança.",
-    "challenge": "No tema anexos, links e formatos de arquivos, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Confirmar formato, integridade e versão do documento antes do envio” e apresente uma consequência prática.",
+    "newExample": "Um arquivo ZIP com propostas é enviado à comissão. O responsável verifica procedência, autorização de recebimento e política de segurança, sem presumir que a compressão torna o conteúdo inofensivo.",
+    "challenge": "Um colega considera seguro qualquer arquivo compactado recebido de fora. Que critérios você usaria para avaliar o envio sem executar nem abrir conteúdos suspeitos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -362,15 +362,15 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O arquivamento mantém a mensagem consultável em Todos os e-mails e na busca, salvo outras ações ou políticas. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O arquivamento mantém a mensagem consultável em Todos os e-mails e na busca, salvo outras ações ou políticas. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: O arquivamento mantém a mensagem consultável em Todos os e-mails e na busca, salvo outras ações ou políticas.",
+      "Incorreta: No Gmail, arquivar apenas retira a mensagem da Caixa de entrada sem enviá-la à Lixeira; tratá-la como apagada troca organização por exclusão."
     ],
-    "explanation": "CERTO: O arquivamento mantém a mensagem consultável em Todos os e-mails e na busca, salvo outras ações ou políticas. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: O arquivamento mantém a mensagem consultável em Todos os e-mails e na busca, salvo outras ações ou políticas. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
     "concept": "Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
-    "trap": "Evite o erro conceitual: O arquivamento mantém a mensagem consultável em Todos os e-mails e na busca, salvo outras ações ou políticas. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: No Gmail, arquivar apenas retira a mensagem da Caixa de entrada sem enviá-la à Lixeira; tratá-la como apagada troca organização por exclusão.",
     "examTip": "Gmail: marcador não é pasta exclusiva; arquivar não equivale a excluir; filtros organizam e a busca pode localizar mensagens sem alterar seu armazenamento.",
-    "newExample": "Na coordenação acadêmica, a equipe redige um aviso sobre matrícula e precisa identificar o destinatário correto. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: O arquivamento mantém a mensagem consultável em Todos os e-mails e na busca, salvo outras ações ou políticas.",
-    "challenge": "No tema organização por pastas, marcadores e busca, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Depois de concluir a reserva de salas, a secretaria arquiva a conversa no Gmail. A mensagem deixa a Caixa de entrada, mas pode ser localizada pela busca quando o processo for conferido.",
+    "challenge": "Um e-mail importante desapareceu da Caixa de entrada após ser arquivado. Quais locais e ferramentas de pesquisa você consultaria antes de concluir que ele foi excluído?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -390,17 +390,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Lixeira é associada a exclusão e bloqueio não descreve arquivamento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Marcadores organizam e arquivamento retira da Caixa de entrada sem apagar automaticamente. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: São ações de comunicação, não de organização e retenção da mensagem. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Assinatura não classifica conversas e exclusão é diferente de arquivamento. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Lixeira é associada a exclusão e bloqueio não descreve arquivamento.",
+      "Correta: Marcadores organizam e arquivamento retira da Caixa de entrada sem apagar automaticamente.",
+      "Incorreta: São ações de comunicação, não de organização e retenção da mensagem.",
+      "Incorreta: Assinatura não classifica conversas e exclusão é diferente de arquivamento."
     ],
-    "explanation": "Marcadores classificam mensagens; arquivamento altera a presença na caixa de entrada. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Marcadores classificam mensagens; arquivamento altera a presença na caixa de entrada. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
     "concept": "Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
-    "trap": "Evite o erro conceitual: Lixeira é associada a exclusão e bloqueio não descreve arquivamento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Lixeira é associada a exclusão e bloqueio não descreve arquivamento.",
     "examTip": "Gmail: marcador não é pasta exclusiva; arquivar não equivale a excluir; filtros organizam e a busca pode localizar mensagens sem alterar seu armazenamento.",
-    "newExample": "No setor de transporte, uma comunicação sobre veículos deve manter histórico e sigilo proporcional. Para comparar o problema, o setor emprega a seguinte regra técnica: Marcadores classificam mensagens; arquivamento altera a presença na caixa de entrada.",
-    "challenge": "No tema organização por pastas, marcadores e busca, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Lixeira; bloquear” e apresente uma consequência prática.",
+    "newExample": "A equipe aplica os marcadores “Contratos” e “Urgente” à mesma mensagem no Gmail. Quando encerra a demanda, arquiva a conversa, que continua classificada e recuperável.",
+    "challenge": "Como organizar uma mensagem que trata simultaneamente de compras e prazos sem criar cópias desnecessárias? Diferencie classificar por marcador de arquivar.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -420,17 +420,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Marcadores classificam a mesma mensagem, não duplicam obrigatoriamente o conteúdo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: O Gmail permite ações automáticas associadas a critérios. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Arquivar não é excluir definitivamente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: I e III são corretas; marcador não exige duplicação de conteúdo. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Marcadores classificam a mesma mensagem, não duplicam obrigatoriamente o conteúdo.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: O Gmail permite ações automáticas associadas a critérios.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Arquivar não é excluir definitivamente.",
+      "Correta: I e III são corretas; marcador não exige duplicação de conteúdo."
     ],
-    "explanation": "I e III são corretas; marcador não exige duplicação de conteúdo. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são corretas; marcador não exige duplicação de conteúdo. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
     "concept": "Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva II: Marcadores classificam a mesma mensagem, não duplicam obrigatoriamente o conteúdo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva II: Marcadores classificam a mesma mensagem, não duplicam obrigatoriamente o conteúdo.",
     "examTip": "Gmail: marcador não é pasta exclusiva; arquivar não equivale a excluir; filtros organizam e a busca pode localizar mensagens sem alterar seu armazenamento.",
-    "newExample": "Na secretaria de compras, a equipe revisa instruções antes de encaminhar anexos. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são corretas; marcador não exige duplicação de conteúdo.",
-    "challenge": "No tema organização por pastas, marcadores e busca, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “I, II e III” e apresente uma consequência prática.",
+    "newExample": "Um filtro no Gmail aplica o marcador “Protocolos” a mensagens com determinado assunto. Ao final da semana, a servidora localiza conversas arquivadas pelo marcador e pela pesquisa.",
+    "challenge": "Um gestor acredita que aplicar um marcador duplica a mensagem no armazenamento. Como explicaria o efeito dos marcadores e dos filtros usando uma única conversa como exemplo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -450,17 +450,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: Marcador corresponde a Classifica conversas por temas, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Filtro corresponde a Organiza automaticamente segundo critérios, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Cada recurso corresponde a uma operação diferente sobre organização e retenção de mensagens. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Arquivar corresponde a Retira da Caixa de entrada mantendo consulta, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Marcador corresponde a Classifica conversas por temas, não à definição designada pela letra A.",
+      "Incorreta: Filtro corresponde a Organiza automaticamente segundo critérios, não à definição designada pela letra D.",
+      "Correta: Cada recurso corresponde a uma operação diferente sobre organização e retenção de mensagens.",
+      "Incorreta: Arquivar corresponde a Retira da Caixa de entrada mantendo consulta, não à definição designada pela letra B."
     ],
-    "explanation": "Cada recurso corresponde a uma operação diferente sobre organização e retenção de mensagens. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Cada recurso corresponde a uma operação diferente sobre organização e retenção de mensagens. Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
     "concept": "Pastas e marcadores são modelos de organização distintos; arquivar retira da caixa de entrada sem necessariamente excluir.",
-    "trap": "Evite o erro conceitual: Marcador corresponde a Classifica conversas por temas, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Marcador corresponde a Classifica conversas por temas, não à definição designada pela letra A.",
     "examTip": "Gmail: marcador não é pasta exclusiva; arquivar não equivale a excluir; filtros organizam e a busca pode localizar mensagens sem alterar seu armazenamento.",
-    "newExample": "Na biblioteca, uma mensagem sobre devoluções é revisada por outra servidora. Para decidir o problema, o setor emprega a seguinte regra técnica: Cada recurso corresponde a uma operação diferente sobre organização e retenção de mensagens.",
-    "challenge": "No tema organização por pastas, marcadores e busca, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “1–A; 2–C; 3–D; 4–B” e apresente uma consequência prática.",
+    "newExample": "Na caixa de atendimento, o marcador “Requer análise” identifica mensagens, um filtro automatiza sua aplicação, arquivar limpa a entrada e excluir leva correspondências à Lixeira segundo as regras do serviço.",
+    "challenge": "Uma servidora deseja automatizar a classificação de mensagens novas e manter arquivados os atendimentos concluídos. Que recursos diferentes escolheria e qual operação evitaria para não perder registros?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -478,15 +478,15 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: HTTPS protege propriedades da conexão, mas não valida por si só a finalidade ou a legitimidade de uma página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: HTTPS protege propriedades da conexão, mas não valida por si só a finalidade ou a legitimidade de uma página. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: HTTPS pode proteger a transmissão até um site fraudulento; aceitar a afirmação faria da criptografia uma prova inexistente de legitimidade do conteúdo.",
+      "Correta: HTTPS protege propriedades da conexão, mas não valida por si só a finalidade ou a legitimidade de uma página."
     ],
-    "explanation": "ERRADO: HTTPS protege propriedades da conexão, mas não valida por si só a finalidade ou a legitimidade de uma página. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: HTTPS protege propriedades da conexão, mas não valida por si só a finalidade ou a legitimidade de uma página. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
     "concept": "Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
-    "trap": "Evite o erro conceitual: HTTPS protege propriedades da conexão, mas não valida por si só a finalidade ou a legitimidade de uma página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: HTTPS pode proteger a transmissão até um site fraudulento; aceitar a afirmação faria da criptografia uma prova inexistente de legitimidade do conteúdo.",
     "examTip": "Cuidado com associação indevida entre HTTPS e autenticidade: conexão protegida não torna legítimo qualquer formulário que solicite dados.",
-    "newExample": "Na coordenação acadêmica, a equipe redige um aviso sobre matrícula e precisa identificar o destinatário correto. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: HTTPS protege propriedades da conexão, mas não valida por si só a finalidade ou a legitimidade de uma página.",
-    "challenge": "No tema golpes por e-mail e boas práticas institucionais, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Um portal fraudulento usa HTTPS e apresenta certificado válido para seu próprio domínio, mas solicita dados institucionais de forma indevida. A conexão pode estar protegida sem que o serviço seja confiável.",
+    "challenge": "Ao verificar uma página com cadeado e identidade visual semelhante à do órgão, que outras evidências são necessárias antes de inserir credenciais ou documentos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -506,17 +506,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: Isso aumenta a exposição e não verifica procedência. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Códigos de MFA não devem ser compartilhados com remetentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A verificação independente evita agir sob pressão de uma mensagem potencialmente fraudulenta. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: HTTPS não confirma a legitimidade da solicitação. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Isso aumenta a exposição e não verifica procedência.",
+      "Incorreta: Códigos de MFA não devem ser compartilhados com remetentes.",
+      "Correta: A verificação independente evita agir sob pressão de uma mensagem potencialmente fraudulenta.",
+      "Incorreta: HTTPS não confirma a legitimidade da solicitação."
     ],
-    "explanation": "Uma solicitação suspeita deve ser validada fora da mensagem e sem fornecimento de credenciais. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Uma solicitação suspeita deve ser validada fora da mensagem e sem fornecimento de credenciais. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
     "concept": "Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
-    "trap": "Evite o erro conceitual: Isso aumenta a exposição e não verifica procedência. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Isso aumenta a exposição e não verifica procedência.",
     "examTip": "Cuidado com associação indevida entre HTTPS e autenticidade: conexão protegida não torna legítimo qualquer formulário que solicite dados.",
-    "newExample": "No setor de transporte, uma comunicação sobre veículos deve manter histórico e sigilo proporcional. Para comparar o problema, o setor emprega a seguinte regra técnica: Uma solicitação suspeita deve ser validada fora da mensagem e sem fornecimento de credenciais.",
-    "challenge": "No tema golpes por e-mail e boas práticas institucionais, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Encaminhar o link a todos para que cada um tente abrir o formulário” e apresente uma consequência prática.",
+    "newExample": "Um e-mail anuncia bloqueio imediato da conta funcional e pede senha em um endereço externo. A servidora interrompe a ação, acessa o serviço pelo endereço já conhecido e comunica a tentativa à equipe responsável.",
+    "challenge": "Um colega recebeu ameaça de suspensão da conta caso não responda em cinco minutos. Como orientá-lo a confirmar a autenticidade sem fornecer informações ao remetente?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -536,17 +536,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é F, pois Logotipos e assinaturas visuais podem ser copiados. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A proteção requer confirmar procedência; brasão e HTTPS não bastam. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Credenciais são dados sensíveis e a urgência pode integrar golpe. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois TLS não avalia a finalidade da página. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Logotipos e assinaturas visuais podem ser copiados.",
+      "Correta: A proteção requer confirmar procedência; brasão e HTTPS não bastam.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: Credenciais são dados sensíveis e a urgência pode integrar golpe.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: TLS não avalia a finalidade da página."
     ],
-    "explanation": "Sequência V – F – V. A proteção requer confirmar procedência; brasão e HTTPS não bastam. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. A proteção requer confirmar procedência; brasão e HTTPS não bastam. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
     "concept": "Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Logotipos e assinaturas visuais podem ser copiados. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Logotipos e assinaturas visuais podem ser copiados.",
     "examTip": "Cuidado com associação indevida entre HTTPS e autenticidade: conexão protegida não torna legítimo qualquer formulário que solicite dados.",
-    "newExample": "Na secretaria de compras, a equipe revisa instruções antes de encaminhar anexos. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. A proteção requer confirmar procedência; brasão e HTTPS não bastam.",
-    "challenge": "No tema golpes por e-mail e boas práticas institucionais, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – V – V” e apresente uma consequência prática.",
+    "newExample": "Um aviso com brasão e logotipo usa link HTTPS para solicitar uma senha. A equipe não toma a aparência como autenticação e verifica a solicitação por canais previamente estabelecidos.",
+    "challenge": "Explique por que brasão, linguagem formal e HTTPS não bastam, isoladamente, para aprovar uma mensagem que exige alteração de credenciais.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -566,17 +566,17 @@ export const INF_14_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Esses pedidos merecem verificação independente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: O domínio e a finalidade são evidências importantes a considerar. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Comunicar pelos canais previstos facilita tratamento seguro. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Não é necessário interagir com página suspeita; a tentativa pode provocar exposição desnecessária. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Esses pedidos merecem verificação independente.",
+      "Incorreta: O domínio e a finalidade são evidências importantes a considerar.",
+      "Incorreta: Comunicar pelos canais previstos facilita tratamento seguro.",
+      "Correta: Não é necessário interagir com página suspeita; a tentativa pode provocar exposição desnecessária."
     ],
-    "explanation": "A exceção é interagir com conteúdo suspeito para “testá-lo” sem necessidade. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção é interagir com conteúdo suspeito para “testá-lo” sem necessidade. Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
     "concept": "Phishing busca induzir ações indevidas; aparência, urgência e nome exibido não autenticam uma solicitação.",
-    "trap": "Evite o erro conceitual: Esses pedidos merecem verificação independente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Esses pedidos merecem verificação independente.",
     "examTip": "Cuidado com associação indevida entre HTTPS e autenticidade: conexão protegida não torna legítimo qualquer formulário que solicite dados.",
-    "newExample": "Na biblioteca, uma mensagem sobre devoluções é revisada por outra servidora. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção é interagir com conteúdo suspeito para “testá-lo” sem necessidade.",
-    "challenge": "No tema golpes por e-mail e boas práticas institucionais, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Desconfiar de solicitação inesperada de credenciais ou código MFA” e apresente uma consequência prática.",
+    "newExample": "A unidade recebe suposta cobrança com link inesperado. O servidor registra a suspeita e encaminha ao suporte conforme o procedimento institucional, sem enviar dados de teste nem acessar o destino para experimentação.",
+    "challenge": "Uma equipe pretende abrir um endereço suspeito apenas para comprovar se é golpe. Qual alternativa segura preserva as evidências necessárias para o setor de segurança?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }

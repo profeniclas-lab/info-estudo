@@ -1,21 +1,90 @@
-INFO-ESTUDO — testes executados em cópia do artefato publicado
-Base: 89709af08e6ed0887faa65b02187eda363205e9d
+Execução em 30/11/2026 - cópia da publicação do commit 39c6053... com arquivos corrigidos, Node.js v22.16.0
 
-$ node --test tests/info*.mjs
+INFO-ESTUDO: node --test tests/info*.mjs
+ão modificam a identidade original dos itens
+  ---
+  duration_ms: 2.464136
+  type: 'test'
+  ...
+# Subtest: Simulado completo de 20 questões por módulo e histórico preservado
+ok 105 - Simulado completo de 20 questões por módulo e histórico preservado
+  ---
+  duration_ms: 64.082782
+  type: 'test'
+  ...
+# Subtest: Banco: 500 questões e filtros limitados aos existentes, sem novos filtros
+ok 106 - Banco: 500 questões e filtros limitados aos existentes, sem novos filtros
+  ---
+  duration_ms: 4.519758
+  type: 'test'
+  ...
+# Subtest: Backup reconhece INF-25 e rejeita IDs de Português/Administração
+ok 107 - Backup reconhece INF-25 e rejeita IDs de Português/Administração
+  ---
+  duration_ms: 0.917901
+  type: 'test'
+  ...
+# Subtest: Detalhe do módulo: aproveitamento no topo e indicadores após informações
+ok 108 - Detalhe do módulo: aproveitamento no topo e indicadores após informações
+  ---
+  duration_ms: 14.201139
+  type: 'test'
+  ...
+1..108
 # tests 108
+# suites 0
 # pass 108
 # fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 815.645074
 
-$ node --test tests/*.mjs
+
+GLOBAL: node --test tests/*.mjs
+test.mjs:142:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    POR-04
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/info_correction03/source/tests/pt-pedagogia-correcao03-lote02.test.mjs:149:40)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..166
 # tests 166
+# suites 0
 # pass 149
 # fail 17
-# Falhas preexistentes em testes PT legados; não foram modificados neste lote.
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1541.404996
 
-$ node --check js/data/informatica/inf-{18,19,20,21}-questions.js
-# executado individualmente para os quatro arquivos: 4 verificações válidas
 
-Validação diferencial: 80 questões comparadas; IDs, alternativas, posições e origens preservadas.
-YAML: validado via PyYAML BaseLoader. O workflow remoto só poderá ser confirmado após commit.
-
-Limitações: sem teste visual/Chromium e sem autorização OAuth para teste Google Drive real.
+Falhas globais (17 testes legados):
+not ok 2 - tests/c03-lote04-por14-a-18.test.mjs
+not ok 3 - tests/c03-lote05-por19-a-23.test.mjs
+not ok 4 - tests/c03-lote06-por24-red01-a-03.test.mjs
+not ok 113 - PT legítimo com dados aninhados é aceito para backup, salvamento e recuperação
+not ok 114 - Textos livres e comentários sobre Administração não são falsos positivos
+not ok 136 - Inspeção não escreve em chave administrativa compartilhada
+not ok 137 - Suíte integrada de integridade de backup e recuperação passa em armazenamento isolado
+not ok 139 - Restauração repetida preserva a primeira cópia de recuperação
+not ok 141 - Reinício por módulo usa IDs PT e preserva outros módulos no armazenamento simulado
+not ok 143 - Reinício detecta mudança externa entre inspeção e substituição
+not ok 144 - Catálogo contém 27 módulos liberados e nenhum erro de validação
+not ok 145 - 140 subtópicos, 140 aulas e 140 cartões diagnósticos completos
+not ok 146 - 560 questões: IDs únicos, vínculo exato com módulos e respostas válidas
+not ok 147 - HTML aponta para JS e CSS realmente presentes na árvore do repositório
+not ok 148 - Importações do banco abrangem os 27 arquivos sem Administração
+not ok 155 - Google Drive: envelope local válido e comparação de progresso, sem conexão de rede
+not ok 166 - Motor real do GitHub: abrir sessões com todos os 5 módulos

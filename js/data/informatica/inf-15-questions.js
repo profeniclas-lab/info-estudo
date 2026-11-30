@@ -14,15 +14,15 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A permissão de responder ao formulário e o acesso à planilha de resultados são controles diferentes e devem ser configurados separadamente. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A permissão de responder ao formulário e o acesso à planilha de resultados são controles diferentes e devem ser configurados separadamente. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A permissão de preencher um formulário é distinta do direito de editar a planilha de respostas; aceitar a proposição concederia acesso que não decorre automaticamente do envio.",
+      "Correta: A permissão de responder ao formulário e o acesso à planilha de resultados são controles diferentes e devem ser configurados separadamente."
     ],
-    "explanation": "ERRADO: A permissão de responder ao formulário e o acesso à planilha de resultados são controles diferentes e devem ser configurados separadamente. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: A permissão de responder ao formulário e o acesso à planilha de resultados são controles diferentes e devem ser configurados separadamente. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
     "concept": "Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
-    "trap": "Evite o erro conceitual: A permissão de responder ao formulário e o acesso à planilha de resultados são controles diferentes e devem ser configurados separadamente. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A permissão de preencher um formulário é distinta do direito de editar a planilha de respostas; aceitar a proposição concederia acesso que não decorre automaticamente do envio.",
     "examTip": "Associe cada ferramenta à finalidade: texto, cálculos, slides, coleta, armazenamento e comunicação; não confunda integração com autorização automática.",
-    "newExample": "No departamento de extensão, uma equipe compartilha relatório sem conceder edição a terceiros. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: A permissão de responder ao formulário e o acesso à planilha de resultados são controles diferentes e devem ser configurados separadamente.",
-    "challenge": "No tema ferramentas do google workspace e suas funções, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Um formulário de pedido de material recebe respostas de funcionários, mas a planilha de consolidação permanece compartilhada apenas com o almoxarifado. Responder ao formulário não dá permissão automática para alterar os dados consolidados.",
+    "challenge": "Uma pessoa consegue preencher o questionário de pesquisa interna e pede acesso à planilha de respostas. Quais permissões são independentes e quem deveria decidir sobre o acesso ao resultado?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -42,17 +42,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Docs edita textos, Sheets trabalha dados, Forms coleta e Drive organiza arquivos e acessos. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Google Forms corresponde a Coletar respostas estruturadas, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Google Docs corresponde a Produzir texto colaborativo, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Google Sheets corresponde a Tratar tabelas e aplicar fórmulas, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Docs edita textos, Sheets trabalha dados, Forms coleta e Drive organiza arquivos e acessos.",
+      "Incorreta: Google Forms corresponde a Coletar respostas estruturadas, não à definição designada pela letra B.",
+      "Incorreta: Google Docs corresponde a Produzir texto colaborativo, não à definição designada pela letra A.",
+      "Incorreta: Google Sheets corresponde a Tratar tabelas e aplicar fórmulas, não à definição designada pela letra D."
     ],
-    "explanation": "Docs edita textos, Sheets trabalha dados, Forms coleta e Drive organiza arquivos e acessos. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Docs edita textos, Sheets trabalha dados, Forms coleta e Drive organiza arquivos e acessos. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
     "concept": "Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
-    "trap": "Evite o erro conceitual: Google Forms corresponde a Coletar respostas estruturadas, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Google Forms corresponde a Coletar respostas estruturadas, não à definição designada pela letra B.",
     "examTip": "Associe cada ferramenta à finalidade: texto, cálculos, slides, coleta, armazenamento e comunicação; não confunda integração com autorização automática.",
-    "newExample": "No almoxarifado, registros de solicitações são organizados por responsáveis e prazos. Para comparar o problema, o setor emprega a seguinte regra técnica: Docs edita textos, Sheets trabalha dados, Forms coleta e Drive organiza arquivos e acessos.",
-    "challenge": "No tema ferramentas do google workspace e suas funções, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “1–C; 2–A; 3–B; 4–D” e apresente uma consequência prática.",
+    "newExample": "No planejamento de um evento, a equipe recolhe inscrições no Forms, confere totais no Sheets, redige o convite no Docs e guarda os arquivos no Drive. Cada serviço realiza uma etapa diferente do processo.",
+    "challenge": "Uma secretaria precisa coletar dados, calcular o número de participantes, redigir um comunicado e disponibilizá-lo à chefia. Associe cada necessidade à ferramenta mais adequada, justificando a divisão.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -72,17 +72,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: I e III são corretas: integração não dispensa controle de permissões. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Forms oferece campos e registro de respostas conforme a configuração. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Permissões para responder e para consultar resultados são distintas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: As ferramentas podem ser usadas em etapas complementares. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: I e III são corretas: integração não dispensa controle de permissões.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Forms oferece campos e registro de respostas conforme a configuração.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Permissões para responder e para consultar resultados são distintas.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: As ferramentas podem ser usadas em etapas complementares."
     ],
-    "explanation": "I e III são corretas: integração não dispensa controle de permissões. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são corretas: integração não dispensa controle de permissões. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
     "concept": "Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: Forms oferece campos e registro de respostas conforme a configuração. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva I: Forms oferece campos e registro de respostas conforme a configuração.",
     "examTip": "Associe cada ferramenta à finalidade: texto, cálculos, slides, coleta, armazenamento e comunicação; não confunda integração com autorização automática.",
-    "newExample": "Na diretoria de ensino, duas pessoas trabalham num parecer e registram ajustes. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são corretas: integração não dispensa controle de permissões.",
-    "challenge": "No tema ferramentas do google workspace e suas funções, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas III” e apresente uma consequência prática.",
+    "newExample": "Um formulário registra solicitações de manutenção. O setor responsável analisa os registros em uma planilha e publica síntese textual no Docs, sem compartilhar a planilha de respostas com todos os solicitantes.",
+    "challenge": "Um órgão pretende divulgar resultados agregados de uma pesquisa sem revelar respostas individualizadas. Como combinar Forms, Sheets e Docs preservando os controles de acesso?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -102,17 +102,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Forms é adequado à coleta estruturada de respostas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Drive é voltado ao armazenamento e compartilhamento, não substitui o editor de planilhas. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Docs oferece edição de textos e colaboração. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Sheets contém recursos de cálculo e organização de tabelas. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Forms é adequado à coleta estruturada de respostas.",
+      "Correta: Drive é voltado ao armazenamento e compartilhamento, não substitui o editor de planilhas.",
+      "Incorreta: Docs oferece edição de textos e colaboração.",
+      "Incorreta: Sheets contém recursos de cálculo e organização de tabelas."
     ],
-    "explanation": "O uso incorreto é atribuir ao Drive o papel principal de editor de fórmulas. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "O uso incorreto é atribuir ao Drive o papel principal de editor de fórmulas. Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
     "concept": "Google Docs edita textos, Planilhas organiza e calcula dados, Apresentações cria slides, Drive guarda/compartilha arquivos e Forms coleta respostas.",
-    "trap": "Evite o erro conceitual: Forms é adequado à coleta estruturada de respostas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Forms é adequado à coleta estruturada de respostas.",
     "examTip": "Associe cada ferramenta à finalidade: texto, cálculos, slides, coleta, armazenamento e comunicação; não confunda integração com autorização automática.",
-    "newExample": "Na gestão de pessoas, a coordenação revisa acessos e versões de um processo. Para decidir o problema, o setor emprega a seguinte regra técnica: O uso incorreto é atribuir ao Drive o papel principal de editor de fórmulas.",
-    "challenge": "No tema ferramentas do google workspace e suas funções, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Formulários para registrar solicitações com campos padronizados” e apresente uma consequência prática.",
+    "newExample": "Uma servidora localiza no Drive um arquivo de despesas, abre-o no Planilhas para calcular percentuais e usa o Documentos para redigir a análise. A plataforma de armazenamento não substitui a ferramenta de cálculo.",
+    "challenge": "Um colega sugere executar todas as fórmulas diretamente na interface de armazenamento do Drive. Que diferença entre armazenamento e edição de planilhas ajuda a avaliar essa sugestão?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -130,15 +130,15 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Permissão de edição e propriedade são papéis distintos; eventual transferência de propriedade depende de procedimento e regras próprias. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Permissão de edição e propriedade são papéis distintos; eventual transferência de propriedade depende de procedimento e regras próprias. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: O papel Editor permite modificar conteúdo conforme as permissões, mas não transfere a propriedade por si só; aceitar a afirmação confunde autorização de edição com titularidade.",
+      "Correta: Permissão de edição e propriedade são papéis distintos; eventual transferência de propriedade depende de procedimento e regras próprias."
     ],
-    "explanation": "ERRADO: Permissão de edição e propriedade são papéis distintos; eventual transferência de propriedade depende de procedimento e regras próprias. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: Permissão de edição e propriedade são papéis distintos; eventual transferência de propriedade depende de procedimento e regras próprias. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
     "concept": "Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
-    "trap": "Evite o erro conceitual: Permissão de edição e propriedade são papéis distintos; eventual transferência de propriedade depende de procedimento e regras próprias. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O papel Editor permite modificar conteúdo conforme as permissões, mas não transfere a propriedade por si só; aceitar a afirmação confunde autorização de edição com titularidade.",
     "examTip": "O acesso pode vir do arquivo, da pasta ou de um grupo; retirar um convite não implica cancelar todos os demais caminhos de acesso.",
-    "newExample": "No departamento de extensão, uma equipe compartilha relatório sem conceder edição a terceiros. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: Permissão de edição e propriedade são papéis distintos; eventual transferência de propriedade depende de procedimento e regras próprias.",
-    "challenge": "No tema permissões, compartilhamento e transferência de propriedade, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "O responsável por um inventário concede acesso de edição à analista que atualizará itens, mas permanece como proprietário do arquivo. A mudança de papel permite alterações e não transfere automaticamente titularidade.",
+    "challenge": "Uma servidora recebe papel de Editora de um documento de contratação. Que ações ela pode realizar e por que não deve presumir que virou proprietária do arquivo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -158,17 +158,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A ausência de restrição extrapola a finalidade e pode divulgar conteúdo indevidamente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Propriedade envolve poderes de controle adicionais, não é papel de leitura simples. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Visualização atende a finalidade sem oferecer edição desnecessária. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Edição concede mais poder que a necessidade de consulta. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A ausência de restrição extrapola a finalidade e pode divulgar conteúdo indevidamente.",
+      "Incorreta: Propriedade envolve poderes de controle adicionais, não é papel de leitura simples.",
+      "Correta: Visualização atende a finalidade sem oferecer edição desnecessária.",
+      "Incorreta: Edição concede mais poder que a necessidade de consulta."
     ],
-    "explanation": "Aplicar o menor nível de acesso suficiente: visualização para consulta, edição apenas quando necessária. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Aplicar o menor nível de acesso suficiente: visualização para consulta, edição apenas quando necessária. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
     "concept": "Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
-    "trap": "Evite o erro conceitual: A ausência de restrição extrapola a finalidade e pode divulgar conteúdo indevidamente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A ausência de restrição extrapola a finalidade e pode divulgar conteúdo indevidamente.",
     "examTip": "O acesso pode vir do arquivo, da pasta ou de um grupo; retirar um convite não implica cancelar todos os demais caminhos de acesso.",
-    "newExample": "No almoxarifado, registros de solicitações são organizados por responsáveis e prazos. Para comparar o problema, o setor emprega a seguinte regra técnica: Aplicar o menor nível de acesso suficiente: visualização para consulta, edição apenas quando necessária.",
-    "challenge": "No tema permissões, compartilhamento e transferência de propriedade, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Compartilhamento público sem restrições, para evitar convites” e apresente uma consequência prática.",
+    "newExample": "Uma comissão externa precisa apenas examinar um edital em elaboração. O setor concede acesso de leitura ao arquivo específico e mantém a edição restrita aos responsáveis pela minuta.",
+    "challenge": "Quando a chefia solicita consulta a um relatório sem autorização para ajustes, qual papel de compartilhamento oferece a permissão necessária com menor alcance?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -188,17 +188,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar I é V, pois O acesso pode ser concedido por vários caminhos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois Edição e propriedade são papéis diferentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois Tipo de conta, domínio e política institucional limitam ações. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: É necessário avaliar origem das permissões e limites administrativos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: O acesso pode ser concedido por vários caminhos.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Edição e propriedade são papéis diferentes.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: Tipo de conta, domínio e política institucional limitam ações.",
+      "Correta: É necessário avaliar origem das permissões e limites administrativos."
     ],
-    "explanation": "Sequência V – F – V. É necessário avaliar origem das permissões e limites administrativos. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. É necessário avaliar origem das permissões e limites administrativos. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
     "concept": "Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar I é V, pois O acesso pode ser concedido por vários caminhos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: O acesso pode ser concedido por vários caminhos.",
     "examTip": "O acesso pode vir do arquivo, da pasta ou de um grupo; retirar um convite não implica cancelar todos os demais caminhos de acesso.",
-    "newExample": "Na diretoria de ensino, duas pessoas trabalham num parecer e registram ajustes. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. É necessário avaliar origem das permissões e limites administrativos.",
-    "challenge": "No tema permissões, compartilhamento e transferência de propriedade, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “F – F – V” e apresente uma consequência prática.",
+    "newExample": "Um colaborador perde convite individual a uma pasta, mas permanece em um grupo com acesso ao material. A equipe verifica o caminho de permissão herdada e as políticas do domínio antes de declarar a revogação completa.",
+    "challenge": "O acesso de uma pessoa persiste depois de sua remoção da lista direta de um arquivo. Que outras fontes de permissão devem ser conferidas antes de concluir que houve falha?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -218,17 +218,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A existência de link restrito não necessariamente revoga outros caminhos autorizados de acesso. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O princípio de acesso mínimo reduz alterações não previstas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A permissão externa depende de classificação e regras institucionais. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Um arquivo pode ser acessado por permissões indiretas. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: A existência de link restrito não necessariamente revoga outros caminhos autorizados de acesso.",
+      "Incorreta: O princípio de acesso mínimo reduz alterações não previstas.",
+      "Incorreta: A permissão externa depende de classificação e regras institucionais.",
+      "Incorreta: Um arquivo pode ser acessado por permissões indiretas."
     ],
-    "explanation": "A alternativa incorreta é ignorar permissões herdadas ao avaliar exposição do arquivo. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A alternativa incorreta é ignorar permissões herdadas ao avaliar exposição do arquivo. Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
     "concept": "Permissões definem o que cada pessoa pode fazer; propriedade e possibilidade de transferência variam com tipo de conta, pasta e política institucional.",
-    "trap": "Evite o erro conceitual: O princípio de acesso mínimo reduz alterações não previstas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O princípio de acesso mínimo reduz alterações não previstas.",
     "examTip": "O acesso pode vir do arquivo, da pasta ou de um grupo; retirar um convite não implica cancelar todos os demais caminhos de acesso.",
-    "newExample": "Na gestão de pessoas, a coordenação revisa acessos e versões de um processo. Para decidir o problema, o setor emprega a seguinte regra técnica: A alternativa incorreta é ignorar permissões herdadas ao avaliar exposição do arquivo.",
-    "challenge": "No tema permissões, compartilhamento e transferência de propriedade, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Selecionar o menor papel necessário, como leitura quando não há edição” e apresente uma consequência prática.",
+    "newExample": "Antes de enviar planilha a um prestador, a secretaria verifica se há acesso público por link, permissões de pastas superiores e grupos com autorização. Restringir uma forma de compartilhamento não revoga necessariamente as demais.",
+    "challenge": "Um arquivo aparece como restrito, mas um integrante de grupo ainda consegue abri-lo. Descreva como investigar o alcance do acesso sem alterar indiscriminadamente as permissões da equipe.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -246,15 +246,15 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O modo Sugestões apresenta propostas de edição que podem ser aceitas ou rejeitadas por colaboradores autorizados. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O modo Sugestões apresenta propostas de edição que podem ser aceitas ou rejeitadas por colaboradores autorizados. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: O modo Sugestões apresenta propostas de edição que podem ser aceitas ou rejeitadas por colaboradores autorizados.",
+      "Incorreta: Uma sugestão pendente pode exigir aceitação ou rejeição antes de se incorporar ao texto; negá-lo trataria uma proposta como se fosse alteração definitiva."
     ],
-    "explanation": "CERTO: O modo Sugestões apresenta propostas de edição que podem ser aceitas ou rejeitadas por colaboradores autorizados. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: O modo Sugestões apresenta propostas de edição que podem ser aceitas ou rejeitadas por colaboradores autorizados. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
     "concept": "Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
-    "trap": "Evite o erro conceitual: O modo Sugestões apresenta propostas de edição que podem ser aceitas ou rejeitadas por colaboradores autorizados. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Uma sugestão pendente pode exigir aceitação ou rejeição antes de se incorporar ao texto; negá-lo trataria uma proposta como se fosse alteração definitiva.",
     "examTip": "Comentário conversa; sugestão propõe; edição modifica. Permissões determinam quais ações o colaborador consegue realizar.",
-    "newExample": "No departamento de extensão, uma equipe compartilha relatório sem conceder edição a terceiros. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: O modo Sugestões apresenta propostas de edição que podem ser aceitas ou rejeitadas por colaboradores autorizados.",
-    "challenge": "No tema comentários, sugestões e edição simultânea, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Na revisão de um regulamento, uma assistente sugere substituir um termo; a alteração fica sinalizada para avaliação da coordenação antes de passar a compor a redação aceita.",
+    "challenge": "Se três pessoas propuserem redações diferentes para a mesma frase, o que distingue uma sugestão pendente de uma edição já incorporada ao texto oficial?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -274,17 +274,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: Versões e pastas não equivalem a instrumentos de comentário e proposta de texto. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Atalhos e cópias atuam na organização de arquivos, não nas propostas de revisão textual. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Comentários abrem discussão; sugestões propõem mudanças controladas no conteúdo. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Exportar ou imprimir não abre fluxo de revisão colaborativa. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Versões e pastas não equivalem a instrumentos de comentário e proposta de texto.",
+      "Incorreta: Atalhos e cópias atuam na organização de arquivos, não nas propostas de revisão textual.",
+      "Correta: Comentários abrem discussão; sugestões propõem mudanças controladas no conteúdo.",
+      "Incorreta: Exportar ou imprimir não abre fluxo de revisão colaborativa."
     ],
-    "explanation": "Comentário debate questão; sugestão apresenta redação alternativa à aprovação. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Comentário debate questão; sugestão apresenta redação alternativa à aprovação. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
     "concept": "Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
-    "trap": "Evite o erro conceitual: Versões e pastas não equivalem a instrumentos de comentário e proposta de texto. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Versões e pastas não equivalem a instrumentos de comentário e proposta de texto.",
     "examTip": "Comentário conversa; sugestão propõe; edição modifica. Permissões determinam quais ações o colaborador consegue realizar.",
-    "newExample": "No almoxarifado, registros de solicitações são organizados por responsáveis e prazos. Para comparar o problema, o setor emprega a seguinte regra técnica: Comentário debate questão; sugestão apresenta redação alternativa à aprovação.",
-    "challenge": "No tema comentários, sugestões e edição simultânea, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “versão; pasta” e apresente uma consequência prática.",
+    "newExample": "Uma revisora insere comentário questionando a data de vigência da portaria e propõe, em modo de sugestão, trocar a redação de um artigo. O comentário não altera o artigo, e a sugestão requer decisão do revisor.",
+    "challenge": "Em uma minuta compartilhada, quando vale usar comentário e quando vale usar sugestão de alteração? Explique o efeito de cada recurso sobre o texto principal.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -304,17 +304,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: I e III são corretas; sugestão pendente não comprova aprovação. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Colaboração em tempo real não garante correção material da norma. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: A observação pode ser registrada em discussão à parte. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Uma sugestão necessita aceitação para ser definitivamente incorporada. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: I e III são corretas; sugestão pendente não comprova aprovação.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Colaboração em tempo real não garante correção material da norma.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: A observação pode ser registrada em discussão à parte.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Uma sugestão necessita aceitação para ser definitivamente incorporada."
     ],
-    "explanation": "I e III são corretas; sugestão pendente não comprova aprovação. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são corretas; sugestão pendente não comprova aprovação. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
     "concept": "Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva III: Colaboração em tempo real não garante correção material da norma. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva III: Colaboração em tempo real não garante correção material da norma.",
     "examTip": "Comentário conversa; sugestão propõe; edição modifica. Permissões determinam quais ações o colaborador consegue realizar.",
-    "newExample": "Na diretoria de ensino, duas pessoas trabalham num parecer e registram ajustes. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são corretas; sugestão pendente não comprova aprovação.",
-    "challenge": "No tema comentários, sugestões e edição simultânea, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas I” e apresente uma consequência prática.",
+    "newExample": "Uma equipe trabalha simultaneamente na ata da reunião. Mesmo com comentários resolvidos e sugestões aceitas, a secretaria realiza conferência final de nomes, datas e deliberações antes da publicação.",
+    "challenge": "Por que a edição simultânea não substitui a revisão final de um ato oficial? Use a diferença entre comentário, sugestão pendente e alteração aceita em sua justificativa.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -334,17 +334,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: Pendências precisam de decisão adequada. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Comentários podem registrar dúvidas e solicitações de evidência. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Comentar não altera automaticamente o trecho e não substitui aprovação responsável. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A sugestão permite revisão antes de incorporar alteração. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Pendências precisam de decisão adequada.",
+      "Incorreta: Comentários podem registrar dúvidas e solicitações de evidência.",
+      "Correta: Comentar não altera automaticamente o trecho e não substitui aprovação responsável.",
+      "Incorreta: A sugestão permite revisão antes de incorporar alteração."
     ],
-    "explanation": "A exceção é confundir observação com revisão efetiva e homologação do conteúdo. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção é confundir observação com revisão efetiva e homologação do conteúdo. Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
     "concept": "Comentário debate ou solicita revisão; sugestão propõe alteração a aceitar/rejeitar; edição aplica mudanças no conteúdo com permissões apropriadas.",
-    "trap": "Evite o erro conceitual: Pendências precisam de decisão adequada. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Pendências precisam de decisão adequada.",
     "examTip": "Comentário conversa; sugestão propõe; edição modifica. Permissões determinam quais ações o colaborador consegue realizar.",
-    "newExample": "Na gestão de pessoas, a coordenação revisa acessos e versões de um processo. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção é confundir observação com revisão efetiva e homologação do conteúdo.",
-    "challenge": "No tema comentários, sugestões e edição simultânea, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Conferir sugestões pendentes antes de considerar o documento finalizado” e apresente uma consequência prática.",
+    "newExample": "Um comentário avisa que falta o número de um processo, mas o texto ainda permanece incompleto. A equipe só considera a correção encerrada depois de inserir a informação correta e confirmar a revisão.",
+    "challenge": "Uma pessoa marca como resolvido o comentário “verificar valor” sem alterar o valor incorreto no documento. Como você avaliaria a suficiência dessa ação?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -362,15 +362,15 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: O atalho referencia o recurso original; uma duplicação exige operação de cópia distinta com ciclo próprio de alterações. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: O atalho referencia o recurso original; uma duplicação exige operação de cópia distinta com ciclo próprio de alterações. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Atalho aponta para o arquivo de destino, não cria uma cópia independente e editável; aceitar a afirmação confundiria referência com duplicação de conteúdo.",
+      "Correta: O atalho referencia o recurso original; uma duplicação exige operação de cópia distinta com ciclo próprio de alterações."
     ],
-    "explanation": "ERRADO: O atalho referencia o recurso original; uma duplicação exige operação de cópia distinta com ciclo próprio de alterações. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: O atalho referencia o recurso original; uma duplicação exige operação de cópia distinta com ciclo próprio de alterações. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
     "concept": "Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
-    "trap": "Evite o erro conceitual: O atalho referencia o recurso original; uma duplicação exige operação de cópia distinta com ciclo próprio de alterações. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Atalho aponta para o arquivo de destino, não cria uma cópia independente e editável; aceitar a afirmação confundiria referência com duplicação de conteúdo.",
     "examTip": "Pasta não é sinônimo de permissão mínima; confirme herança de acessos, tipo de unidade e diferença entre atalho e cópia.",
-    "newExample": "No departamento de extensão, uma equipe compartilha relatório sem conceder edição a terceiros. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: O atalho referencia o recurso original; uma duplicação exige operação de cópia distinta com ciclo próprio de alterações.",
-    "challenge": "No tema organização de equipes e arquivos comuns, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "A equipe cria um atalho na pasta “Projetos em andamento” apontando para um relatório armazenado em outra pasta. Alterar o arquivo original pode refletir no acesso pelo atalho, pois não foi criada cópia independente.",
+    "challenge": "Um usuário deseja trabalhar em uma versão isolada de uma planilha e cria um atalho. Por que a operação não atende à intenção de obter arquivo separado para testes?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -390,17 +390,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Multiplicar cópias aumenta divergências e dificulta identificar fonte atual. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A gestão organizacional e os papéis de equipe reduzem dependência de propriedade individual. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A publicidade indiscriminada não é requisito de continuidade e amplia exposição. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A dependência de conta individual cria risco de continuidade. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Multiplicar cópias aumenta divergências e dificulta identificar fonte atual.",
+      "Correta: A gestão organizacional e os papéis de equipe reduzem dependência de propriedade individual.",
+      "Incorreta: A publicidade indiscriminada não é requisito de continuidade e amplia exposição.",
+      "Incorreta: A dependência de conta individual cria risco de continuidade."
     ],
-    "explanation": "A continuidade deve ser planejada com organização, acessos de equipe e gestão institucional. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A continuidade deve ser planejada com organização, acessos de equipe e gestão institucional. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
     "concept": "Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
-    "trap": "Evite o erro conceitual: Multiplicar cópias aumenta divergências e dificulta identificar fonte atual. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Multiplicar cópias aumenta divergências e dificulta identificar fonte atual.",
     "examTip": "Pasta não é sinônimo de permissão mínima; confirme herança de acessos, tipo de unidade e diferença entre atalho e cópia.",
-    "newExample": "No almoxarifado, registros de solicitações são organizados por responsáveis e prazos. Para comparar o problema, o setor emprega a seguinte regra técnica: A continuidade deve ser planejada com organização, acessos de equipe e gestão institucional.",
-    "challenge": "No tema organização de equipes e arquivos comuns, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Enviar versões por e-mail sempre que alguém altera documento” e apresente uma consequência prática.",
+    "newExample": "Quando uma servidora é transferida, os documentos da comissão continuam disponíveis aos membros autorizados em espaço de equipe administrado institucionalmente, sem depender apenas de sua pasta pessoal.",
+    "challenge": "Como organizar os documentos de uma comissão permanente para reduzir a dependência da conta de um único integrante, considerando as opções e políticas do órgão?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -420,17 +420,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Acesso à pasta e tipo de unidade exigem análise; atalho não é cópia. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois Atalho aponta para recurso existente e não implica duplicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois O recurso não é universal para todo tipo de conta. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois O compartilhamento de pasta pode conceder acesso a documentos internos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Acesso à pasta e tipo de unidade exigem análise; atalho não é cópia.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Atalho aponta para recurso existente e não implica duplicação.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição III, cujo valor é V: O recurso não é universal para todo tipo de conta.",
+      "Incorreta: A sequência alternativa julga incorretamente a proposição I, cujo valor é V: O compartilhamento de pasta pode conceder acesso a documentos internos."
     ],
-    "explanation": "Sequência V – F – V. Acesso à pasta e tipo de unidade exigem análise; atalho não é cópia. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. Acesso à pasta e tipo de unidade exigem análise; atalho não é cópia. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
     "concept": "Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Atalho aponta para recurso existente e não implica duplicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A sequência alternativa julga incorretamente a proposição II, cujo valor é F: Atalho aponta para recurso existente e não implica duplicação.",
     "examTip": "Pasta não é sinônimo de permissão mínima; confirme herança de acessos, tipo de unidade e diferença entre atalho e cópia.",
-    "newExample": "Na diretoria de ensino, duas pessoas trabalham num parecer e registram ajustes. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. Acesso à pasta e tipo de unidade exigem análise; atalho não é cópia.",
-    "challenge": "No tema organização de equipes e arquivos comuns, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – V – V” e apresente uma consequência prática.",
+    "newExample": "Um documento em pasta compartilhada pode herdar permissões dos membros autorizados. Um atalho aponta para seu destino, e nem todas as organizações oferecem as mesmas funções de unidades compartilhadas.",
+    "challenge": "Uma equipe utiliza atalhos e permissões de pasta para organizar relatórios. Como distinguir a localização aparente do arquivo de seu proprietário e do controle real de acesso?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -450,17 +450,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Nomes coerentes facilitam pesquisa e minimização de dados. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Conceder acesso ao conjunto pode expor arquivos além da necessidade. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: As operações têm efeitos diferentes sobre versões e organização. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Acessos antigos podem permanecer se não forem revistos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Nomes coerentes facilitam pesquisa e minimização de dados.",
+      "Correta: Conceder acesso ao conjunto pode expor arquivos além da necessidade.",
+      "Incorreta: As operações têm efeitos diferentes sobre versões e organização.",
+      "Incorreta: Acessos antigos podem permanecer se não forem revistos."
     ],
-    "explanation": "É inadequado ampliar o acesso à pasta sem avaliar o alcance dos demais documentos. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "É inadequado ampliar o acesso à pasta sem avaliar o alcance dos demais documentos. Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
     "concept": "Pasta organiza objetos e herança de acesso; unidade compartilhada atende ao trabalho de uma equipe com regras próprias de propriedade e gestão.",
-    "trap": "Evite o erro conceitual: Nomes coerentes facilitam pesquisa e minimização de dados. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Nomes coerentes facilitam pesquisa e minimização de dados.",
     "examTip": "Pasta não é sinônimo de permissão mínima; confirme herança de acessos, tipo de unidade e diferença entre atalho e cópia.",
-    "newExample": "Na gestão de pessoas, a coordenação revisa acessos e versões de um processo. Para decidir o problema, o setor emprega a seguinte regra técnica: É inadequado ampliar o acesso à pasta sem avaliar o alcance dos demais documentos.",
-    "challenge": "No tema organização de equipes e arquivos comuns, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Padronizar nomes por processo e ano sem expor dados pessoais desnecessários” e apresente uma consequência prática.",
+    "newExample": "Para que uma assessoria leia uma única minuta, o responsável compartilha somente esse documento, em vez de expor a pasta que contém também outros processos e dados restritos.",
+    "challenge": "Se um fornecedor precisa consultar apenas o termo de referência, que risco surge ao compartilhar toda a pasta do processo e qual alternativa reduz o escopo da permissão?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -478,15 +478,15 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O histórico permite consultar estados anteriores de um arquivo conforme permissões e recursos do serviço. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O histórico permite consultar estados anteriores de um arquivo conforme permissões e recursos do serviço. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: O histórico permite consultar estados anteriores de um arquivo conforme permissões e recursos do serviço.",
+      "Incorreta: O histórico de versões pode permitir consultar ou restaurar estados anteriores do mesmo documento; negar a possibilidade ignora o registro de alterações mantido pelo serviço."
     ],
-    "explanation": "CERTO: O histórico permite consultar estados anteriores de um arquivo conforme permissões e recursos do serviço. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: O histórico permite consultar estados anteriores de um arquivo conforme permissões e recursos do serviço. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
     "concept": "Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
-    "trap": "Evite o erro conceitual: O histórico permite consultar estados anteriores de um arquivo conforme permissões e recursos do serviço. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: O histórico de versões pode permitir consultar ou restaurar estados anteriores do mesmo documento; negar a possibilidade ignora o registro de alterações mantido pelo serviço.",
     "examTip": "Histórico, cópia e restauração são ações distintas; confira impacto sobre trabalho mais recente e os acessos disponíveis.",
-    "newExample": "No departamento de extensão, uma equipe compartilha relatório sem conceder edição a terceiros. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: O histórico permite consultar estados anteriores de um arquivo conforme permissões e recursos do serviço.",
-    "challenge": "No tema versionamento, atividades e resolução de conflitos, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Uma versão de ontem de um regulamento está acessível no histórico do Google Documentos, embora o arquivo atual tenha sido alterado hoje. A equipe consegue comparar redações sem criar nomes “definitivo-final-2”.",
+    "challenge": "Uma coordenação quer identificar quem alterou determinado parágrafo e quando ocorreu a mudança. Que papel pode ter o histórico de versões nessa verificação?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -506,17 +506,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: Uma restauração integral pode afetar trabalho recente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Excluir o arquivo pode comprometer rastreabilidade e continuidade. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A comparação permite escolher recuperação localizada em vez de restaurar indiscriminadamente todo o estado antigo. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Cópias paralelas não identificam automaticamente a revisão correta. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Uma restauração integral pode afetar trabalho recente.",
+      "Incorreta: Excluir o arquivo pode comprometer rastreabilidade e continuidade.",
+      "Correta: A comparação permite escolher recuperação localizada em vez de restaurar indiscriminadamente todo o estado antigo.",
+      "Incorreta: Cópias paralelas não identificam automaticamente a revisão correta."
     ],
-    "explanation": "O histórico deve apoiar recuperação controlada, considerando impacto sobre mudanças posteriores. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "O histórico deve apoiar recuperação controlada, considerando impacto sobre mudanças posteriores. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
     "concept": "Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
-    "trap": "Evite o erro conceitual: Uma restauração integral pode afetar trabalho recente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: Uma restauração integral pode afetar trabalho recente.",
     "examTip": "Histórico, cópia e restauração são ações distintas; confira impacto sobre trabalho mais recente e os acessos disponíveis.",
-    "newExample": "No almoxarifado, registros de solicitações são organizados por responsáveis e prazos. Para comparar o problema, o setor emprega a seguinte regra técnica: O histórico deve apoiar recuperação controlada, considerando impacto sobre mudanças posteriores.",
-    "challenge": "No tema versionamento, atividades e resolução de conflitos, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Restaurar todo o documento sem olhar alterações posteriores” e apresente uma consequência prática.",
+    "newExample": "O texto de uma ata perdeu uma justificativa importante após revisão. Antes de restaurar todo o documento, a secretária consulta uma versão anterior e recupera apenas o parágrafo necessário na versão atual.",
+    "challenge": "Você encontra um trecho correto numa versão antiga, mas o documento já recebeu melhorias em outras seções. Qual abordagem evita descartar inadvertidamente essas melhorias?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -536,17 +536,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Uma cópia cria outro arquivo; restauração atua sobre o objeto original. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O serviço registra estados históricos conforme suas regras. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A restauração pode alterar o estado atual e exigir reconciliação de mudanças recentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: I e III são corretas; restauração exige cuidado com edições posteriores. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Uma cópia cria outro arquivo; restauração atua sobre o objeto original.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O serviço registra estados históricos conforme suas regras.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A restauração pode alterar o estado atual e exigir reconciliação de mudanças recentes.",
+      "Correta: I e III são corretas; restauração exige cuidado com edições posteriores."
     ],
-    "explanation": "I e III são corretas; restauração exige cuidado com edições posteriores. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "I e III são corretas; restauração exige cuidado com edições posteriores. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
     "concept": "Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva III: Uma cópia cria outro arquivo; restauração atua sobre o objeto original. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A combinação inclui ou exclui indevidamente a assertiva III: Uma cópia cria outro arquivo; restauração atua sobre o objeto original.",
     "examTip": "Histórico, cópia e restauração são ações distintas; confira impacto sobre trabalho mais recente e os acessos disponíveis.",
-    "newExample": "Na diretoria de ensino, duas pessoas trabalham num parecer e registram ajustes. Para avaliar o problema, o setor emprega a seguinte regra técnica: I e III são corretas; restauração exige cuidado com edições posteriores.",
-    "challenge": "No tema versionamento, atividades e resolução de conflitos, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas I” e apresente uma consequência prática.",
+    "newExample": "Uma minuta sofre alterações pela manhã e à tarde. Recuperar o documento inteiro de um estado anterior tem efeito diferente de criar uma cópia de referência ou desfazer uma edição recente.",
+    "challenge": "Ao comparar Restaurar versão, Fazer uma cópia e Desfazer, que diferenças você consideraria para preservar o histórico e as contribuições feitas depois?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -566,17 +566,17 @@ export const INF_15_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A coordenação reduz conflitos de edição e perda de contexto. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A referência à decisão permite recuperar conteúdo correto. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Essas ações afetam objetos e escopos de alteração diferentes. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Restaurar pode substituir trabalho mais recente. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A coordenação reduz conflitos de edição e perda de contexto.",
+      "Incorreta: A referência à decisão permite recuperar conteúdo correto.",
+      "Correta: Essas ações afetam objetos e escopos de alteração diferentes.",
+      "Incorreta: Restaurar pode substituir trabalho mais recente."
     ],
-    "explanation": "A exceção é confundir ações distintas de edição, cópia e restauração. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A exceção é confundir ações distintas de edição, cópia e restauração. Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
     "concept": "Histórico de versões registra alterações de um mesmo arquivo; cópia separada e exclusão não são sinônimos de restaurar versão.",
-    "trap": "Evite o erro conceitual: A coordenação reduz conflitos de edição e perda de contexto. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Atenção à armadilha: A coordenação reduz conflitos de edição e perda de contexto.",
     "examTip": "Histórico, cópia e restauração são ações distintas; confira impacto sobre trabalho mais recente e os acessos disponíveis.",
-    "newExample": "Na gestão de pessoas, a coordenação revisa acessos e versões de um processo. Para decidir o problema, o setor emprega a seguinte regra técnica: A exceção é confundir ações distintas de edição, cópia e restauração.",
-    "challenge": "No tema versionamento, atividades e resolução de conflitos, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Comunicar colaboradores quando uma restauração afetar conteúdo conjunto” e apresente uma consequência prática.",
+    "newExample": "Dois setores divergem sobre a redação vigente. Em vez de assumir que Desfazer equivale a restaurar uma versão da semana anterior, consultam o histórico e registram a versão validada.",
+    "challenge": "Um colega propõe restaurar uma versão antiga sem verificar alterações posteriores. Que riscos devem ser analisados e que informações do histórico ajudariam na decisão?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
