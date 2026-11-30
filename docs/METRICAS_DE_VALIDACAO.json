@@ -1,0 +1,20 @@
+{
+  "module_count": 25,
+  "question_count": 500,
+  "subtopics": 125,
+  "corrected_questions": 80,
+  "rewritten_examples": 80,
+  "rewritten_challenges": 80,
+  "rewritten_comments": 80,
+  "command_fixes": 7,
+  "same_answer": 80,
+  "unique_new_examples": 80,
+  "unique_new_challenges": 80,
+  "target_boilerplate_comments": 0,
+  "other_modules_generic_challenges": 160,
+  "other_modules_short_explanations": 237,
+  "other_modules_exceto_without_word": 19,
+  "target_exceto_without_word": 0,
+  "independent_spot_checks": 6,
+  "association_items_formally_checked": 8
+}

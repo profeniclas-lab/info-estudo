@@ -14,15 +14,15 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. A proposição é tecnicamente defensável nas condições dadas. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. Negá-la confundiria as funções ou os limites dos recursos mencionados. A consequência indicada não resolve a situação descrita."
+      "Correta: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. Por isso a afirmação deve ser julgada CERTO.",
+      "Incorreta: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. Portanto o julgamento ERRADO contraria o efeito descrito."
     ],
-    "explanation": "CERTO: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "CERTO: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
     "concept": "Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
-    "trap": "Não confunda este recurso com: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. Negá-la confundiria as funções ou os limites dos recursos mencionados. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados. Portanto o julgamento ERRADO contraria o efeito descrito.",
     "examTip": "Tema = identidade; layout = arranjo; mestre = padronização; notas não são obrigatoriamente exibidas no slide.",
-    "newExample": "Em uma coordenação que apresenta indicadores, um problema do tema “Microsoft PowerPoint: slides, layouts e temas” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “CERTO: Tema e layout têm funções complementares: aparência geral e estrutura de espaços reservados” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma coordenação que apresenta indicadores precise resolver “Microsoft PowerPoint: slides, layouts e temas” e escolher entre “CERTO” e “ERRADO”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Uma apresentação institucional usa tema com fontes e cores padronizadas, enquanto os slides de título e gráficos têm layouts diferentes.",
+    "challenge": "Explique por que aplicar um tema comum não obriga que todos os slides tenham os mesmos espaços reservados.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -42,17 +42,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Editar o conteúdo de um slide não padroniza os demais. A consequência indicada não resolve a situação descrita.",
-      "Correta: Elementos comuns podem ser mantidos em estrutura compartilhada. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Isso aumenta retrabalho e o risco de desalinhamento. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: PDF não fornece o mecanismo de padronização de slides editáveis. A consequência indicada não resolve a situação descrita."
+      "Incorreta: Editar o conteúdo de um slide não padroniza os demais.",
+      "Correta: Elementos comuns podem ser mantidos em estrutura compartilhada.",
+      "Incorreta: Isso aumenta retrabalho e o risco de desalinhamento.",
+      "Incorreta: PDF não fornece o mecanismo de padronização de slides editáveis."
     ],
-    "explanation": "Padronização recorrente se beneficia do mestre/layout, não de repetição manual. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Padronização recorrente se beneficia do mestre/layout, não de repetição manual. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
     "concept": "Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
-    "trap": "Não confunda este recurso com: Editar o conteúdo de um slide não padroniza os demais. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Editar o conteúdo de um slide não padroniza os demais.",
     "examTip": "Tema = identidade; layout = arranjo; mestre = padronização; notas não são obrigatoriamente exibidas no slide.",
-    "newExample": "Em um departamento que publica slides, um problema do tema “Microsoft PowerPoint: slides, layouts e temas” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Padronização recorrente se beneficia do mestre/layout, não de repetição manual” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um departamento que publica slides precise resolver “Microsoft PowerPoint: slides, layouts e temas” e escolher entre “Configurar o Slide Mestre e os layouts associados” e “Alterar o texto do primeiro slide e esperar replicação automática”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "O logotipo de uma instituição deve aparecer no canto de cinquenta slides; o administrador configura o padrão no Slide Mestre.",
+    "challenge": "Se os títulos de todos os slides precisam manter fonte e posição uniformes, que recurso escolheria em vez de corrigir cada slide isoladamente?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -72,17 +72,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Item II deve ser F: Espaço reservado define região de conteúdo; tema define identidade visual. A consequência indicada não resolve a situação descrita.",
-      "Correta: É preciso distinguir organização, identidade e apoio ao apresentador. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Item III deve ser V: Notas e conteúdo projetado podem ser exibidos de modos diferentes. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: Item I deve ser V: Tema não impõe um único layout de conteúdo. A consequência indicada não resolve a situação descrita."
+      "Incorreta: Item II deve ser F: Espaço reservado define região de conteúdo; tema define identidade visual.",
+      "Correta: É preciso distinguir organização, identidade e apoio ao apresentador.",
+      "Incorreta: Item III deve ser V: Notas e conteúdo projetado podem ser exibidos de modos diferentes.",
+      "Incorreta: Item I deve ser V: Tema não impõe um único layout de conteúdo."
     ],
-    "explanation": "Sequência V – F – V. É preciso distinguir organização, identidade e apoio ao apresentador. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Sequência V – F – V. É preciso distinguir organização, identidade e apoio ao apresentador. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
     "concept": "Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
-    "trap": "Não confunda este recurso com: Item II deve ser F: Espaço reservado define região de conteúdo; tema define identidade visual. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Item II deve ser F: Espaço reservado define região de conteúdo; tema define identidade visual.",
     "examTip": "Tema = identidade; layout = arranjo; mestre = padronização; notas não são obrigatoriamente exibidas no slide.",
-    "newExample": "Em uma escola que revisa apresentação, um problema do tema “Microsoft PowerPoint: slides, layouts e temas” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Sequência V – F – V. É preciso distinguir organização, identidade e apoio ao apresentador” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma escola que revisa apresentação precise resolver “Microsoft PowerPoint: slides, layouts e temas” e escolher entre “V – F – V” e “V – V – V”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Uma equipe aplica um tema ao relatório e usa layouts de comparação, título e conteúdo, sem mudar o padrão de cores.",
+    "challenge": "Diferencie tema, layout e espaço reservado ao criar um slide com título, texto e dois gráficos.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -102,17 +102,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Facilita manutenção centralizada de elementos repetidos. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: Tema apoia uniformidade visual do material. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: A disposição de títulos e gráficos pode variar. A consequência indicada não resolve a situação descrita.",
-      "Correta: Tema regula aspectos visuais, não os dados tabulares. Esta é a interpretação técnica exigida pelo comando."
+      "Incorreta: Facilita manutenção centralizada de elementos repetidos.",
+      "Incorreta: Tema apoia uniformidade visual do material. Isso favorece a consistência visual em todos os slides.",
+      "Incorreta: A disposição de títulos e gráficos pode variar. Os layouts permitem distribuir elementos de modos diferentes.",
+      "Correta: Tema regula aspectos visuais, não os dados tabulares."
     ],
-    "explanation": "Temas atuam em apresentação visual, sem reescrever dados. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Temas atuam em apresentação visual, sem reescrever dados. Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
     "concept": "Tema define conjunto visual; layout dispõe espaços reservados; slide contém conteúdo; Slide Mestre ajuda a padronizar.",
-    "trap": "Não confunda este recurso com: Facilita manutenção centralizada de elementos repetidos. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Facilita manutenção centralizada de elementos repetidos.",
     "examTip": "Tema = identidade; layout = arranjo; mestre = padronização; notas não são obrigatoriamente exibidas no slide.",
-    "newExample": "Em um órgão que distribui material de treinamento, um problema do tema “Microsoft PowerPoint: slides, layouts e temas” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Temas atuam em apresentação visual, sem reescrever dados” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um órgão que distribui material de treinamento precise resolver “Microsoft PowerPoint: slides, layouts e temas” e escolher entre “Afirmar que mudar o tema modifica automaticamente todos os valores das tabelas” e “Usar modelo ou mestre para elementos comuns”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Após aplicar um tema, os gráficos mantêm seus valores de origem; a equipe precisa revisar a apresentação para verificar legibilidade.",
+    "challenge": "Por que não se deve supor que alterar a aparência do slide recalcula automaticamente os números de uma tabela inserida?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -130,15 +130,15 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. A proposição apresentada é generalização ou equivalência incorreta. A consequência indicada não resolve a situação descrita.",
-      "Correta: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. O julgamento ERRADO é sustentado pela distinção explicitada. Esta é a interpretação técnica exigida pelo comando."
+      "Incorreta: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. A generalização do enunciado não se sustenta, então não pode ser CERTO.",
+      "Correta: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. Por isso o julgamento correto da proposição é ERRADO."
     ],
-    "explanation": "ERRADO: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "ERRADO: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
     "concept": "Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
-    "trap": "Não confunda este recurso com: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. A proposição apresentada é generalização ou equivalência incorreta. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão. A generalização do enunciado não se sustenta, então não pode ser CERTO.",
     "examTip": "Gráfico compara padrões; tabela fornece valores exatos; agrupamento muda a manipulação visual, não a estrutura dos dados.",
-    "newExample": "Em uma coordenação que apresenta indicadores, um problema do tema “Inserção de tabelas, imagens e gráficos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “ERRADO: Imagem é objeto gráfico, não uma estrutura de células editáveis por padrão” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma coordenação que apresenta indicadores precise resolver “Inserção de tabelas, imagens e gráficos” e escolher entre “ERRADO” e “CERTO”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Uma imagem de uma planilha no slide pode ser redimensionada, mas isso não a transforma em células editáveis como numa tabela nativa.",
+    "challenge": "Qual seria a vantagem de inserir uma tabela editável em vez de uma captura de tela quando valores precisam ser corrigidos até a reunião?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -158,17 +158,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Gráfico enfatiza relações, enquanto tabela conserva dados em estrutura tabular. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Rodapé é região de informação, e animação movimenta objetos. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: Vídeo e tema não correspondem ao conjunto da definição. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: Transição atua entre slides, não organiza dados exatos. A consequência indicada não resolve a situação descrita."
+      "Correta: Gráfico enfatiza relações, enquanto tabela conserva dados em estrutura tabular.",
+      "Incorreta: Rodapé é região de informação, e animação movimenta objetos.",
+      "Incorreta: Vídeo e tema não correspondem ao conjunto da definição.",
+      "Incorreta: Transição atua entre slides, não organiza dados exatos."
     ],
-    "explanation": "Gráficos e tabelas atendem a finalidades diferentes ao apresentar dados. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Gráficos e tabelas atendem a finalidades diferentes ao apresentar dados. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
     "concept": "Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
-    "trap": "Não confunda este recurso com: Rodapé é região de informação, e animação movimenta objetos. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Rodapé é região de informação, e animação movimenta objetos.",
     "examTip": "Gráfico compara padrões; tabela fornece valores exatos; agrupamento muda a manipulação visual, não a estrutura dos dados.",
-    "newExample": "Em um departamento que publica slides, um problema do tema “Inserção de tabelas, imagens e gráficos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Gráficos e tabelas atendem a finalidades diferentes ao apresentar dados” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um departamento que publica slides precise resolver “Inserção de tabelas, imagens e gráficos” e escolher entre “gráfico; tabela” e “rodapé; animação”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "A equipe usa gráfico de barras para comparar atendimentos por setor e tabela para mostrar os valores exatos de cada mês.",
+    "challenge": "Em que situação escolheria uma tabela e em qual preferiria um gráfico para comunicar cinco categorias de despesas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -188,17 +188,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A assertiva III foi classificada incorretamente: Descrição pode transmitir o significado do visual a leitores de tela. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: A assertiva I foi classificada incorretamente: O agrupamento atua em edição e posicionamento. A consequência indicada não resolve a situação descrita.",
-      "Correta: Posicionamento, corte, escala e acessibilidade são operações diferentes. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: A assertiva II foi classificada incorretamente: Corte altera a região exibida; redução muda dimensões. A consequência indicada não resolve a situação descrita."
+      "Incorreta: A assertiva III foi classificada incorretamente: Descrição pode transmitir o significado do visual a leitores de tela.",
+      "Incorreta: A assertiva I foi classificada incorretamente: O agrupamento atua em edição e posicionamento.",
+      "Correta: Posicionamento, corte, escala e acessibilidade são operações diferentes.",
+      "Incorreta: A assertiva II foi classificada incorretamente: Corte altera a região exibida; redução muda dimensões."
     ],
-    "explanation": "Posicionamento, corte, escala e acessibilidade são operações diferentes. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Posicionamento, corte, escala e acessibilidade são operações diferentes. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
     "concept": "Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
-    "trap": "Não confunda este recurso com: A assertiva III foi classificada incorretamente: Descrição pode transmitir o significado do visual a leitores de tela. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: A assertiva III foi classificada incorretamente: Descrição pode transmitir o significado do visual a leitores de tela.",
     "examTip": "Gráfico compara padrões; tabela fornece valores exatos; agrupamento muda a manipulação visual, não a estrutura dos dados.",
-    "newExample": "Em uma escola que revisa apresentação, um problema do tema “Inserção de tabelas, imagens e gráficos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Posicionamento, corte, escala e acessibilidade são operações diferentes” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma escola que revisa apresentação precise resolver “Inserção de tabelas, imagens e gráficos” e escolher entre “Apenas I e III” e “Apenas I”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um conjunto de ícones é agrupado para mover-se em bloco; uma fotografia é recortada sem distorcer necessariamente sua escala.",
+    "challenge": "Explique a diferença entre agrupar, redimensionar e recortar objetos e como o texto alternativo pode apoiar leitores de tela.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -218,17 +218,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: “Gráfico” corresponde à definição “Exibir comparação de grandezas”, não à letra D. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: “Tabela” corresponde à definição “Organizar campos exatos em células”, não à letra A. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: “Texto alternativo” corresponde à definição “Descrever elemento visual significativo”, não à letra B. A consequência indicada não resolve a situação descrita.",
-      "Correta: Tabela, gráfico, acessibilidade e agrupamento têm objetivos próprios. Esta é a interpretação técnica exigida pelo comando."
+      "Incorreta: “Gráfico” corresponde à definição “Exibir comparação de grandezas”, não à letra D.",
+      "Incorreta: “Tabela” corresponde à definição “Organizar campos exatos em células”, não à letra A.",
+      "Incorreta: “Texto alternativo” corresponde à definição “Descrever elemento visual significativo”, não à letra B.",
+      "Correta: Tabela, gráfico, acessibilidade e agrupamento têm objetivos próprios."
     ],
-    "explanation": "Tabela, gráfico, acessibilidade e agrupamento têm objetivos próprios. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Tabela, gráfico, acessibilidade e agrupamento têm objetivos próprios. Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
     "concept": "Tabela organiza dados; gráfico mostra relações; imagem ilustra; objetos inseridos têm formatação e posicionamento próprios.",
-    "trap": "Não confunda este recurso com: “Gráfico” corresponde à definição “Exibir comparação de grandezas”, não à letra D. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: “Gráfico” corresponde à definição “Exibir comparação de grandezas”, não à letra D.",
     "examTip": "Gráfico compara padrões; tabela fornece valores exatos; agrupamento muda a manipulação visual, não a estrutura dos dados.",
-    "newExample": "Em um órgão que distribui material de treinamento, um problema do tema “Inserção de tabelas, imagens e gráficos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Tabela, gráfico, acessibilidade e agrupamento têm objetivos próprios” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um órgão que distribui material de treinamento precise resolver “Inserção de tabelas, imagens e gráficos” e escolher entre “1–C; 2–A; 3–D; 4–B” e “1–C; 2–D; 3–A; 4–B”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Uma apresentação contém tabela de prazos, gráfico de evolução, descrições alternativas das imagens e grupos de elementos de navegação.",
+    "challenge": "Associe a quatro objetivos distintos — comparação, exatidão, acessibilidade e manipulação conjunta — os objetos que devem ser usados.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -246,15 +246,15 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O alvo do efeito determina a distinção entre animação interna e transição. A proposição é tecnicamente defensável nas condições dadas. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: O alvo do efeito determina a distinção entre animação interna e transição. Negá-la confundiria as funções ou os limites dos recursos mencionados. A consequência indicada não resolve a situação descrita."
+      "Correta: O alvo do efeito determina a distinção entre animação interna e transição. Por isso a afirmação deve ser julgada CERTO.",
+      "Incorreta: O alvo do efeito determina a distinção entre animação interna e transição. Portanto o julgamento ERRADO contraria o efeito descrito."
     ],
-    "explanation": "CERTO: O alvo do efeito determina a distinção entre animação interna e transição. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "CERTO: O alvo do efeito determina a distinção entre animação interna e transição. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
     "concept": "Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
-    "trap": "Não confunda este recurso com: O alvo do efeito determina a distinção entre animação interna e transição. Negá-la confundiria as funções ou os limites dos recursos mencionados. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: O alvo do efeito determina a distinção entre animação interna e transição. Portanto o julgamento ERRADO contraria o efeito descrito.",
     "examTip": "Transição = entre slides; animação = dentro do slide; PDF não reproduz normalmente os efeitos interativos.",
-    "newExample": "Em uma coordenação que apresenta indicadores, um problema do tema “Transições, animações e apresentação” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “CERTO: O alvo do efeito determina a distinção entre animação interna e transição” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma coordenação que apresenta indicadores precise resolver “Transições, animações e apresentação” e escolher entre “CERTO” e “ERRADO”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Entre slides usa-se uma transição; para revelar uma caixa de texto dentro de um slide pode-se aplicar uma animação.",
+    "challenge": "Num treinamento, o gráfico deve aparecer após o título, mas não ocorre troca de slide. Qual efeito configura essa sequência?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -274,17 +274,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: Ordenação de dados não controla a exibição do título. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: PDF normalmente não reproduz a animação do arquivo editável. A consequência indicada não resolve a situação descrita.",
-      "Correta: O efeito muda a entrada ou comportamento de elemento do slide. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Não houve troca de slide na situação narrada. A consequência indicada não resolve a situação descrita."
+      "Incorreta: Ordenação de dados não controla a exibição do título.",
+      "Incorreta: PDF normalmente não reproduz a animação do arquivo editável.",
+      "Correta: O efeito muda a entrada ou comportamento de elemento do slide.",
+      "Incorreta: Não houve troca de slide na situação narrada. O gráfico e o título pertencem ao mesmo slide."
     ],
-    "explanation": "Efeito em objeto no mesmo slide é animação, não transição. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Efeito em objeto no mesmo slide é animação, não transição. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
     "concept": "Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
-    "trap": "Não confunda este recurso com: Ordenação de dados não controla a exibição do título. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Ordenação de dados não controla a exibição do título.",
     "examTip": "Transição = entre slides; animação = dentro do slide; PDF não reproduz normalmente os efeitos interativos.",
-    "newExample": "Em um departamento que publica slides, um problema do tema “Transições, animações e apresentação” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Efeito em objeto no mesmo slide é animação, não transição” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um departamento que publica slides precise resolver “Transições, animações e apresentação” e escolher entre “Animação aplicada ao objeto do título” e “Classificação de linhas da planilha”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Durante uma reunião, o título surge depois de um gráfico no próprio slide por meio de uma animação de entrada.",
+    "challenge": "Se o título está visível no mesmo slide e surge apenas depois de um clique, isso corresponde a animação ou transição? Justifique.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -304,17 +304,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Item I deve ser V: A transição rege a passagem entre slides. A consequência indicada não resolve a situação descrita.",
-      "Correta: Transição e animação têm alvos distintos; a saída em PDF perde efeitos dinâmicos usuais. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Item II deve ser V: Efeito em objeto interno é animação. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: Item III deve ser F: PDF comum apresenta páginas estáticas, sem reproduzir efeitos do PowerPoint. A consequência indicada não resolve a situação descrita."
+      "Incorreta: Item I deve ser V: A transição rege a passagem entre slides.",
+      "Correta: Transição e animação têm alvos distintos; a saída em PDF perde efeitos dinâmicos usuais.",
+      "Incorreta: Item II deve ser V: Efeito em objeto interno é animação.",
+      "Incorreta: Item III deve ser F: PDF comum apresenta páginas estáticas, sem reproduzir efeitos do PowerPoint."
     ],
-    "explanation": "Sequência V – V – F. Transição e animação têm alvos distintos; a saída em PDF perde efeitos dinâmicos usuais. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Sequência V – V – F. Transição e animação têm alvos distintos; a saída em PDF perde efeitos dinâmicos usuais. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
     "concept": "Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
-    "trap": "Não confunda este recurso com: Item I deve ser V: A transição rege a passagem entre slides. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Item I deve ser V: A transição rege a passagem entre slides.",
     "examTip": "Transição = entre slides; animação = dentro do slide; PDF não reproduz normalmente os efeitos interativos.",
-    "newExample": "Em uma escola que revisa apresentação, um problema do tema “Transições, animações e apresentação” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Sequência V – V – F. Transição e animação têm alvos distintos; a saída em PDF perde efeitos dinâmicos usuais” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma escola que revisa apresentação precise resolver “Transições, animações e apresentação” e escolher entre “V – V – F” e “F – V – F”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "A secretaria usa uma transição suave entre o slide 1 e 2, uma animação para destacar itens do slide 2 e exporta o documento para PDF.",
+    "challenge": "Quais comportamentos dinâmicos provavelmente não poderão ser demonstrados da mesma forma num PDF estático de slides?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -325,7 +325,7 @@ export const INF_24_QUESTIONS = Object.freeze([
     "topic": "Transições, animações e apresentação",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Sobre efeitos e modos de apresentação, qual afirmação é incorreta?",
+    "stem": "Sobre efeitos e modos de apresentação, todas as afirmações abaixo são corretas, EXCETO:",
     "options": [
       "Uma transição é sempre o movimento de um objeto dentro do mesmo slide.",
       "Uma animação pode ser aplicada ao texto de um slide.",
@@ -334,17 +334,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Isso descreve animação, não troca entre slides. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Objetos de texto podem receber efeitos. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: Algumas configurações permitem apoio em tela diferente. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: A passagem entre slides pode usar propriedades de tempo. A consequência indicada não resolve a situação descrita."
+      "Correta: Isso descreve animação, não troca entre slides. Transição é o efeito na mudança entre slides.",
+      "Incorreta: Objetos de texto podem receber efeitos. Esse movimento dentro do slide é uma animação de objeto.",
+      "Incorreta: Algumas configurações permitem apoio em tela diferente.",
+      "Incorreta: A passagem entre slides pode usar propriedades de tempo."
     ],
-    "explanation": "Transição opera na mudança entre slides, enquanto animação age em objetos internos. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Transição opera na mudança entre slides, enquanto animação age em objetos internos. Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
     "concept": "Transição atua na passagem entre slides; animação atua em elementos dentro do slide; modo de apresentação exibe a sequência ao público.",
-    "trap": "Não confunda este recurso com: Objetos de texto podem receber efeitos. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Objetos de texto podem receber efeitos. Esse movimento dentro do slide é uma animação de objeto.",
     "examTip": "Transição = entre slides; animação = dentro do slide; PDF não reproduz normalmente os efeitos interativos.",
-    "newExample": "Em um órgão que distribui material de treinamento, um problema do tema “Transições, animações e apresentação” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Transição opera na mudança entre slides, enquanto animação age em objetos internos” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um órgão que distribui material de treinamento precise resolver “Transições, animações e apresentação” e escolher entre “Uma transição é sempre o movimento de um objeto dentro do mesmo slide” e “Uma animação pode ser aplicada ao texto de um slide”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um relatório tem animações individuais para caixas de texto e transições entre páginas; os dois recursos precisam ser avaliados separadamente.",
+    "challenge": "Descreva um caso em que o efeito de aparecer um objeto seria inadequadamente chamado de transição.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -362,15 +362,15 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. A proposição apresentada é generalização ou equivalência incorreta. A consequência indicada não resolve a situação descrita.",
-      "Correta: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. O julgamento ERRADO é sustentado pela distinção explicitada. Esta é a interpretação técnica exigida pelo comando."
+      "Incorreta: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. A generalização do enunciado não se sustenta, então não pode ser CERTO.",
+      "Correta: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. Por isso o julgamento correto da proposição é ERRADO."
     ],
-    "explanation": "ERRADO: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "ERRADO: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
     "concept": "PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
-    "trap": "Não confunda este recurso com: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. A proposição apresentada é generalização ou equivalência incorreta. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes. A generalização do enunciado não se sustenta, então não pode ser CERTO.",
     "examTip": "ODP = apresentação OpenDocument; PPTX = PowerPoint; abrir arquivo é diferente de garantir fidelidade de efeitos.",
-    "newExample": "Em uma coordenação que apresenta indicadores, um problema do tema “LibreOffice Impress e compatibilidade de arquivos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “ERRADO: Compatibilidade de abertura não implica fidelidade integral de todos os efeitos e fontes” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma coordenação que apresenta indicadores precise resolver “LibreOffice Impress e compatibilidade de arquivos” e escolher entre “ERRADO” e “CERTO”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um arquivo PPTX é aberto no Impress; os títulos aparecem corretamente, mas uma animação precisa ser revisada porque a compatibilidade não é garantida.",
+    "challenge": "Que verificações faria após abrir uma apresentação no Impress antes de apresentá-la numa reunião pública?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -390,17 +390,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: “ODP” corresponde à definição “Formato OpenDocument de apresentação”, não à letra A. A consequência indicada não resolve a situação descrita.",
-      "Correta: Identifique extensão, finalidade do arquivo e software utilizado. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: “PDF de slides” corresponde à definição “Saída estática adequada à distribuição revisada”, não à letra B. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: “PPTX” corresponde à definição “Formato de apresentação comum do PowerPoint”, não à letra D. A consequência indicada não resolve a situação descrita."
+      "Incorreta: “ODP” corresponde à definição “Formato OpenDocument de apresentação”, não à letra A.",
+      "Correta: Identifique extensão, finalidade do arquivo e software utilizado.",
+      "Incorreta: “PDF de slides” corresponde à definição “Saída estática adequada à distribuição revisada”, não à letra B.",
+      "Incorreta: “PPTX” corresponde à definição “Formato de apresentação comum do PowerPoint”, não à letra D."
     ],
-    "explanation": "Identifique extensão, finalidade do arquivo e software utilizado. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Identifique extensão, finalidade do arquivo e software utilizado. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
     "concept": "PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
-    "trap": "Não confunda este recurso com: “ODP” corresponde à definição “Formato OpenDocument de apresentação”, não à letra A. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: “ODP” corresponde à definição “Formato OpenDocument de apresentação”, não à letra A.",
     "examTip": "ODP = apresentação OpenDocument; PPTX = PowerPoint; abrir arquivo é diferente de garantir fidelidade de efeitos.",
-    "newExample": "Em um departamento que publica slides, um problema do tema “LibreOffice Impress e compatibilidade de arquivos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Identifique extensão, finalidade do arquivo e software utilizado” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um departamento que publica slides precise resolver “LibreOffice Impress e compatibilidade de arquivos” e escolher entre “1–C; 2–A; 3–D; 4–B” e “1–A; 2–C; 3–D; 4–B”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um setor edita arquivos ODP no Impress, PPTX no PowerPoint e distribui PDF quando a finalidade é leitura dos slides.",
+    "challenge": "Explique a diferença entre o formato editável da apresentação e uma versão PDF destinada somente à consulta.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -411,7 +411,7 @@ export const INF_24_QUESTIONS = Object.freeze([
     "topic": "LibreOffice Impress e compatibilidade de arquivos",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Uma escola precisa abrir PPTX no Impress. Qual orientação está INCORRETA?",
+    "stem": "Uma escola precisa abrir um arquivo PPTX no Impress. Todas as orientações estão corretas, EXCETO:",
     "options": [
       "Revisar efeitos e objetos antes de projetar o material.",
       "Assumir que todos os efeitos serão preservados sem testes porque o arquivo abriu.",
@@ -420,17 +420,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Recursos podem ter compatibilidade parcial. A consequência indicada não resolve a situação descrita.",
-      "Correta: Abertura não comprova fidelidade completa. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Sistemas podem usar fontes diferentes e alterar layout. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: A manutenção futura exige arquivo de trabalho. A consequência indicada não resolve a situação descrita."
+      "Incorreta: Recursos podem ter compatibilidade parcial. Fontes, transições e animações devem ser conferidas.",
+      "Correta: Abertura não comprova fidelidade completa. Um documento pode abrir e ainda exibir efeitos diferentes.",
+      "Incorreta: Sistemas podem usar fontes diferentes e alterar layout.",
+      "Incorreta: A manutenção futura exige arquivo de trabalho. Preserve também uma versão editável no formato de trabalho."
     ],
-    "explanation": "A interoperabilidade exige inspeção do resultado em vez de presunção de equivalência. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "A interoperabilidade exige inspeção do resultado em vez de presunção de equivalência. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
     "concept": "PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
-    "trap": "Não confunda este recurso com: Recursos podem ter compatibilidade parcial. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Recursos podem ter compatibilidade parcial. Fontes, transições e animações devem ser conferidas.",
     "examTip": "ODP = apresentação OpenDocument; PPTX = PowerPoint; abrir arquivo é diferente de garantir fidelidade de efeitos.",
-    "newExample": "Em uma escola que revisa apresentação, um problema do tema “LibreOffice Impress e compatibilidade de arquivos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “A interoperabilidade exige inspeção do resultado em vez de presunção de equivalência” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma escola que revisa apresentação precise resolver “LibreOffice Impress e compatibilidade de arquivos” e escolher entre “Assumir que todos os efeitos serão preservados sem testes porque o arquivo abriu” e “Revisar efeitos e objetos antes de projetar o material”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um PPTX aberto no Impress pode manter o conteúdo principal, mas exibir fontes ou efeitos de maneira diferente; a equipe compara com o arquivo original.",
+    "challenge": "Uma escola recebe slides PPTX e usa Impress. Qual procedimento evita descobrir incompatibilidades apenas durante a apresentação?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -450,17 +450,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: CSV é troca de dados tabulares e PNG é formato de imagem. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: ODT é texto e XLSX é planilha. A consequência indicada não resolve a situação descrita.",
-      "Correta: ODP corresponde ao formato OpenDocument de slides e PPTX ao PowerPoint. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: ODS é planilha e DOCX é documento de texto. A consequência indicada não resolve a situação descrita."
+      "Incorreta: CSV é troca de dados tabulares e PNG é formato de imagem.",
+      "Incorreta: ODT é texto e XLSX é planilha. Essas extensões representam tipos de documentos diferentes.",
+      "Correta: ODP corresponde ao formato OpenDocument de slides e PPTX ao PowerPoint.",
+      "Incorreta: ODS é planilha e DOCX é documento de texto. Não correspondem a arquivos nativos de apresentação."
     ],
-    "explanation": "ODP e PPTX são extensões de apresentações, de padrões diferentes. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "ODP e PPTX são extensões de apresentações, de padrões diferentes. PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
     "concept": "PowerPoint costuma usar PPTX; Impress prefere ODP; formatos diferentes podem manter dados mas alterar layout ou efeitos.",
-    "trap": "Não confunda este recurso com: CSV é troca de dados tabulares e PNG é formato de imagem. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: CSV é troca de dados tabulares e PNG é formato de imagem.",
     "examTip": "ODP = apresentação OpenDocument; PPTX = PowerPoint; abrir arquivo é diferente de garantir fidelidade de efeitos.",
-    "newExample": "Em um órgão que distribui material de treinamento, um problema do tema “LibreOffice Impress e compatibilidade de arquivos” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “ODP e PPTX são extensões de apresentações, de padrões diferentes” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um órgão que distribui material de treinamento precise resolver “LibreOffice Impress e compatibilidade de arquivos” e escolher entre “ODP; PPTX” e “CSV; PNG”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "A escola salva apresentação de trabalho como ODP no Impress e também exporta cópia PDF para a audiência.",
+    "challenge": "Identifique as extensões de apresentação do LibreOffice e do PowerPoint e explique por que apenas renomear o arquivo não é conversão.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -478,15 +478,15 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Um endereço não substitui as regras de acesso definidas para o arquivo. A proposição é tecnicamente defensável nas condições dadas. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Um endereço não substitui as regras de acesso definidas para o arquivo. Negá-la confundiria as funções ou os limites dos recursos mencionados. A consequência indicada não resolve a situação descrita."
+      "Correta: Um endereço não substitui as regras de acesso definidas para o arquivo. Por isso a afirmação deve ser julgada CERTO.",
+      "Incorreta: Um endereço não substitui as regras de acesso definidas para o arquivo. Portanto o julgamento ERRADO contraria o efeito descrito."
     ],
-    "explanation": "CERTO: Um endereço não substitui as regras de acesso definidas para o arquivo. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "CERTO: Um endereço não substitui as regras de acesso definidas para o arquivo. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
     "concept": "Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
-    "trap": "Não confunda este recurso com: Um endereço não substitui as regras de acesso definidas para o arquivo. Negá-la confundiria as funções ou os limites dos recursos mencionados. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Um endereço não substitui as regras de acesso definidas para o arquivo. Portanto o julgamento ERRADO contraria o efeito descrito.",
     "examTip": "Link não determina por si só permissão; PDF exige conferência; contraste, título e texto alternativo apoiam acessibilidade.",
-    "newExample": "Em uma coordenação que apresenta indicadores, um problema do tema “Compartilhamento, exportação e acessibilidade básica” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “CERTO: Um endereço não substitui as regras de acesso definidas para o arquivo” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma coordenação que apresenta indicadores precise resolver “Compartilhamento, exportação e acessibilidade básica” e escolher entre “CERTO” e “ERRADO”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um link para uma apresentação permanece bloqueado para colaboradores sem permissão; enviar o endereço não concede acesso automaticamente.",
+    "challenge": "Antes de compartilhar slides com alunos, o que verificaria na configuração de acesso para impedir tanto bloqueio indevido quanto divulgação pública?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -506,17 +506,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Leitores de tela e outros públicos precisam de equivalente informacional. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: Credenciais não são recurso de acessibilidade e criam risco. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: O conteúdo informativo continua sem alternativa acessível. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: Apenas a cor não fornece descrição suficiente do conteúdo. A consequência indicada não resolve a situação descrita."
+      "Correta: Leitores de tela e outros públicos precisam de equivalente informacional.",
+      "Incorreta: Credenciais não são recurso de acessibilidade e criam risco.",
+      "Incorreta: O conteúdo informativo continua sem alternativa acessível.",
+      "Incorreta: Apenas a cor não fornece descrição suficiente do conteúdo."
     ],
-    "explanation": "Acessibilidade exige tornar informações visuais relevantes compreensíveis também por outras formas. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Acessibilidade exige tornar informações visuais relevantes compreensíveis também por outras formas. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
     "concept": "Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
-    "trap": "Não confunda este recurso com: Credenciais não são recurso de acessibilidade e criam risco. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Credenciais não são recurso de acessibilidade e criam risco.",
     "examTip": "Link não determina por si só permissão; PDF exige conferência; contraste, título e texto alternativo apoiam acessibilidade.",
-    "newExample": "Em um departamento que publica slides, um problema do tema “Compartilhamento, exportação e acessibilidade básica” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Acessibilidade exige tornar informações visuais relevantes compreensíveis também por outras formas” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um departamento que publica slides precise resolver “Compartilhamento, exportação e acessibilidade básica” e escolher entre “Acrescentar texto alternativo significativo e descrever a conclusão essencial” e “Compartilhar a senha de toda a equipe no slide”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um gráfico de matrículas recebe texto alternativo que resume sua informação principal, para atender quem não visualiza a imagem.",
+    "challenge": "Escreva uma descrição alternativa curta para um gráfico que mostra crescimento de 10 para 15 atendimentos entre janeiro e fevereiro.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -536,17 +536,17 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A assertiva II foi classificada incorretamente: A saída precisa ser testada quanto a leitura, estrutura e imagens. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: A assertiva III foi classificada incorretamente: Legibilidade e navegação contribuem para acesso ao conteúdo. A consequência indicada não resolve a situação descrita.",
-      "Correta: Permissões e acessibilidade exigem verificações independentes. Esta é a interpretação técnica exigida pelo comando.",
-      "Incorreta: A assertiva I foi classificada incorretamente: A autorização é configurada no serviço ou arquivo. A consequência indicada não resolve a situação descrita."
+      "Incorreta: A assertiva II foi classificada incorretamente: A saída precisa ser testada quanto a leitura, estrutura e imagens.",
+      "Incorreta: A assertiva III foi classificada incorretamente: Legibilidade e navegação contribuem para acesso ao conteúdo.",
+      "Correta: Permissões e acessibilidade exigem verificações independentes.",
+      "Incorreta: A assertiva I foi classificada incorretamente: A autorização é configurada no serviço ou arquivo."
     ],
-    "explanation": "Permissões e acessibilidade exigem verificações independentes. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Permissões e acessibilidade exigem verificações independentes. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
     "concept": "Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
-    "trap": "Não confunda este recurso com: A assertiva II foi classificada incorretamente: A saída precisa ser testada quanto a leitura, estrutura e imagens. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: A assertiva II foi classificada incorretamente: A saída precisa ser testada quanto a leitura, estrutura e imagens.",
     "examTip": "Link não determina por si só permissão; PDF exige conferência; contraste, título e texto alternativo apoiam acessibilidade.",
-    "newExample": "Em uma escola que revisa apresentação, um problema do tema “Compartilhamento, exportação e acessibilidade básica” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Permissões e acessibilidade exigem verificações independentes” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que uma escola que revisa apresentação precise resolver “Compartilhamento, exportação e acessibilidade básica” e escolher entre “Apenas I e III” e “I, II e III”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Ao exportar uma apresentação para PDF, uma escola confere ordem de leitura, contraste, descrições e permissões antes de publicar.",
+    "challenge": "Por que disponibilizar um PDF não garante, sozinho, que ele seja acessível ou que a distribuição do documento seja restrita?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -566,18 +566,19 @@ export const INF_24_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Informações não textuais precisam de equivalentes quando pertinentes. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: As permissões devem refletir a finalidade. A consequência indicada não resolve a situação descrita.",
-      "Incorreta: A versão final pode apresentar diferenças de layout. A consequência indicada não resolve a situação descrita.",
-      "Correta: PDF por si só não é controle de segurança suficiente. Esta é a interpretação técnica exigida pelo comando."
+      "Incorreta: Informações não textuais precisam de equivalentes quando pertinentes.",
+      "Incorreta: As permissões devem refletir a finalidade. Permissão de visualização não deve ser confundida com edição.",
+      "Incorreta: A versão final pode apresentar diferenças de layout.",
+      "Correta: PDF por si só não é controle de segurança suficiente."
     ],
-    "explanation": "Formato de distribuição não substitui política de acesso e revisão dos dados. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual. A correção depende do efeito descrito, não da posição da alternativa.",
+    "explanation": "Formato de distribuição não substitui política de acesso e revisão dos dados. Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
     "concept": "Compartilhamento regula acesso e edição; acessibilidade exige estrutura legível e equivalentes textuais para informação visual.",
-    "trap": "Não confunda este recurso com: Informações não textuais precisam de equivalentes quando pertinentes. A consequência indicada não resolve a situação descrita.",
+    "trap": "Armadilha conceitual: Informações não textuais precisam de equivalentes quando pertinentes.",
     "examTip": "Link não determina por si só permissão; PDF exige conferência; contraste, título e texto alternativo apoiam acessibilidade.",
-    "newExample": "Em um órgão que distribui material de treinamento, um problema do tema “Compartilhamento, exportação e acessibilidade básica” exige decisão justificada. A equipe testa um registro pequeno, aplica o princípio “Formato de distribuição não substitui política de acesso e revisão dos dados” e confere o resultado antes de repetir a operação no conjunto todo.",
-    "challenge": "Imagine que um órgão que distribui material de treinamento precise resolver “Compartilhamento, exportação e acessibilidade básica” e escolher entre “Presumir que anexar PDF torna impossíveis cópias ou acesso indevido” e “Garantir que informações de gráficos tenham descrição compreensível”. Explique o motivo técnico da escolha e descreva um teste ou observação que permitiria detectar o erro na segunda hipótese.",
+    "newExample": "Um órgão prepara apresentação com dados anonimizados e restringe o link à equipe. Ainda confere o PDF anexado antes de encaminhar.",
+    "challenge": "Quais riscos permanecem se alguém presumir que um PDF anexado impede cópia, compartilhamento ou acesso não autorizado?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
-]);
+]
+);
