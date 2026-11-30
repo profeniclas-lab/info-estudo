@@ -1,0 +1,49 @@
+{
+  "total": 80,
+  "byModule": {
+    "INF-10": 20,
+    "INF-11": 20,
+    "INF-12": 20,
+    "INF-13": 20
+  },
+  "byType": {
+    "ce": 20,
+    "classica": 12,
+    "vf": 8,
+    "exceto": 12,
+    "lacunas": 8,
+    "afirmacoes": 8,
+    "associacao": 12
+  },
+  "shortExplanationBefore": 75,
+  "shortExplanationAfter": 0,
+  "uniqueExplanations": 80,
+  "uniqueTips": 80,
+  "uniqueTraps": 80,
+  "replacedBoilerplate": 280,
+  "remainingBoilerplate": 0,
+  "unchangedKeys": [
+    "answer",
+    "challenge",
+    "concept",
+    "difficulty",
+    "id",
+    "moduleId",
+    "newExample",
+    "options",
+    "origem",
+    "stem",
+    "subtopicId",
+    "tipo",
+    "topic",
+    "type"
+  ],
+  "newExampleUnchanged": true,
+  "challengeUnchanged": true,
+  "numberOfComments": 280,
+  "questionSources": {
+    "AUTORAL_INEDITA": 80
+  },
+  "rightAnswersAllCommented": true,
+  "shaOfBase": "b61870f4604bc65b96e02ca8850abe27e5d28b40"
+}

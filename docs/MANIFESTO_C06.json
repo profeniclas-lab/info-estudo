@@ -1,0 +1,68 @@
+{
+  "title": "INFO-ESTUDO Correção Pedagógica 06 INF-10 a INF-13",
+  "baseBranch": "nova-arquitetura",
+  "baseCommit": "b61870f4604bc65b96e02ca8850abe27e5d28b40",
+  "changes": "Somente quatro arquivos pedagógicos completos; demais arquivos são documentação",
+  "files": [
+    {
+      "path": "LEIA-ME-INSTALACAO.md",
+      "size": 1673,
+      "sha256": "a283837438a7afefb719992b03cc8688f5433933cbcd93e935fab5efe020fa95"
+    },
+    {
+      "path": "docs/C06_GLOBAL_TESTS.txt",
+      "size": 61789,
+      "sha256": "e1bfc595ea752cec3b274299289db448bd8fac5b0c52ba0da74d6542a36c15a6"
+    },
+    {
+      "path": "docs/C06_INFO_TESTS.txt",
+      "size": 23384,
+      "sha256": "be1de919a91b830c93427cbf61197730b8c52710d59a1859e608fe8367e28e17"
+    },
+    {
+      "path": "docs/C06_REFERENCIAS.md",
+      "size": 1095,
+      "sha256": "8672735f6ee38bd6c854dd5e4c834faf7d2c88140c16e19e33fdd0699f813cee"
+    },
+    {
+      "path": "docs/C06_REGISTRO_80_QUESTOES.json",
+      "size": 67182,
+      "sha256": "117cf2a2668d31d1c7551e23fd0a019e7f819ecd9e4478c784de18b150285b2f"
+    },
+    {
+      "path": "docs/C06_RELATORIO.md",
+      "size": 5735,
+      "sha256": "d8d978f022a429fce64246d20704fe0cd6ba7cc366c027a68d00f50fa1b60256"
+    },
+    {
+      "path": "docs/C06_TOTAIS_APP.json",
+      "size": 80,
+      "sha256": "fab69b519c365ce347ee22184ef9c2885b44da92adcd0b0700d113b5b32dee2c"
+    },
+    {
+      "path": "docs/C06_VERIFICACAO_DIFERENCIAL.json",
+      "size": 910,
+      "sha256": "342264ef972f72cf2b75cdbe475a56fd54feeba4d2d309354828e8677f173235"
+    },
+    {
+      "path": "js/data/informatica/inf-10-questions.js",
+      "size": 41402,
+      "sha256": "202058981180d4f41a16f43b5169af235ead80ce5cfae48b4b10ecd870818db2"
+    },
+    {
+      "path": "js/data/informatica/inf-11-questions.js",
+      "size": 41140,
+      "sha256": "5ab87811b59d9e0cf509f29a0202f70383661c2cac1ab553320fbf64383f9790"
+    },
+    {
+      "path": "js/data/informatica/inf-12-questions.js",
+      "size": 40890,
+      "sha256": "15700b38bccc564bc94c79bd842aab72082785bd4cb313859bd5ec1d5a53a997"
+    },
+    {
+      "path": "js/data/informatica/inf-13-questions.js",
+      "size": 40190,
+      "sha256": "e48d01d7bd8e9de0b47c6f93d1065e60507ee92c9673719413741c51d6f2406c"
+    }
+  ]
+}
