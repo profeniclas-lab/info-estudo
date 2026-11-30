@@ -1,0 +1,42 @@
+{
+  "fase": "Correcao pedagogica 04",
+  "repo": "profeniclas-lab/info-estudo",
+  "branch": "nova-arquitetura",
+  "commit_base": "05e6b26fbea350f9781a08c4f76145487accd6e7",
+  "modified_files": [
+    "js/data/informatica/inf-01-questions.js",
+    "js/data/informatica/inf-02-questions.js",
+    "js/data/informatica/inf-03-questions.js",
+    "js/data/informatica/inf-04-questions.js",
+    "js/data/informatica/inf-05-questions.js"
+  ],
+  "added_documentation": [
+    "docs/C04_GLOBAL_TESTS.txt",
+    "docs/C04_INFO_TESTS.txt",
+    "docs/C04_REGISTRO_100_QUESTOES.json",
+    "docs/C04_TESTES_E_LIMITACOES.md",
+    "docs/C04_VERIFICACAO_DIFERENCIAL.json",
+    "docs/RELATORIO_CORRECAO_PEDAGOGICA_04.md",
+    "LEIA-ME-INSTALACAO.md"
+  ],
+  "structural_files_modified": false,
+  "content_questions_reviewed": 100,
+  "automatic_tests_passed": 108,
+  "automatic_tests_failed": 0,
+  "legacy_tests_passed": 149,
+  "legacy_tests_failed": 17,
+  "file_sha256": {
+    "LEIA-ME-INSTALACAO.md": "1458105c54502683d638899643a778755f6dd0f7f7fb9bca256af350b31c35b2",
+    "docs/C04_INFO_TESTS.txt": "f9a1301fedb7f9e6cc34c87971957553eacebcd281296b20d3ba0f9d1877899c",
+    "docs/C04_REGISTRO_100_QUESTOES.json": "652e84d1724422942bcb5a497c3cce20dc86e89a4a5e027f6cfe0e20ab0a569c",
+    "docs/C04_GLOBAL_TESTS.txt": "6157e7e43e2e5d16e2632b625fb8de63603f33ac33406c8d0c5908c77c60539e",
+    "docs/C04_VERIFICACAO_DIFERENCIAL.json": "565d1b8ab189a471c2ffd548948dd12a7cb2e92365077388ddc0d47f6bff2274",
+    "docs/C04_TESTES_E_LIMITACOES.md": "15b12e00d92ec14121014bf0551057c5fa5fb12a2614900f86bf4a26aa09ec8b",
+    "docs/RELATORIO_CORRECAO_PEDAGOGICA_04.md": "d04dd5eb520821d9f79ab65dad5bea3a4b8e8a3f4b60775195a8e6b3dac53106",
+    "js/data/informatica/inf-03-questions.js": "92493dba3301a18d413daa24510913b754fc195bc7fb7c7030310575fa706174",
+    "js/data/informatica/inf-04-questions.js": "0d23d00a867836c235ac363098b1fa309053fbb191493adba461d21d7a989a95",
+    "js/data/informatica/inf-01-questions.js": "f69ae843ece95323352e6ffcbe67088bad1dbb3f1c48a8bc435bc18408c0a106",
+    "js/data/informatica/inf-05-questions.js": "863ff8d39f9ca5a6b03f13426758e4b6cf8a8885250deaa90f8c151589ed34d9",
+    "js/data/informatica/inf-02-questions.js": "600cb1a0e63cb5de5b3096b3285376a448c8a6500a53145d29426aa8c08cc1c4"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "baseline_commit": "05e6b26fbea350f9781a08c4f76145487accd6e7",
+  "files_compared": [
+    {
+      "path": "js/data/informatica/inf-01-questions.js",
+      "questions": 20,
+      "changed_explanation": 20,
+      "changed_trap": 20,
+      "changed_tip": 20,
+      "changed_command": 0,
+      "source_sha256": "4157f1de37c1f92b14fe8837a4c0f91a399f34160c20152696599e2b85823aac",
+      "new_sha256": "f69ae843ece95323352e6ffcbe67088bad1dbb3f1c48a8bc435bc18408c0a106"
+    },
+    {
+      "path": "js/data/informatica/inf-02-questions.js",
+      "questions": 20,
+      "changed_explanation": 20,
+      "changed_trap": 20,
+      "changed_tip": 3,
+      "changed_command": 0,
+      "source_sha256": "eb7ebf95837bff0aec4da0d5f201e21f98dba77b3c5dcef4762b952caca8c014",
+      "new_sha256": "600cb1a0e63cb5de5b3096b3285376a448c8a6500a53145d29426aa8c08cc1c4"
+    },
+    {
+      "path": "js/data/informatica/inf-03-questions.js",
+      "questions": 20,
+      "changed_explanation": 20,
+      "changed_trap": 20,
+      "changed_tip": 4,
+      "changed_command": 1,
+      "source_sha256": "dfc617fc7cc625d8a8de3635ae965342a8b588d059f384dc073181fd7d7e15d3",
+      "new_sha256": "92493dba3301a18d413daa24510913b754fc195bc7fb7c7030310575fa706174"
+    },
+    {
+      "path": "js/data/informatica/inf-04-questions.js",
+      "questions": 20,
+      "changed_explanation": 20,
+      "changed_trap": 20,
+      "changed_tip": 2,
+      "changed_command": 0,
+      "source_sha256": "05a7a54148c81de4b71094e23b1fe3f038b66d1ef01951bc7e5fd1ba09e71f1d",
+      "new_sha256": "0d23d00a867836c235ac363098b1fa309053fbb191493adba461d21d7a989a95"
+    },
+    {
+      "path": "js/data/informatica/inf-05-questions.js",
+      "questions": 20,
+      "changed_explanation": 20,
+      "changed_trap": 20,
+      "changed_tip": 3,
+      "changed_command": 0,
+      "source_sha256": "cea5adfda3e8a8333d7f71e16e5c194b4aad67089bc993f1ab0d2af2cbdfef5b",
+      "new_sha256": "863ff8d39f9ca5a6b03f13426758e4b6cf8a8885250deaa90f8c151589ed34d9"
+    }
+  ],
+  "failures": [],
+  "summary": {
+    "questions": 100,
+    "old_explanations_shorter_than_120": 92,
+    "new_explanations_shorter_than_120": 0,
+    "new_explanations_median_chars": 318,
+    "unique_newExamples": 100,
+    "unique_challenges": 100,
+    "unique_traps": 100,
+    "types": {
+      "ce": 25,
+      "classica": 14,
+      "afirmacoes": 15,
+      "exceto": 15,
+      "associacao": 13,
+      "vf": 10,
+      "lacunas": 8
+    },
+    "correct_indices": {
+      "A": 36,
+      "B": 32,
+      "C": 17,
+      "D": 15
+    },
+    "CE_CERTO": 11,
+    "CE_ERRADO": 14,
+    "preserved_scored_material": true,
+    "equivalent_except_command_adjustments": 1,
+    "independent_subject_matter_full_verification": false,
+    "browsers_manual_homologation_executed": false,
+    "cloud_backup_real_homologation_executed": false,
+    "notes": "Asserções estruturais e alguns cálculos verificáveis; não provam ausência de ambiguidade em todos os distratores."
+  }
+}

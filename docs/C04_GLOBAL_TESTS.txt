@@ -1,0 +1,1474 @@
+TAP version 13
+# {"modules":5,"questions":100,"shuffleChecks":4000,"immutableContracts":true,"success":true}
+# Subtest: tests/c03-lote03-por09-a-13.test.mjs
+ok 1 - tests/c03-lote03-por09-a-13.test.mjs
+  ---
+  duration_ms: 67.745466
+  type: 'test'
+  ...
+# node:internal/modules/run_main:123
+#     triggerUncaughtException(
+#     ^
+# AssertionError [ERR_ASSERTION]: 27 módulos ativos
+# 25 !== 27
+#     at eq (file:///mnt/data/c04_work/repo/tests/c03-lote04-por14-a-18.test.mjs:18:33)
+#     at file:///mnt/data/c04_work/repo/tests/c03-lote04-por14-a-18.test.mjs:21:1
+#     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+#   generatedMessage: false,
+#   code: 'ERR_ASSERTION',
+#   actual: 25,
+#   expected: 27,
+#   operator: 'deepStrictEqual'
+# }
+# Node.js v22.16.0
+# Subtest: tests/c03-lote04-por14-a-18.test.mjs
+not ok 2 - tests/c03-lote04-por14-a-18.test.mjs
+  ---
+  duration_ms: 101.028047
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/c03-lote04-por14-a-18.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# node:internal/modules/run_main:123
+#     triggerUncaughtException(
+#     ^
+# AssertionError [ERR_ASSERTION]: 27 módulos ativos
+# 25 !== 27
+#     at eq (file:///mnt/data/c04_work/repo/tests/c03-lote05-por19-a-23.test.mjs:20:33)
+#     at file:///mnt/data/c04_work/repo/tests/c03-lote05-por19-a-23.test.mjs:22:1
+#     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+#   generatedMessage: false,
+#   code: 'ERR_ASSERTION',
+#   actual: 25,
+#   expected: 27,
+#   operator: 'deepStrictEqual'
+# }
+# Node.js v22.16.0
+# Subtest: tests/c03-lote05-por19-a-23.test.mjs
+not ok 3 - tests/c03-lote05-por19-a-23.test.mjs
+  ---
+  duration_ms: 103.342058
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/c03-lote05-por19-a-23.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# node:internal/modules/run_main:123
+#     triggerUncaughtException(
+#     ^
+# AssertionError [ERR_ASSERTION]: catálogo 27 módulos
+# 25 !== 27
+#     at eq (file:///mnt/data/c04_work/repo/tests/c03-lote06-por24-red01-a-03.test.mjs:17:30)
+#     at file:///mnt/data/c04_work/repo/tests/c03-lote06-por24-red01-a-03.test.mjs:19:1
+#     at ModuleJob.run (node:internal/modules/esm/module_job:274:25)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:644:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+#   generatedMessage: false,
+#   code: 'ERR_ASSERTION',
+#   actual: 25,
+#   expected: 27,
+#   operator: 'deepStrictEqual'
+# }
+# Node.js v22.16.0
+# Subtest: tests/c03-lote06-por24-red01-a-03.test.mjs
+not ok 4 - tests/c03-lote06-por24-red01-a-03.test.mjs
+  ---
+  duration_ms: 111.258272
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/c03-lote06-por24-red01-a-03.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Constantes de identidade são exclusivas de Informática
+ok 5 - Constantes de identidade são exclusivas de Informática
+  ---
+  duration_ms: 0.645201
+  type: 'test'
+  ...
+# Subtest: Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+ok 6 - Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+  ---
+  duration_ms: 2.559829
+  type: 'test'
+  ...
+# Subtest: Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+ok 7 - Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+  ---
+  duration_ms: 1.234297
+  type: 'test'
+  ...
+# Subtest: Validação profunda bloqueia referências cruzadas e aceita texto livre
+ok 8 - Validação profunda bloqueia referências cruzadas e aceita texto livre
+  ---
+  duration_ms: 1.415128
+  type: 'test'
+  ...
+# Subtest: Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+ok 9 - Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+  ---
+  duration_ms: 0.83127
+  type: 'test'
+  ...
+# Subtest: Catálogo INF: 25 módulos disponíveis, nenhum planejado pendente e nenhum dado PT/ADM carregado
+ok 10 - Catálogo INF: 25 módulos disponíveis, nenhum planejado pendente e nenhum dado PT/ADM carregado
+  ---
+  duration_ms: 0.574454
+  type: 'test'
+  ...
+# Subtest: Primeira pintura e botão de tema usam exclusivamente a chave INFO
+ok 11 - Primeira pintura e botão de tema usam exclusivamente a chave INFO
+  ---
+  duration_ms: 7.835613
+  type: 'test'
+  ...
+# Subtest: Catálogo publicado: INF-01 a INF-25 completos; 25 módulos disponíveis
+ok 12 - Catálogo publicado: INF-01 a INF-25 completos; 25 módulos disponíveis
+  ---
+  duration_ms: 1.68934
+  type: 'test'
+  ...
+# Subtest: Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+ok 13 - Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+  ---
+  duration_ms: 1.181027
+  type: 'test'
+  ...
+# Subtest: Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+ok 14 - Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+  ---
+  duration_ms: 8.8048
+  type: 'test'
+  ...
+# Subtest: INF é permitido; INFO, Português, Redação e Administração são bloqueados
+ok 15 - INF é permitido; INFO, Português, Redação e Administração são bloqueados
+  ---
+  duration_ms: 1.454949
+  type: 'test'
+  ...
+# Subtest: Backups INF registram quantitativos corretos sem alterar a identidade INFO
+ok 16 - Backups INF registram quantitativos corretos sem alterar a identidade INFO
+  ---
+  duration_ms: 0.268834
+  type: 'test'
+  ...
+# Subtest: Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+ok 17 - Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+  ---
+  duration_ms: 13.495645
+  type: 'test'
+  ...
+# Subtest: Banco preservado sem filtros de origem/subtópico/formato
+ok 18 - Banco preservado sem filtros de origem/subtópico/formato
+  ---
+  duration_ms: 5.847194
+  type: 'test'
+  ...
+# Subtest: Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+ok 19 - Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+  ---
+  duration_ms: 3.062475
+  type: 'test'
+  ...
+# Subtest: 25 módulos e 125 subtópicos planejados
+ok 20 - 25 módulos e 125 subtópicos planejados
+  ---
+  duration_ms: 0.96425
+  type: 'test'
+  ...
+# Subtest: IDs, área e status consistentes; nada publicado como disponível
+ok 21 - IDs, área e status consistentes; nada publicado como disponível
+  ---
+  duration_ms: 0.650838
+  type: 'test'
+  ...
+# Subtest: Pré-requisitos acíclicos e existentes
+ok 22 - Pré-requisitos acíclicos e existentes
+  ---
+  duration_ms: 0.26602
+  type: 'test'
+  ...
+# Subtest: Cada um dos cinco módulos iniciais possui um cartão por subtópico
+ok 23 - Cada um dos cinco módulos iniciais possui um cartão por subtópico
+  ---
+  duration_ms: 0.868146
+  type: 'test'
+  ...
+# Subtest: Perguntas e respostas diagnósticas não repetidas
+ok 24 - Perguntas e respostas diagnósticas não repetidas
+  ---
+  duration_ms: 0.231939
+  type: 'test'
+  ...
+# Subtest: Matriz mantém meta matemática: 4 questões por subtópico
+ok 25 - Matriz mantém meta matemática: 4 questões por subtópico
+  ---
+  duration_ms: 0.163076
+  type: 'test'
+  ...
+# Subtest: INF-01: cinco aulas compatíveis com campos existentes
+ok 26 - INF-01: cinco aulas compatíveis com campos existentes
+  ---
+  duration_ms: 0.286531
+  type: 'test'
+  ...
+# Subtest: INF-01: quatro questões/subtópico, duas médias e duas difíceis
+ok 27 - INF-01: quatro questões/subtópico, duas médias e duas difíceis
+  ---
+  duration_ms: 0.26583
+  type: 'test'
+  ...
+# Subtest: INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+ok 28 - INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+  ---
+  duration_ms: 0.799131
+  type: 'test'
+  ...
+# Subtest: INF-01: segunda verificação de gabarito contra resolução independente
+ok 29 - INF-01: segunda verificação de gabarito contra resolução independente
+  ---
+  duration_ms: 0.535505
+  type: 'test'
+  ...
+# Subtest: Matriz: 25 módulos planejados e todos publicados
+ok 30 - Matriz: 25 módulos planejados e todos publicados
+  ---
+  duration_ms: 1.496451
+  type: 'test'
+  ...
+# Subtest: Aulas: 20 novas e uma para cada subtópico, com desenvolvimento próprio
+ok 31 - Aulas: 20 novas e uma para cada subtópico, com desenvolvimento próprio
+  ---
+  duration_ms: 0.466692
+  type: 'test'
+  ...
+# Subtest: Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro módulos
+ok 32 - Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro módulos
+  ---
+  duration_ms: 0.378009
+  type: 'test'
+  ...
+# Subtest: 80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos
+ok 33 - 80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos
+  ---
+  duration_ms: 1.2903
+  type: 'test'
+  ...
+# Subtest: Exemplos e desafios inéditos não são duplicados no lote
+ok 34 - Exemplos e desafios inéditos não são duplicados no lote
+  ---
+  duration_ms: 0.290276
+  type: 'test'
+  ...
+# Subtest: Conferência interna das 80 respostas em registro editorial separado
+ok 35 - Conferência interna das 80 respostas em registro editorial separado
+  ---
+  duration_ms: 0.630818
+  type: 'test'
+  ...
+# Subtest: Geração de exercícios: 16 por módulo, 10 médias e 6 difíceis, 20 vezes
+ok 36 - Geração de exercícios: 16 por módulo, 10 médias e 6 difíceis, 20 vezes
+  ---
+  duration_ms: 15.128531
+  type: 'test'
+  ...
+# Subtest: Correção de uma questão e autoavaliação preservam progresso válido
+ok 37 - Correção de uma questão e autoavaliação preservam progresso válido
+  ---
+  duration_ms: 1.552265
+  type: 'test'
+  ...
+# Subtest: Simulados integrados: 20 IDs distintos, filtragem por módulo e área
+ok 38 - Simulados integrados: 20 IDs distintos, filtragem por módulo e área
+  ---
+  duration_ms: 14.21733
+  type: 'test'
+  ...
+# Subtest: Isolamento: estado e backup INF válidos; PT/ADM recusados
+ok 39 - Isolamento: estado e backup INF válidos; PT/ADM recusados
+  ---
+  duration_ms: 1.378042
+  type: 'test'
+  ...
+# Subtest: Tela dos novos módulos mantém aproveitamento no topo e demais indicadores no fim
+ok 40 - Tela dos novos módulos mantém aproveitamento no topo e demais indicadores no fim
+  ---
+  duration_ms: 15.946671
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 módulos previstos e todos publicados
+ok 41 - Catálogo: 25 módulos previstos e todos publicados
+  ---
+  duration_ms: 4.565495
+  type: 'test'
+  ...
+# Subtest: 20 aulas aprofundadas, uma por subtópico, com campos completos e material único
+ok 42 - 20 aulas aprofundadas, uma por subtópico, com campos completos e material único
+  ---
+  duration_ms: 0.721025
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos explicativos completos, um por subtópico
+ok 43 - 20 diagnósticos explicativos completos, um por subtópico
+  ---
+  duration_ms: 0.39902
+  type: 'test'
+  ...
+# Subtest: 80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos
+ok 44 - 80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos
+  ---
+  duration_ms: 7.85318
+  type: 'test'
+  ...
+# Subtest: Enunciados, exemplos e desafios únicos e distribuição equilibrada de C/E
+ok 45 - Enunciados, exemplos e desafios únicos e distribuição equilibrada de C/E
+  ---
+  duration_ms: 1.521888
+  type: 'test'
+  ...
+# Subtest: 80 registros de fundamentação interna de gabarito correspondem ao objeto publicado
+ok 46 - 80 registros de fundamentação interna de gabarito correspondem ao objeto publicado
+  ---
+  duration_ms: 0.950379
+  type: 'test'
+  ...
+# Subtest: 80 sessões em memória: dez médias + seis difíceis sem repetição e sem corromper alternativas
+ok 47 - 80 sessões em memória: dez médias + seis difíceis sem repetição e sem corromper alternativas
+  ---
+  duration_ms: 20.643133
+  type: 'test'
+  ...
+# Subtest: Respostas e autoavaliação constam do estado válido para cada módulo
+ok 48 - Respostas e autoavaliação constam do estado válido para cada módulo
+  ---
+  duration_ms: 2.243965
+  type: 'test'
+  ...
+# Subtest: Simulados selecionam 20 questões distintas por módulo e corrigem respostas
+ok 49 - Simulados selecionam 20 questões distintas por módulo e corrigem respostas
+  ---
+  duration_ms: 73.371462
+  type: 'test'
+  ...
+# Subtest: Banco preserva filtros existentes, não introduz origem nem subtópico/formato
+ok 50 - Banco preserva filtros existentes, não introduz origem nem subtópico/formato
+  ---
+  duration_ms: 6.793656
+  type: 'test'
+  ...
+# Subtest: Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados
+ok 51 - Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados
+  ---
+  duration_ms: 1.141547
+  type: 'test'
+  ...
+# Subtest: Telas de módulos novos mantêm índice no topo e estatísticas adicionais ao final
+ok 52 - Telas de módulos novos mantêm índice no topo e estatísticas adicionais ao final
+  ---
+  duration_ms: 21.541744
+  type: 'test'
+  ...
+# Subtest: Fórmulas: resolução aritmética reproduzível e deslocamentos mistos
+ok 53 - Fórmulas: resolução aritmética reproduzível e deslocamentos mistos
+  ---
+  duration_ms: 0.388314
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 planejados e 25 disponíveis
+ok 54 - Catálogo: 25 planejados e 25 disponíveis
+  ---
+  duration_ms: 2.431366
+  type: 'test'
+  ...
+# Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+ok 55 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+  ---
+  duration_ms: 0.4855
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+ok 56 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+  ---
+  duration_ms: 0.37257
+  type: 'test'
+  ...
+# Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+ok 57 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+  ---
+  duration_ms: 1.256139
+  type: 'test'
+  ...
+# Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+ok 58 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+  ---
+  duration_ms: 0.190436
+  type: 'test'
+  ...
+# Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+ok 59 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+  ---
+  duration_ms: 0.164037
+  type: 'test'
+  ...
+# Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+ok 60 - Registro editorial completo com 80 gabaritos e índices coerentes
+  ---
+  duration_ms: 0.334964
+  type: 'test'
+  ...
+# Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+ok 61 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+  ---
+  duration_ms: 14.658464
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+ok 62 - Resposta e autoavaliação do exercício preservam os identificadores originais
+  ---
+  duration_ms: 4.412075
+  type: 'test'
+  ...
+# Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+ok 63 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+  ---
+  duration_ms: 72.195219
+  type: 'test'
+  ...
+# Subtest: Banco global tem 260 itens e preserva apenas filtros previamente aprovados
+ok 64 - Banco global tem 260 itens e preserva apenas filtros previamente aprovados
+  ---
+  duration_ms: 6.604783
+  type: 'test'
+  ...
+# Subtest: Backup INFO aceita INF-13 e bloqueia registros PT/ADM/INFO antigos
+ok 65 - Backup INFO aceita INF-13 e bloqueia registros PT/ADM/INFO antigos
+  ---
+  duration_ms: 1.434257
+  type: 'test'
+  ...
+# Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+ok 66 - Module-detail preserva aproveitamento acima e informações finais abaixo
+  ---
+  duration_ms: 22.153034
+  type: 'test'
+  ...
+# Subtest: Conferência de três armadilhas conceituais diretamente nas opções corretas
+ok 67 - Conferência de três armadilhas conceituais diretamente nas opções corretas
+  ---
+  duration_ms: 0.189845
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 planejados e 25 disponíveis
+ok 68 - Catálogo: 25 planejados e 25 disponíveis
+  ---
+  duration_ms: 1.552905
+  type: 'test'
+  ...
+# Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+ok 69 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+  ---
+  duration_ms: 0.430417
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+ok 70 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+  ---
+  duration_ms: 0.459641
+  type: 'test'
+  ...
+# Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+ok 71 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+  ---
+  duration_ms: 1.013514
+  type: 'test'
+  ...
+# Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+ok 72 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+  ---
+  duration_ms: 0.150497
+  type: 'test'
+  ...
+# Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+ok 73 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+  ---
+  duration_ms: 0.153291
+  type: 'test'
+  ...
+# Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+ok 74 - Registro editorial completo com 80 gabaritos e índices coerentes
+  ---
+  duration_ms: 0.451519
+  type: 'test'
+  ...
+# Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+ok 75 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+  ---
+  duration_ms: 13.258199
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+ok 76 - Resposta e autoavaliação do exercício preservam os identificadores originais
+  ---
+  duration_ms: 4.113126
+  type: 'test'
+  ...
+# Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+ok 77 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+  ---
+  duration_ms: 80.324954
+  type: 'test'
+  ...
+# Subtest: Banco global tem 500 itens e preserva apenas filtros previamente aprovados
+ok 78 - Banco global tem 500 itens e preserva apenas filtros previamente aprovados
+  ---
+  duration_ms: 4.145404
+  type: 'test'
+  ...
+# Subtest: Backup INFO aceita INF-17 e bloqueia registros PT/ADM/INFO antigos
+ok 79 - Backup INFO aceita INF-17 e bloqueia registros PT/ADM/INFO antigos
+  ---
+  duration_ms: 0.960875
+  type: 'test'
+  ...
+# Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+ok 80 - Module-detail preserva aproveitamento acima e informações finais abaixo
+  ---
+  duration_ms: 20.015049
+  type: 'test'
+  ...
+# Subtest: Conferência de três armadilhas conceituais diretamente nas opções corretas do novo lote
+ok 81 - Conferência de três armadilhas conceituais diretamente nas opções corretas do novo lote
+  ---
+  duration_ms: 0.188173
+  type: 'test'
+  ...
+# Subtest: Conferência conceitual dirigida: campos de e-mail, conversões e protocolos
+ok 82 - Conferência conceitual dirigida: campos de e-mail, conversões e protocolos
+  ---
+  duration_ms: 0.176715
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 planejados e 25 disponíveis
+ok 83 - Catálogo: 25 planejados e 25 disponíveis
+  ---
+  duration_ms: 2.481021
+  type: 'test'
+  ...
+# Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+ok 84 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+  ---
+  duration_ms: 0.608054
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+ok 85 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+  ---
+  duration_ms: 0.482575
+  type: 'test'
+  ...
+# Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+ok 86 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+  ---
+  duration_ms: 2.239087
+  type: 'test'
+  ...
+# Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+ok 87 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+  ---
+  duration_ms: 0.512791
+  type: 'test'
+  ...
+# Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+ok 88 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+  ---
+  duration_ms: 0.271969
+  type: 'test'
+  ...
+# Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+ok 89 - Registro editorial completo com 80 gabaritos e índices coerentes
+  ---
+  duration_ms: 0.694415
+  type: 'test'
+  ...
+# Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+ok 90 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+  ---
+  duration_ms: 36.071024
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+ok 91 - Resposta e autoavaliação do exercício preservam os identificadores originais
+  ---
+  duration_ms: 2.170714
+  type: 'test'
+  ...
+# Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+ok 92 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+  ---
+  duration_ms: 56.160695
+  type: 'test'
+  ...
+# Subtest: Banco global tem 500 itens e preserva apenas filtros previamente aprovados
+ok 93 - Banco global tem 500 itens e preserva apenas filtros previamente aprovados
+  ---
+  duration_ms: 4.700279
+  type: 'test'
+  ...
+# Subtest: Backup INFO aceita INF-21 e bloqueia registros PT/ADM/INFO antigos
+ok 94 - Backup INFO aceita INF-21 e bloqueia registros PT/ADM/INFO antigos
+  ---
+  duration_ms: 1.078502
+  type: 'test'
+  ...
+# Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+ok 95 - Module-detail preserva aproveitamento acima e informações finais abaixo
+  ---
+  duration_ms: 16.066091
+  type: 'test'
+  ...
+# Subtest: Quatro gabaritos conceituais independentes por comparação ao conhecimento de referência
+ok 96 - Quatro gabaritos conceituais independentes por comparação ao conhecimento de referência
+  ---
+  duration_ms: 0.16625
+  type: 'test'
+  ...
+# Subtest: Associações possuem mapeamento semanticamente conferido e explicações individualizadas
+ok 97 - Associações possuem mapeamento semanticamente conferido e explicações individualizadas
+  ---
+  duration_ms: 0.108523
+  type: 'test'
+  ...
+# Subtest: Matriz final: 25 módulos, 125 subtópicos, todos disponíveis
+ok 98 - Matriz final: 25 módulos, 125 subtópicos, todos disponíveis
+  ---
+  duration_ms: 2.41365
+  type: 'test'
+  ...
+# Subtest: Vinte aulas com objetivos, explicações extensas, exemplos e recuperação ativa
+ok 99 - Vinte aulas com objetivos, explicações extensas, exemplos e recuperação ativa
+  ---
+  duration_ms: 0.883889
+  type: 'test'
+  ...
+# Subtest: Diagnósticos: exatamente cinco cartões de frente/verso vinculados por módulo
+ok 100 - Diagnósticos: exatamente cinco cartões de frente/verso vinculados por módulo
+  ---
+  duration_ms: 0.530417
+  type: 'test'
+  ...
+# Subtest: 80 questões válidas por IDs estáveis, comentários individuais e sete formatos
+ok 101 - 80 questões válidas por IDs estáveis, comentários individuais e sete formatos
+  ---
+  duration_ms: 1.862721
+  type: 'test'
+  ...
+# Subtest: Enunciados, exemplos e desafios são distintos entre 80 questões
+ok 102 - Enunciados, exemplos e desafios são distintos entre 80 questões
+  ---
+  duration_ms: 0.265149
+  type: 'test'
+  ...
+# Subtest: Gabaritos C/E equilibrados e opções não-C/E variam de posição
+ok 103 - Gabaritos C/E equilibrados e opções não-C/E variam de posição
+  ---
+  duration_ms: 0.360272
+  type: 'test'
+  ...
+# Subtest: Auditoria editorial de 80 respostas: índice, texto, formato e justificativa
+ok 104 - Auditoria editorial de 80 respostas: índice, texto, formato e justificativa
+  ---
+  duration_ms: 0.635295
+  type: 'test'
+  ...
+# Subtest: Exemplos calculados: intervalos, SOMASE, condicional e referências mistas
+ok 105 - Exemplos calculados: intervalos, SOMASE, condicional e referências mistas
+  ---
+  duration_ms: 0.256896
+  type: 'test'
+  ...
+# Subtest: Associações usam mapeamento conferido no enunciado
+ok 106 - Associações usam mapeamento conferido no enunciado
+  ---
+  duration_ms: 0.500443
+  type: 'test'
+  ...
+# Subtest: 80 sessões de prática: 10 médias e 6 difíceis sem repetição e ordem íntegra
+ok 107 - 80 sessões de prática: 10 médias e 6 difíceis sem repetição e ordem íntegra
+  ---
+  duration_ms: 28.981523
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação não modificam a identidade original dos itens
+ok 108 - Resposta e autoavaliação não modificam a identidade original dos itens
+  ---
+  duration_ms: 5.046789
+  type: 'test'
+  ...
+# Subtest: Simulado completo de 20 questões por módulo e histórico preservado
+ok 109 - Simulado completo de 20 questões por módulo e histórico preservado
+  ---
+  duration_ms: 83.91997
+  type: 'test'
+  ...
+# Subtest: Banco: 500 questões e filtros limitados aos existentes, sem novos filtros
+ok 110 - Banco: 500 questões e filtros limitados aos existentes, sem novos filtros
+  ---
+  duration_ms: 3.99591
+  type: 'test'
+  ...
+# Subtest: Backup reconhece INF-25 e rejeita IDs de Português/Administração
+ok 111 - Backup reconhece INF-25 e rejeita IDs de Português/Administração
+  ---
+  duration_ms: 0.984821
+  type: 'test'
+  ...
+# Subtest: Detalhe do módulo: aproveitamento no topo e indicadores após informações
+ok 112 - Detalhe do módulo: aproveitamento no topo e indicadores após informações
+  ---
+  duration_ms: 14.453946
+  type: 'test'
+  ...
+# Subtest: PT legítimo com dados aninhados é aceito para backup, salvamento e recuperação
+not ok 113 - PT legítimo com dados aninhados é aceito para backup, salvamento e recuperação
+  ---
+  duration_ms: 4.392064
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:60:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:62:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: Textos livres e comentários sobre Administração não são falsos positivos
+not ok 114 - Textos livres e comentários sobre Administração não são falsos positivos
+  ---
+  duration_ms: 0.508134
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:69:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:74:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: modules (chave)
+ok 115 - Referência administrativa aninhada bloqueada: modules (chave)
+  ---
+  duration_ms: 1.620517
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: diagnostics (chave)
+ok 116 - Referência administrativa aninhada bloqueada: diagnostics (chave)
+  ---
+  duration_ms: 0.933904
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: lessons (chave)
+ok 117 - Referência administrativa aninhada bloqueada: lessons (chave)
+  ---
+  duration_ms: 0.62561
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: questionHistory (chave)
+ok 118 - Referência administrativa aninhada bloqueada: questionHistory (chave)
+  ---
+  duration_ms: 1.844855
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: flashcards (chave)
+ok 119 - Referência administrativa aninhada bloqueada: flashcards (chave)
+  ---
+  duration_ms: 0.677309
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: reviewSchedule (chave)
+ok 120 - Referência administrativa aninhada bloqueada: reviewSchedule (chave)
+  ---
+  duration_ms: 0.598811
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: reviewQueue (valor)
+ok 121 - Referência administrativa aninhada bloqueada: reviewQueue (valor)
+  ---
+  duration_ms: 2.286518
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: errors (valor)
+ok 122 - Referência administrativa aninhada bloqueada: errors (valor)
+  ---
+  duration_ms: 0.902467
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: simulados.active.ids
+ok 123 - Referência administrativa aninhada bloqueada: simulados.active.ids
+  ---
+  duration_ms: 0.643667
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: simulados.history.area
+ok 124 - Referência administrativa aninhada bloqueada: simulados.history.area
+  ---
+  duration_ms: 0.553041
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: simulados.history.ids
+ok 125 - Referência administrativa aninhada bloqueada: simulados.history.ids
+  ---
+  duration_ms: 0.453812
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: simulados.active.orders (chave)
+ok 126 - Referência administrativa aninhada bloqueada: simulados.active.orders (chave)
+  ---
+  duration_ms: 0.487864
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: questionBank.session.ids
+ok 127 - Referência administrativa aninhada bloqueada: questionBank.session.ids
+  ---
+  duration_ms: 0.407923
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: questionBank.filter.moduleId
+ok 128 - Referência administrativa aninhada bloqueada: questionBank.filter.moduleId
+  ---
+  duration_ms: 0.45853
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: questionBank.session.answers (chave)
+ok 129 - Referência administrativa aninhada bloqueada: questionBank.session.answers (chave)
+  ---
+  duration_ms: 0.506632
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: flashcardStudy.filters.module
+ok 130 - Referência administrativa aninhada bloqueada: flashcardStudy.filters.module
+  ---
+  duration_ms: 0.571429
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: adaptiveReview (chave composta)
+ok 131 - Referência administrativa aninhada bloqueada: adaptiveReview (chave composta)
+  ---
+  duration_ms: 0.443096
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: journey.events.id (prefixo com data)
+ok 132 - Referência administrativa aninhada bloqueada: journey.events.id (prefixo com data)
+  ---
+  duration_ms: 0.486362
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: navigation.selectedModuleId
+ok 133 - Referência administrativa aninhada bloqueada: navigation.selectedModuleId
+  ---
+  duration_ms: 0.423077
+  type: 'test'
+  ...
+# Subtest: Referência administrativa aninhada bloqueada: navigation.selectedSubtopicId
+ok 134 - Referência administrativa aninhada bloqueada: navigation.selectedSubtopicId
+  ---
+  duration_ms: 0.438179
+  type: 'test'
+  ...
+# Subtest: Envelope de backup ADM é recusado independentemente do conteúdo
+ok 135 - Envelope de backup ADM é recusado independentemente do conteúdo
+  ---
+  duration_ms: 0.182494
+  type: 'test'
+  ...
+# Subtest: Inspeção não escreve em chave administrativa compartilhada
+not ok 136 - Inspeção não escreve em chave administrativa compartilhada
+  ---
+  duration_ms: 0.347202
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:99:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:103:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Suíte integrada de integridade de backup e recuperação passa em armazenamento isolado
+not ok 137 - Suíte integrada de integridade de backup e recuperação passa em armazenamento isolado
+  ---
+  duration_ms: 1.64274
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:108:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    [{"label":"Progresso salvo validado","pass":false,"details":""}]
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:111:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Restauração preparada recusa estado administrativo sem modificar recuperação prévia
+ok 138 - Restauração preparada recusa estado administrativo sem modificar recuperação prévia
+  ---
+  duration_ms: 0.380623
+  type: 'test'
+  ...
+# Subtest: Restauração repetida preserva a primeira cópia de recuperação
+not ok 139 - Restauração repetida preserva a primeira cópia de recuperação
+  ---
+  duration_ms: 0.680133
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:123:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Backup incompatível: O backup contém identificadores de outra matéria incompatíveis ou excede o limite de inspeção (state.progress.journey.events[0].id; state.progress.journey.events[0].itemId; state.progress.simulados.history[0].area; state.progress.simulados.history[0].ids[0]; state.progress.simulados.active.orders["Q-POR-01-001-01"]; state.progress.simulados.active.ids[0]; state.progress.questionBank.session.answers["Q-POR-01-001-01"]; state.progress.questionBank.session.ids[0]; state.progress.questionBank.filter.moduleId; state.progress.reviewQueue[0].questionId; state.progress.reviewQueue[0].moduleId; state.progress.flashcards["POR-01-001"]).
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:139:12)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Conflito entre leituras bloqueia restauração e preserva estado novo
+ok 140 - Conflito entre leituras bloqueia restauração e preserva estado novo
+  ---
+  duration_ms: 0.201603
+  type: 'test'
+  ...
+# Subtest: Reinício por módulo usa IDs PT e preserva outros módulos no armazenamento simulado
+not ok 141 - Reinício por módulo usa IDs PT e preserva outros módulos no armazenamento simulado
+  ---
+  duration_ms: 0.453603
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:166:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:170:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Reinício não modifica estado híbrido com identificador administrativo escondido
+ok 142 - Reinício não modifica estado híbrido com identificador administrativo escondido
+  ---
+  duration_ms: 0.314082
+  type: 'test'
+  ...
+# Subtest: Reinício detecta mudança externa entre inspeção e substituição
+not ok 143 - Reinício detecta mudança externa entre inspeção e substituição
+  ---
+  duration_ms: 0.488905
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:193:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected "actual" to be strictly unequal to:
+    
+    '{"schemaVersion":3,"appId":"info-estudo","appVersion":"2.0.0","navigation":{"currentRoute":"dashboard","selectedModuleId":null,"selectedSubtopicId":null},"progress":{"modules":{"POR-01":{"started":true}},"lessons":{"POR-01-001":{"completed":true,"rating":"sei"}},"diagnostics":{"POR-01":{"answers":{"POR-01-001":"sei"}}},"exercises":{},"questionHistory":{"Q-POR-01-001-01":{"lastAnswer":0}},"flashcards":{"POR-01-001":{"rating":"sei"}},"reviewQueue":[{"questionId":"Q-POR-01-001-01","moduleId":"POR-01"}],"errors":[],"questionBank":{"filter":{"moduleId":"POR-01"},"session":{"ids":["Q-POR-01-001-01"],"answers":{"Q-POR-01-001-01":0}}},"simulados":{"active":{"ids":["Q-POR-01-001-01"],"orders":{"Q-POR-01-001-01":[0,1]}},"history":[{"area":"POR","ids":["Q-POR-01-001-01"]}]},"journey":{"events":[{"id":"question:2026-11-26:Q-POR-01-001-01","itemId":"Q-POR-01-001-01"}]}},"preferences":{"theme":"light"},"metadata":{"createdAt":"2026-11-30T11:41:23.751Z","updatedAt":"2026-11-30T11:41:23.751Z"}}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: '{"schemaVersion":3,"appId":"info-estudo","appVersion":"2.0.0","navigation":{"currentRoute":"dashboard","selectedModuleId":null,"selectedSubtopicId":null},"progress":{"modules":{"POR-01":{"started":true}},"lessons":{"POR-01-001":{"completed":true,"rating":"sei"}},"diagnostics":{"POR-01":{"answers":{"POR-01-001":"sei"}}},"exercises":{},"questionHistory":{"Q-POR-01-001-01":{"lastAnswer":0}},"flashcards":{"POR-01-001":{"rating":"sei"}},"reviewQueue":[{"questionId":"Q-POR-01-001-01","moduleId":"POR-01"}],"errors":[],"questionBank":{"filter":{"moduleId":"POR-01"},"session":{"ids":["Q-POR-01-001-01"],"answers":{"Q-POR-01-001-01":0}}},"simulados":{"active":{"ids":["Q-POR-01-001-01"],"orders":{"Q-POR-01-001-01":[0,1]}},"history":[{"area":"POR","ids":["Q-POR-01-001-01"]}]},"journey":{"events":[{"id":"question:2026-11-26:Q-POR-01-001-01","itemId":"Q-POR-01-001-01"}]}},"preferences":{"theme":"light"},"metadata":{"createdAt":"2026-11-30T11:41:23.751Z","updatedAt":"2026-11-30T11:41:23.751Z"}}'
+  actual: '{"schemaVersion":3,"appId":"info-estudo","appVersion":"2.0.0","navigation":{"currentRoute":"dashboard","selectedModuleId":null,"selectedSubtopicId":null},"progress":{"modules":{"POR-01":{"started":true}},"lessons":{"POR-01-001":{"completed":true,"rating":"sei"}},"diagnostics":{"POR-01":{"answers":{"POR-01-001":"sei"}}},"exercises":{},"questionHistory":{"Q-POR-01-001-01":{"lastAnswer":0}},"flashcards":{"POR-01-001":{"rating":"sei"}},"reviewQueue":[{"questionId":"Q-POR-01-001-01","moduleId":"POR-01"}],"errors":[],"questionBank":{"filter":{"moduleId":"POR-01"},"session":{"ids":["Q-POR-01-001-01"],"answers":{"Q-POR-01-001-01":0}}},"simulados":{"active":{"ids":["Q-POR-01-001-01"],"orders":{"Q-POR-01-001-01":[0,1]}},"history":[{"area":"POR","ids":["Q-POR-01-001-01"]}]},"journey":{"events":[{"id":"question:2026-11-26:Q-POR-01-001-01","itemId":"Q-POR-01-001-01"}]}},"preferences":{"theme":"light"},"metadata":{"createdAt":"2026-11-30T11:41:23.751Z","updatedAt":"2026-11-30T11:41:23.751Z"}}'
+  operator: 'notStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-backup-correction02.test.mjs:200:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Catálogo contém 27 módulos liberados e nenhum erro de validação
+not ok 144 - Catálogo contém 27 módulos liberados e nenhum erro de validação
+  ---
+  duration_ms: 2.310635
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:17:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    25 !== 27
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 27
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:18:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: 140 subtópicos, 140 aulas e 140 cartões diagnósticos completos
+not ok 145 - 140 subtópicos, 140 aulas e 140 cartões diagnósticos completos
+  ---
+  duration_ms: 0.417098
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:25:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    125 !== 140
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 140
+  actual: 125
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:27:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: 560 questões: IDs únicos, vínculo exato com módulos e respostas válidas
+not ok 146 - 560 questões: IDs únicos, vínculo exato com módulos e respostas válidas
+  ---
+  duration_ms: 0.486873
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:43:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    500 !== 560
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 560
+  actual: 500
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:44:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: HTML aponta para JS e CSS realmente presentes na árvore do repositório
+not ok 147 - HTML aponta para JS e CSS realmente presentes na árvore do repositório
+  ---
+  duration_ms: 1.579515
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:74:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The input did not match the regular expression /PT-ESTUDO/. Input:
+    
+    '<!DOCTYPE html>\n' +
+      '<html lang="pt-BR">\n' +
+      '<head>\n' +
+      '<meta charset="UTF-8">\n' +
+      '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n' +
+      '<meta name="theme-color" content="#3F326D">\n' +
+      '<title>INFO-ESTUDO v2.0 — Informática para Concursos</title>\n' +
+      '<link rel="stylesheet" href="style.css">\n' +
+      '<link rel="stylesheet" href="css/module-detail.css">\n' +
+      '<link rel="stylesheet" href="css/diagnostic.css">\n' +
+      '<link rel="stylesheet" href="css/lessons.css">\n' +
+      '<link rel="stylesheet" href="css/exercises.css">\n' +
+      '<link rel="stylesheet" href="css/theme-energy.css">\n' +
+      '<link rel="stylesheet" href="css/navigation.css">\n' +
+      '<link rel="stylesheet" href="css/banco-questoes.css">\n' +
+      '<link rel="stylesheet" href="css/meus-erros.css">\n' +
+      '<link rel="stylesheet" href="css/estatisticas.css">\n' +
+      '<link rel="stylesheet" href="css/jornada.css">\n' +
+      '</head>\n' +
+      '<body>\n' +
+      '<script>\n' +
+      '  // Preferência visual exclusiva desta instalação, sem ler progresso pedagógico.\n' +
+      '  try {\n' +
+      "    if (localStorage.getItem('infoEstudo.ui.theme') === 'dark') {\n" +
+      "      document.body.classList.add('dark');\n" +
+      '    }\n' +
+      '  } catch (_) { /* Navegador com armazenamento indisponível: usa modo claro. */ }\n' +
+      '</script>\n' +
+      '  <div id="app">\n' +
+      '    <header class="app-header">\n' +
+      '      <button class="menu-toggle" data-action="toggle-sidebar" aria-label="Abrir menu" aria-controls="sidebar" aria-expanded="false">☰</button>\n' +
+      '      <div class="brand">\n' +
+      '        <span id="brandName">INFO-ESTUDO</span>\n' +
+      '        <span class="brand-sub" id="brandSubtitle">Informática para Concursos</span>\n' +
+      '      </div>\n' +
+      '      <div class="header-spacer"></div>\n' +
+      '      <button type="button" class="theme-switch" data-theme-toggle aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">\n' +
+      '        <span class="theme-switch-icon" aria-hidden="true">☾</span>\n' +
+      '        <span class="theme-switch-text">Modo escuro</span>\n' +
+      '      </button>\n' +
+      '      <span class="version-badge" id="appVersionBadge">v2.0</span>\n' +
+      '    </header>\n' +
+      '    <nav class="sidebar" id="sidebar" aria-label="Navegação principal">\n' +
+      '      <div class="nav-section-title">Estudo</div>\n' +
+      '      <button class="nav-item" data-nav="dashboard"><span class="nav-icon">🏠</span><span>Dashboard</span></button>\n' +
+      '      <button class="nav-item" data-nav="modulos"><span class="nav-icon">📚</span><span>Módulos</span></button>\n' +
+      '      <button class="nav-item" data-nav="banco-questoes"><span class="nav-icon">🗄️</span><span>Banco de Questões</span></button>\n' +
+      '      <button class="nav-item" data-nav="flashcards"><span class="nav-icon">🗂️</span><span>Flashcards</span></button>\n' +
+      '      <div class="nav-section-title">Revisão</div>\n' +
+      '      <button class="nav-item" data-nav="revisao"><span class="nav-icon">🔁</span><span>Revisão</span></button>\n' +
+      '      <button class="nav-item" data-nav="erros"><span class="nav-icon">❌</span><span>Meus Erros</span></button>\n' +
+      '      <div class="nav-section-title">Simulados</div>\n' +
+      '      <button class="nav-item" data-nav="simulados"><span class="nav-icon">🎯</span><span>Simulados</span></button>\n' +
+      '      <div class="nav-section-title">Progresso</div>\n' +
+      '      <button class="nav-item" data-nav="jornada"><span class="nav-icon">✨</span><span>Minha Jornada</span></button>\n' +
+      '      <button class="nav-item" data-nav="estatisticas"><span class="nav-icon">📊</span><span>Estatísticas</span></button>\n' +
+      '      <div class="nav-section-title">Sistema</div>\n' +
+      '      <button class="nav-item" data-nav="configuracoes"><span class="nav-icon">⚙️</span><span>Configurações</span></button>\n' +
+      '      <button class="nav-item" data-nav="sobre"><span class="nav-icon">ℹ️</span><span>Sobre</span></button>\n' +
+      '    </nav>\n' +
+      '    <button type="button" class="sidebar-backdrop" data-action="close-sidebar" aria-label="Fechar menu de navegação"></button>\n' +
+      '    <main class="main" id="main"></main>\n' +
+      '  </div>\n' +
+      '  <script type="module" src="js/start-f25-lote04.js"></script>\n' +
+      '  <script defer src="js/core/theme-toggle.js"></script>\n' +
+      '</body>\n' +
+      '</html>\n'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+  actual: |-
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#3F326D">
+    <title>INFO-ESTUDO v2.0 — Informática para Concursos</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/module-detail.css">
+    <link rel="stylesheet" href="css/diagnostic.css">
+    <link rel="stylesheet" href="css/lessons.css">
+    <link rel="stylesheet" href="css/exercises.css">
+    <link rel="stylesheet" href="css/theme-energy.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/banco-questoes.css">
+    <link rel="stylesheet" href="css/meus-erros.css">
+    <link rel="stylesheet" href="css/estatisticas.css">
+    <link rel="stylesheet" href="css/jornada.css">
+    </head>
+    <body>
+    <script>
+      // Preferência visual exclusiva desta instalação, sem ler progresso pedagógico.
+      try {
+        if (localStorage.getItem('infoEstudo.ui.theme') === 'dark') {
+          document.body.classList.add('dark');
+        }
+      } catch (_) { /* Navegador com armazenamento indisponível: usa modo claro. */ }
+    </script>
+      <div id="app">
+        <header class="app-header">
+          <button class="menu-toggle" data-action="toggle-sidebar" aria-label="Abrir menu" aria-controls="sidebar" aria-expanded="false">☰</button>
+          <div class="brand">
+            <span id="brandName">INFO-ESTUDO</span>
+            <span class="brand-sub" id="brandSubtitle">Informática para Concursos</span>
+          </div>
+          <div class="header-spacer"></div>
+          <button type="button" class="theme-switch" data-theme-toggle aria-label="Ativar modo escuro" aria-pressed="false" title="Ativar modo escuro">
+            <span class="theme-switch-icon" aria-hidden="true">☾</span>
+            <span class="theme-switch-text">Modo escuro</span>
+          </button>
+          <span class="version-badge" id="appVersionBadge">v2.0</span>
+        </header>
+        <nav class="sidebar" id="sidebar" aria-label="Navegação principal">
+          <div class="nav-section-title">Estudo</div>
+          <button class="nav-item" data-nav="dashboard"><span class="nav-icon">🏠</span><span>Dashboard</span></button>
+          <button class="nav-item" data-nav="modulos"><span class="nav-icon">📚</span><span>Módulos</span></button>
+          <button class="nav-item" data-nav="banco-questoes"><span class="nav-icon">🗄️</span><span>Banco de Questões</span></button>
+          <button class="nav-item" data-nav="flashcards"><span class="nav-icon">🗂️</span><span>Flashcards</span></button>
+          <div class="nav-section-title">Revisão</div>
+          <button class="nav-item" data-nav="revisao"><span class="nav-icon">🔁</span><span>Revisão</span></button>
+          <button class="nav-item" data-nav="erros"><span class="nav-icon">❌</span><span>Meus Erros</span></button>
+          <div class="nav-section-title">Simulados</div>
+          <button class="nav-item" data-nav="simulados"><span class="nav-icon">🎯</span><span>Simulados</span></button>
+          <div class="nav-section-title">Progresso</div>
+          <button class="nav-item" data-nav="jornada"><span class="nav-icon">✨</span><span>Minha Jornada</span></button>
+          <button class="nav-item" data-nav="estatisticas"><span class="nav-icon">📊</span><span>Estatísticas</span></button>
+          <div class="nav-section-title">Sistema</div>
+          <button class="nav-item" data-nav="configuracoes"><span class="nav-icon">⚙️</span><span>Configurações</span></button>
+          <button class="nav-item" data-nav="sobre"><span class="nav-icon">ℹ️</span><span>Sobre</span></button>
+        </nav>
+        <button type="button" class="sidebar-backdrop" data-action="close-sidebar" aria-label="Fechar menu de navegação"></button>
+        <main class="main" id="main"></main>
+      </div>
+      <script type="module" src="js/start-f25-lote04.js"></script>
+      <script defer src="js/core/theme-toggle.js"></script>
+    </body>
+    </html>
+    
+  operator: 'match'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:82:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: Importações do banco abrangem os 27 arquivos sem Administração
+not ok 148 - Importações do banco abrangem os 27 arquivos sem Administração
+  ---
+  duration_ms: 0.270446
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:85:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    25 !== 27
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 27
+  actual: 25
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-homologacao-dados.test.mjs:87:10)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 27 módulos: 20 sessões aleatórias por módulo e índices estáveis
+ok 149 - 27 módulos: 20 sessões aleatórias por módulo e índices estáveis
+  ---
+  duration_ms: 484.519052
+  type: 'test'
+  ...
+# Subtest: Diagnóstico e aula são gravados no estado isolado e influenciam o aproveitamento
+ok 150 - Diagnóstico e aula são gravados no estado isolado e influenciam o aproveitamento
+  ---
+  duration_ms: 1.069883
+  type: 'test'
+  ...
+# Subtest: Exercício real registra alternativa original e conserva histórico
+ok 151 - Exercício real registra alternativa original e conserva histórico
+  ---
+  duration_ms: 1.422081
+  type: 'test'
+  ...
+# Subtest: Banco: filtro POR-01, resposta correta e indicador independente dos exercícios
+ok 152 - Banco: filtro POR-01, resposta correta e indicador independente dos exercícios
+  ---
+  duration_ms: 2.903692
+  type: 'test'
+  ...
+# Subtest: Simulado: seleção equilibrada, respostas corretas e histórico finalizado
+ok 153 - Simulado: seleção equilibrada, respostas corretas e histórico finalizado
+  ---
+  duration_ms: 21.770538
+  type: 'test'
+  ...
+# Subtest: Revisão: resposta, autoavaliação e agendamento por questão
+ok 154 - Revisão: resposta, autoavaliação e agendamento por questão
+  ---
+  duration_ms: 3.281007
+  type: 'test'
+  ...
+# Subtest: Google Drive: envelope local válido e comparação de progresso, sem conexão de rede
+not ok 155 - Google Drive: envelope local válido e comparação de progresso, sem conexão de rede
+  ---
+  duration_ms: 1.155341
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-homologacao-motor.test.mjs:110:1'
+  failureType: 'testCodeFailure'
+  error: 'Backup local incompatível: O backup contém identificadores de outra matéria incompatíveis ou excede o limite de inspeção (state.progress.modules["POR-01"]).'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    buildDriveBackup (file:///mnt/data/c04_work/repo/js/core/google-drive-backup.js:25:30)
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-homologacao-motor.test.mjs:112:30)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: 5 módulos e 100 IDs exclusivos, 20 questões em cada
+ok 156 - 5 módulos e 100 IDs exclusivos, 20 questões em cada
+  ---
+  duration_ms: 1.401347
+  type: 'test'
+  ...
+# Subtest: Resolução semântica independente dos 100 itens coincide com resposta por conteúdo
+ok 157 - Resolução semântica independente dos 100 itens coincide com resposta por conteúdo
+  ---
+  duration_ms: 1.558463
+  type: 'test'
+  ...
+# Subtest: Compatibilidade: mesmo ID, alternativa correta original, formato e dificuldade
+ok 158 - Compatibilidade: mesmo ID, alternativa correta original, formato e dificuldade
+  ---
+  duration_ms: 0.595356
+  type: 'test'
+  ...
+# Subtest: Subtópicos completos: 1 C/E média +1 média variada +2 difíceis
+ok 159 - Subtópicos completos: 1 C/E média +1 média variada +2 difíceis
+  ---
+  duration_ms: 0.456958
+  type: 'test'
+  ...
+# Subtest: Todos os formatos reconhecidos, comentários por alternativa, exemplos e desafios não repetidos
+ok 160 - Todos os formatos reconhecidos, comentários por alternativa, exemplos e desafios não repetidos
+  ---
+  duration_ms: 1.497031
+  type: 'test'
+  ...
+# Subtest: AUTORAIS sem banca, prova ou gabarito oficial inventado
+ok 161 - AUTORAIS sem banca, prova ou gabarito oficial inventado
+  ---
+  duration_ms: 0.237908
+  type: 'test'
+  ...
+# Subtest: Embaralhamento: preserva índices de opção e comentários, C/E fixo
+ok 162 - Embaralhamento: preserva índices de opção e comentários, C/E fixo
+  ---
+  duration_ms: 18.302844
+  type: 'test'
+  ...
+# Subtest: 2.500 sessões simuladas: dez médias e seis difíceis por módulo, sem duplicação
+ok 163 - 2.500 sessões simuladas: dez médias e seis difíceis por módulo, sem duplicação
+  ---
+  duration_ms: 16.029074
+  type: 'test'
+  ...
+# Subtest: As 35 revisões focadas não mudaram gabaritos ou IDs, histórico editorial recuperável
+ok 164 - As 35 revisões focadas não mudaram gabaritos ou IDs, histórico editorial recuperável
+  ---
+  duration_ms: 1.452675
+  type: 'test'
+  ...
+# Subtest: Motor do GitHub: opções embaralhadas preservam índice original em 4 interfaces
+ok 165 - Motor do GitHub: opções embaralhadas preservam índice original em 4 interfaces
+  ---
+  duration_ms: 1.277972
+  type: 'test'
+  ...
+# Subtest: Motor real do GitHub: abrir sessões com todos os 5 módulos
+not ok 166 - Motor real do GitHub: abrir sessões com todos os 5 módulos
+  ---
+  duration_ms: 63.505641
+  type: 'test'
+  location: '/mnt/data/c04_work/repo/tests/pt-pedagogia-correcao03-lote02.test.mjs:142:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    POR-04
+    
+    false !== true
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///mnt/data/c04_work/repo/tests/pt-pedagogia-correcao03-lote02.test.mjs:149:40)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..166
+# tests 166
+# suites 0
+# pass 149
+# fail 17
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1528.061853
