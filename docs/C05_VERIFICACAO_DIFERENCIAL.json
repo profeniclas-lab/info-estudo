@@ -1,0 +1,50 @@
+[
+  {
+    "path": "js/data/informatica/inf-06-questions.js",
+    "originalSha256": "e1ec39609cf171163b8f98766d76fd67f85a6389e78091ab5449e8398e6069b7",
+    "finalSha256": "75dee86e3c2a8430d19c7c6f1f1e762507352473f012454adbbda6db98a15ece",
+    "count": 20,
+    "unchangedIds": true,
+    "unchangedAnswers": true,
+    "unchangedOptions": true,
+    "unchangedComments": true,
+    "unchangedStems": true,
+    "unchangedAllOtherFields": true
+  },
+  {
+    "path": "js/data/informatica/inf-07-questions.js",
+    "originalSha256": "16873826fb064e5e19ff3a1c6242cd63d685e9ad52f626345c2de9fb3fc9002f",
+    "finalSha256": "a48355e124d34180fd6d81088043eb011c149de0631de0f5533c3fa16a270b59",
+    "count": 20,
+    "unchangedIds": true,
+    "unchangedAnswers": true,
+    "unchangedOptions": true,
+    "unchangedComments": true,
+    "unchangedStems": true,
+    "unchangedAllOtherFields": true
+  },
+  {
+    "path": "js/data/informatica/inf-08-questions.js",
+    "originalSha256": "7e0e4afb355ed45b8c4b1e9b4757db92ac008be3a3c896703d745102e6b779c6",
+    "finalSha256": "7a69b3c0dd86e7623fe8bf90d9813b038dff43fb4b4dc56cbccd1d71a95776dd",
+    "count": 20,
+    "unchangedIds": true,
+    "unchangedAnswers": true,
+    "unchangedOptions": true,
+    "unchangedComments": true,
+    "unchangedStems": true,
+    "unchangedAllOtherFields": true
+  },
+  {
+    "path": "js/data/informatica/inf-09-questions.js",
+    "originalSha256": "560d88a86c76fd7f08b05fa72c426db069e0d2023604eaf7d3e2f39eb6edbdbf",
+    "finalSha256": "18ad030ec1ec5d97ccc1e3ba95f629ece8f8ead2017d5f9ac7f284b32f221b85",
+    "count": 20,
+    "unchangedIds": true,
+    "unchangedAnswers": true,
+    "unchangedOptions": true,
+    "unchangedComments": true,
+    "unchangedStems": true,
+    "unchangedAllOtherFields": true
+  }
+]

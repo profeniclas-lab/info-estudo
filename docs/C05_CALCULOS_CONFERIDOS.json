@@ -1,0 +1,151 @@
+{
+  "total": 22,
+  "aprovados": 22,
+  "metodo": "Cálculos e transformações pontuais reproduzidos; não é execução do Google Planilhas nem validação semântica das 80 questões.",
+  "tests": [
+    {
+      "teste": "INF-08-001-02: intervalo B2:D5 inclui 3 colunas x 4 linhas",
+      "resultado_calculado": 12,
+      "esperado": 12,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-08-001-03: intervalo A2:C4 inclui 3 colunas x 3 linhas",
+      "resultado_calculado": 9,
+      "esperado": 9,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-08-004-01: 0,25 corresponde a 25%",
+      "resultado_calculado": 25.0,
+      "esperado": 25,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-08-004-04: 0,125 corresponde a 12,5%",
+      "resultado_calculado": 12.5,
+      "esperado": 12.5,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-001-01: =2+3*4",
+      "resultado_calculado": 14,
+      "esperado": 14,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-001-02: =4*7+5",
+      "resultado_calculado": 33,
+      "esperado": 33,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-001-03: =A1/B1 com A1=6 e B1=2",
+      "resultado_calculado": 3.0,
+      "esperado": 3,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-001-03: =A1+B1*3",
+      "resultado_calculado": 12,
+      "esperado": 12,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-001-03: =(A1+B1)*3",
+      "resultado_calculado": 24,
+      "esperado": 24,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-001-04: =5+3*2",
+      "resultado_calculado": 11,
+      "esperado": 11,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-003-02: CONT.NÚM em 10,20,texto,0,vazio",
+      "resultado_calculado": 3,
+      "esperado": 3,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-003-03: CONT.NÚM em 8,12,vazio,texto",
+      "resultado_calculado": 2,
+      "esperado": 2,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-003-04: SOMA em 4,6,8",
+      "resultado_calculado": 18,
+      "esperado": 18,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-003-04: MÉDIA em 4,6,8",
+      "resultado_calculado": 6.0,
+      "esperado": 6,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-003-04: MÁXIMO em 4,6,8",
+      "resultado_calculado": 8,
+      "esperado": 8,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-003-04: MÍNIMO em 4,6,8",
+      "resultado_calculado": 4,
+      "esperado": 4,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-004-03: CONT.SE Norte",
+      "resultado_calculado": 2,
+      "esperado": 2,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-004-03: SOMASE Norte",
+      "resultado_calculado": 10,
+      "esperado": 10,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-004-03: SE(60>=60;Sim;Não)",
+      "resultado_calculado": "Sim",
+      "esperado": "Sim",
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-004-04: SOMASE Arquivo",
+      "resultado_calculado": 10,
+      "esperado": 10,
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-09-002-04: copiar = $A2 + B$1 de C2 a D3",
+      "resultado_calculado": [
+        "$A3",
+        "C$1"
+      ],
+      "esperado": [
+        "$A3",
+        "C$1"
+      ],
+      "status": "aprovado"
+    },
+    {
+      "teste": "INF-08-002-04: copiar =B2+C2 de D2 a D4",
+      "resultado_calculado": [
+        "B4",
+        "C4"
+      ],
+      "esperado": [
+        "B4",
+        "C4"
+      ],
+      "status": "aprovado"
+    }
+  ]
+}
