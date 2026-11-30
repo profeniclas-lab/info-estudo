@@ -1,24 +1,21 @@
-INFO-ESTUDO — Primeira correção pedagógica (INF-22 a INF-25)
-Base publicada: 315f7fe44ebc296d5b4247e8b2bf57b391a3d3a8
+INFO-ESTUDO — testes executados em cópia do artefato publicado
+Base: 89709af08e6ed0887faa65b02187eda363205e9d
 
 $ node --test tests/info*.mjs
-108 testes | 108 aprovados | 0 falhas
+# tests 108
+# pass 108
+# fail 0
 
 $ node --test tests/*.mjs
-166 testes | 149 aprovados | 17 falhas
-Os 17 casos falhos pertencem a testes legados de Português; não foram modificados.
-Essa situação já ocorria na auditoria anterior. Revisão / migração desses testes requer aprovação estrutural.
+# tests 166
+# pass 149
+# fail 17
+# Falhas preexistentes em testes PT legados; não foram modificados neste lote.
 
-$ node --check js/data/informatica/inf-{22,23,24,25}-questions.js
-4 arquivos sem erro de sintaxe.
+$ node --check js/data/informatica/inf-{18,19,20,21}-questions.js
+# executado individualmente para os quatro arquivos: 4 verificações válidas
 
-Verificações adicionais em Python:
-- 500 IDs distintos e vínculos para 25 módulos / 125 subtópicos.
-- 80 perguntas: módulos, tópicos, tipos, índices de resposta, todas as alternativas e origem preservados.
-- Um comentário CORRETA por item e comentários alinhados por índice.
-- Sem a frase editorial genérica no lote corrigido.
-- 80 exemplos e 80 desafios distintos.
-- 7 comandos EXCETO ajustados sem alterar a alternativa correta.
-- 6 verificações independentes dirigidas de conceitos e resultados, sem alegar que substituem a revisão semântica integral.
+Validação diferencial: 80 questões comparadas; IDs, alternativas, posições e origens preservadas.
+YAML: validado via PyYAML BaseLoader. O workflow remoto só poderá ser confirmado após commit.
 
-PENDENTE: navegador real, OAuth Google Drive, semântica independente de todas as 500 questões.
+Limitações: sem teste visual/Chromium e sem autorização OAuth para teste Google Drive real.

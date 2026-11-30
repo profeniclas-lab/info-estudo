@@ -1,5 +1,6 @@
 /** INFO-ESTUDO — INF-20, material pedagógico autoral e defensivo. */
-export const INF_20_QUESTIONS = Object.freeze([
+export const INF_20_QUESTIONS = Object.freeze(
+[
   {
     "id": "Q-INF-20-001-01",
     "moduleId": "INF-20",
@@ -14,15 +15,15 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Correta: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação."
     ],
-    "explanation": "ERRADO: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
     "concept": "Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
-    "trap": "Evite o erro conceitual: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
     "examTip": "Tela escura não implica sessão bloqueada; bloquear, sair e desligar possuem efeitos distintos sobre os processos do usuário.",
-    "newExample": "No balcão de atendimento, contas e sessões precisam ficar protegidas. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: Apagar a exibição não equivale a acionar o controle de bloqueio e nova autenticação.",
-    "challenge": "No tema controles de acesso e bloqueio de sessão, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "Uma estação ficou com a tela apagada, mas a conta continuou ativa sem exigir autenticação ao retorno. O setor adotou bloqueio efetivo de sessão ao afastar-se.",
+    "challenge": "Um monitor desligado oculta a imagem, mas alguém pode interagir com o computador. Qual controle impede o uso da sessão já autenticada?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -42,17 +43,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: Compartilhar credenciais reduz responsabilização e eleva risco de acesso indevido. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Alterar brilho não restringe acesso às aplicações abertas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Bloquear impede uso normal por terceiros e preserva o contexto de trabalho. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Privilégio elevado não é necessário para proteger sessão temporariamente ausente. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Compartilhar credenciais reduz responsabilização e eleva risco de acesso indevido.",
+      "Incorreta: Alterar brilho não restringe acesso às aplicações abertas.",
+      "Correta: Bloquear impede uso normal por terceiros e preserva o contexto de trabalho.",
+      "Incorreta: Privilégio elevado não é necessário para proteger sessão temporariamente ausente."
     ],
-    "explanation": "Bloqueio de sessão protege o posto sem exigir encerramento dos programas em uso. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Bloqueio de sessão protege o posto sem exigir encerramento dos programas em uso. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
     "concept": "Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
-    "trap": "Evite o erro conceitual: Compartilhar credenciais reduz responsabilização e eleva risco de acesso indevido. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Compartilhar credenciais reduz responsabilização e eleva risco de acesso indevido.",
     "examTip": "Tela escura não implica sessão bloqueada; bloquear, sair e desligar possuem efeitos distintos sobre os processos do usuário.",
-    "newExample": "Na sala de reuniões, dispositivos exigem configuração segura. Para comparar o problema, o setor emprega a seguinte regra técnica: Bloqueio de sessão protege o posto sem exigir encerramento dos programas em uso.",
-    "challenge": "No tema controles de acesso e bloqueio de sessão, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Enviar senha por mensagem a colega para que acompanhe a estação” e apresente uma consequência prática.",
+    "newExample": "Uma atendente bloqueou o computador durante uma pausa e retomou suas tarefas após desbloquear a sessão. Não precisou encerrar os aplicativos.",
+    "challenge": "Um servidor precisa ausentar-se por poucos minutos sem perder rascunhos abertos. Qual ação preserva o trabalho e reduz acesso indevido?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -72,17 +73,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O bloqueio restringe uso até o usuário voltar a autenticar-se. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Identidades distintas permitem associar ações aos respectivos usuários. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Acesso físico e autorização lógica são controles distintos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Controle físico, identidade e sessão possuem escopos diferentes e complementares. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: O bloqueio restringe uso até o usuário voltar a autenticar-se.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Identidades distintas permitem associar ações aos respectivos usuários.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: Acesso físico e autorização lógica são controles distintos.",
+      "Correta: Controle físico, identidade e sessão possuem escopos diferentes e complementares."
     ],
-    "explanation": "Controle físico, identidade e sessão possuem escopos diferentes e complementares. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Controle físico, identidade e sessão possuem escopos diferentes e complementares. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
     "concept": "Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: O bloqueio restringe uso até o usuário voltar a autenticar-se. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: O bloqueio restringe uso até o usuário voltar a autenticar-se.",
     "examTip": "Tela escura não implica sessão bloqueada; bloquear, sair e desligar possuem efeitos distintos sobre os processos do usuário.",
-    "newExample": "No setor de contratos, planilhas circulam com permissões restritas. Para avaliar o problema, o setor emprega a seguinte regra técnica: Controle físico, identidade e sessão possuem escopos diferentes e complementares.",
-    "challenge": "No tema controles de acesso e bloqueio de sessão, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas III” e apresente uma consequência prática.",
+    "newExample": "Um armário trancado protegia documentos físicos, mas não definia quem poderia ler os registros eletrônicos. A organização manteve controle de contas individuais.",
+    "challenge": "Um funcionário possui chave da sala de atendimento. Isso lhe dá autorização para consultar prontuários digitais? Diferencie as permissões envolvidas.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -102,17 +103,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Encerramento apropriado evita uso posterior de sessão aberta. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A medida reduz exposição de cadastros abertos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Acesso individual ajuda rastrear responsabilidade e limitar permissões. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Tela desligada não impede necessariamente o uso da sessão por outra pessoa. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Encerramento apropriado evita uso posterior de sessão aberta.",
+      "Incorreta: A medida reduz exposição de cadastros abertos.",
+      "Incorreta: Acesso individual ajuda rastrear responsabilidade e limitar permissões.",
+      "Correta: Tela desligada não impede necessariamente o uso da sessão por outra pessoa."
     ],
-    "explanation": "Exibição apagada não é substituta de mecanismo de bloqueio ou encerramento de sessão. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Exibição apagada não é substituta de mecanismo de bloqueio ou encerramento de sessão. Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
     "concept": "Bloquear uma sessão reduz a exposição quando a pessoa se afasta; encerrar sessão e administrar permissões são controles complementares.",
-    "trap": "Evite o erro conceitual: Encerramento apropriado evita uso posterior de sessão aberta. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Encerramento apropriado evita uso posterior de sessão aberta.",
     "examTip": "Tela escura não implica sessão bloqueada; bloquear, sair e desligar possuem efeitos distintos sobre os processos do usuário.",
-    "newExample": "Na coordenação, a equipe organiza backup e continuidade de serviço. Para decidir o problema, o setor emprega a seguinte regra técnica: Exibição apagada não é substituta de mecanismo de bloqueio ou encerramento de sessão.",
-    "challenge": "No tema controles de acesso e bloqueio de sessão, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Sair dos sistemas ao encerrar o turno, conforme instruções” e apresente uma consequência prática.",
+    "newExample": "Em um balcão de atendimento, cada funcionário usou uma conta própria e bloqueou a sessão ao se afastar; apagar apenas a tela não foi considerado proteção suficiente.",
+    "challenge": "Um computador é revezado entre turnos. Como reduzir a chance de o próximo usuário encontrar a sessão anterior ainda aberta?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -130,15 +131,15 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Incorreta: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização."
     ],
-    "explanation": "CERTO: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
     "concept": "Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
-    "trap": "Evite o erro conceitual: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização.",
     "examTip": "Na prova, atualização, instalação e concessão de permissões são decisões diferentes; a procedência e o menor privilégio valem nas três.",
-    "newExample": "No balcão de atendimento, contas e sessões precisam ficar protegidas. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: O nome não autentica origem nem necessidade; instalação deve respeitar fonte confiável e autorização.",
-    "challenge": "No tema atualizações, instalação confiável e permissões, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Um anúncio ofereceu atualização urgente de aplicativo, mas o setor baixou a versão permitida pelo procedimento oficial, não pelo pop-up. A aparência do aviso não bastou.",
+    "challenge": "Um instalador usa o nome 'correção de segurança', porém a origem é desconhecida. Que verificação deve ocorrer antes da execução?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -158,17 +159,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Correções reduzem falhas conhecidas e privilégios devem atender à necessidade. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A definição não responde ao problema de segurança e acesso universal não é medida proporcional. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Não há justificativa para obter credenciais alheias nem distribuir arquivos abertamente. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Atualizar não é operação exclusiva sobre pastas e concessões amplas aumentam risco. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Correções reduzem falhas conhecidas e privilégios devem atender à necessidade.",
+      "Incorreta: A definição não responde ao problema de segurança e acesso universal não é medida proporcional.",
+      "Incorreta: Não há justificativa para obter credenciais alheias nem distribuir arquivos abertamente.",
+      "Incorreta: Atualizar não é operação exclusiva sobre pastas e concessões amplas aumentam risco."
     ],
-    "explanation": "Atualização preventiva e permissões restritas atuam em etapas diferentes do ciclo de proteção. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Atualização preventiva e permissões restritas atuam em etapas diferentes do ciclo de proteção. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
     "concept": "Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
-    "trap": "Evite o erro conceitual: A definição não responde ao problema de segurança e acesso universal não é medida proporcional. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A definição não responde ao problema de segurança e acesso universal não é medida proporcional.",
     "examTip": "Na prova, atualização, instalação e concessão de permissões são decisões diferentes; a procedência e o menor privilégio valem nas três.",
-    "newExample": "Na sala de reuniões, dispositivos exigem configuração segura. Para comparar o problema, o setor emprega a seguinte regra técnica: Atualização preventiva e permissões restritas atuam em etapas diferentes do ciclo de proteção.",
-    "challenge": "No tema atualizações, instalação confiável e permissões, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “fontes tipográficas; acesso universal” e apresente uma consequência prática.",
+    "newExample": "A equipe atualizou programas com suporte e revisou as permissões de uma extensão de navegador. Corrigir falhas conhecidas e limitar acesso são controles complementares.",
+    "challenge": "Uma extensão de calendário solicita acesso a todos os arquivos do órgão. Que princípio orienta a revisão dessa permissão?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -188,17 +189,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é F, pois Revisão de loja não garante segurança infalível. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Atualizações podem resolver vulnerabilidades e defeitos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois A avaliação segue o princípio de necessidade e menor privilégio. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A procedência, a versão e as permissões devem ser verificadas conjuntamente. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação erra ao avaliar II é F, pois Revisão de loja não garante segurança infalível.",
+      "Incorreta: A combinação erra ao avaliar I é V, pois Atualizações podem resolver vulnerabilidades e defeitos.",
+      "Incorreta: A combinação erra ao avaliar III é V, pois A avaliação segue o princípio de necessidade e menor privilégio.",
+      "Correta: A procedência, a versão e as permissões devem ser verificadas conjuntamente."
     ],
-    "explanation": "Sequência V – F – V. A procedência, a versão e as permissões devem ser verificadas conjuntamente. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. A procedência, a versão e as permissões devem ser verificadas conjuntamente. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
     "concept": "Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Revisão de loja não garante segurança infalível. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Revisão de loja não garante segurança infalível.",
     "examTip": "Na prova, atualização, instalação e concessão de permissões são decisões diferentes; a procedência e o menor privilégio valem nas três.",
-    "newExample": "No setor de contratos, planilhas circulam com permissões restritas. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. A procedência, a versão e as permissões devem ser verificadas conjuntamente.",
-    "challenge": "No tema atualizações, instalação confiável e permissões, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – V – V” e apresente uma consequência prática.",
+    "newExample": "Após aplicar uma atualização homologada, o administrador verificou que o navegador continuava com apenas as extensões necessárias. Instalação legítima não implica conceder todo acesso solicitado.",
+    "challenge": "Uma ferramenta recebe atualizações frequentes, mas está fora da lista de programas autorizados. Que outros critérios precisam ser considerados?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -209,7 +210,7 @@ export const INF_20_QUESTIONS = Object.freeze([
     "topic": "Atualizações, instalação confiável e permissões",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Um setor organiza manutenção de software. Qual opção é inadequada?",
+    "stem": "Um setor organiza a manutenção de software. São condutas adequadas para atualizar programas, EXCETO:",
     "options": [
       "Examinar permissões extras solicitadas por extensão nova.",
       "Instalar qualquer pop-up de atualização sem consultar procedência.",
@@ -218,17 +219,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Permissões excessivas precisam ser justificadas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A aparência de atualização não comprova legitimidade do programa. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A autorização ajuda proteger ambiente e suporte. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Canal reconhecido reduz risco de instaladores suspeitos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Permissões excessivas precisam ser justificadas.",
+      "Correta: A aparência de atualização não comprova legitimidade do programa.",
+      "Incorreta: A autorização ajuda proteger ambiente e suporte.",
+      "Incorreta: Canal reconhecido reduz risco de instaladores suspeitos."
     ],
-    "explanation": "Instaladores não verificados não se tornam confiáveis por alegarem ser uma atualização. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Instaladores não verificados não se tornam confiáveis por alegarem ser uma atualização. Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
     "concept": "Atualizações reduzem vulnerabilidades conhecidas, e instalação confiável deve considerar origem, autorização e permissões necessárias.",
-    "trap": "Evite o erro conceitual: Permissões excessivas precisam ser justificadas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Permissões excessivas precisam ser justificadas.",
     "examTip": "Na prova, atualização, instalação e concessão de permissões são decisões diferentes; a procedência e o menor privilégio valem nas três.",
-    "newExample": "Na coordenação, a equipe organiza backup e continuidade de serviço. Para decidir o problema, o setor emprega a seguinte regra técnica: Instaladores não verificados não se tornam confiáveis por alegarem ser uma atualização.",
-    "challenge": "No tema atualizações, instalação confiável e permissões, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Examinar permissões extras solicitadas por extensão nova” e apresente uma consequência prática.",
+    "newExample": "O departamento utilizou o catálogo oficial de programas para atualizações e não aceitou instaladores de janelas inesperadas. Essa escolha reduz risco de origem não verificada.",
+    "challenge": "Se o computador mostrar um aviso solicitando instalação imediata fora do canal oficial, como você confirma a necessidade com a TI?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -246,15 +247,15 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Correta: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página."
     ],
-    "explanation": "ERRADO: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
     "concept": "Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
-    "trap": "Evite o erro conceitual: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
     "examTip": "HTTPS protege propriedades da conexão com o domínio; não garante que o conteúdo seja legítimo nem que o sistema jamais sofra falhas.",
-    "newExample": "No balcão de atendimento, contas e sessões precisam ficar protegidas. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: HTTPS protege características da comunicação e validação do domínio, mas não comprova finalidade legítima da página.",
-    "challenge": "No tema criptografia, https e armazenamento protegido, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "O acesso ao portal utilizava HTTPS, mas o texto da página continha orientações fraudulentas. A criptografia da conexão não validava o conteúdo publicado.",
+    "challenge": "Um cidadão pergunta se um site é honesto porque aparece um cadeado. Qual garantia o HTTPS oferece e qual garantia ele não oferece?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -274,17 +275,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: As quatro técnicas lidam com condições diferentes de confidencialidade, acesso e recuperação. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Autorização corresponde a Define quais operações uma conta pode executar, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: HTTPS/TLS corresponde a Protege comunicação entre cliente e serviço, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Criptografia de disco corresponde a Protege conteúdo armazenado em certas condições de acesso, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: As quatro técnicas lidam com condições diferentes de confidencialidade, acesso e recuperação.",
+      "Incorreta: Autorização corresponde a Define quais operações uma conta pode executar, não à definição designada pela letra B.",
+      "Incorreta: HTTPS/TLS corresponde a Protege comunicação entre cliente e serviço, não à definição designada pela letra D.",
+      "Incorreta: Criptografia de disco corresponde a Protege conteúdo armazenado em certas condições de acesso, não à definição designada pela letra A."
     ],
-    "explanation": "As quatro técnicas lidam com condições diferentes de confidencialidade, acesso e recuperação. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "As quatro técnicas lidam com condições diferentes de confidencialidade, acesso e recuperação. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
     "concept": "Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
-    "trap": "Evite o erro conceitual: Autorização corresponde a Define quais operações uma conta pode executar, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Autorização corresponde a Define quais operações uma conta pode executar, não à definição designada pela letra B.",
     "examTip": "HTTPS protege propriedades da conexão com o domínio; não garante que o conteúdo seja legítimo nem que o sistema jamais sofra falhas.",
-    "newExample": "Na sala de reuniões, dispositivos exigem configuração segura. Para comparar o problema, o setor emprega a seguinte regra técnica: As quatro técnicas lidam com condições diferentes de confidencialidade, acesso e recuperação.",
-    "challenge": "No tema criptografia, https e armazenamento protegido, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “1–C; 2–A; 3–B; 4–D” e apresente uma consequência prática.",
+    "newExample": "O notebook institucional tinha disco criptografado para proteger dados em caso de perda; o sistema também aplicava permissões e mantinha cópias recuperáveis.",
+    "challenge": "Um dispositivo com armazenamento criptografado é roubado. Que outro controle continua relevante para o acesso de usuários a documentos em nuvem?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -304,17 +305,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Proteção do transporte não equivale a avaliação do conteúdo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Criptografia, TLS e permissões são mecanismos complementares, não equivalentes. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A cifragem armazenada não impede necessariamente exposição por usuário autorizado. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Autenticação e autorização têm objetivos distintos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Proteção do transporte não equivale a avaliação do conteúdo.",
+      "Correta: Criptografia, TLS e permissões são mecanismos complementares, não equivalentes.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A cifragem armazenada não impede necessariamente exposição por usuário autorizado.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Autenticação e autorização têm objetivos distintos."
     ],
-    "explanation": "Criptografia, TLS e permissões são mecanismos complementares, não equivalentes. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Criptografia, TLS e permissões são mecanismos complementares, não equivalentes. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
     "concept": "Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: Proteção do transporte não equivale a avaliação do conteúdo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: Proteção do transporte não equivale a avaliação do conteúdo.",
     "examTip": "HTTPS protege propriedades da conexão com o domínio; não garante que o conteúdo seja legítimo nem que o sistema jamais sofra falhas.",
-    "newExample": "No setor de contratos, planilhas circulam com permissões restritas. Para avaliar o problema, o setor emprega a seguinte regra técnica: Criptografia, TLS e permissões são mecanismos complementares, não equivalentes.",
-    "challenge": "No tema criptografia, https e armazenamento protegido, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas III” e apresente uma consequência prática.",
+    "newExample": "Um sistema transmitiu dados via HTTPS, mas um link compartilhado permaneceu acessível a destinatários indevidos. O problema era autorização, não ausência de criptografia no transporte.",
+    "challenge": "Um relatório está protegido por HTTPS e armazenado em disco criptografado. Como um link público ainda pode comprometer o sigilo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -325,7 +326,7 @@ export const INF_20_QUESTIONS = Object.freeze([
     "topic": "Criptografia, HTTPS e armazenamento protegido",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Ao compartilhar documentos institucionais, qual afirmação é incorreta?",
+    "stem": "Ao compartilhar documentos institucionais, são afirmações tecnicamente corretas, EXCETO:",
     "options": [
       "HTTPS pode proteger o trânsito dos dados entre cliente e servidor.",
       "Um link em HTTPS ainda deve ter o domínio e finalidade conferidos.",
@@ -334,17 +335,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: O protocolo utiliza TLS para proteger a comunicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Conexão segura não prova conteúdo verdadeiro. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A proteção depende de chaves e do estado do equipamento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Um usuário com acesso autorizado ainda pode compartilhar indevidamente dados. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: O protocolo utiliza TLS para proteger a comunicação.",
+      "Incorreta: Conexão segura não prova conteúdo verdadeiro.",
+      "Incorreta: A proteção depende de chaves e do estado do equipamento.",
+      "Correta: Um usuário com acesso autorizado ainda pode compartilhar indevidamente dados."
     ],
-    "explanation": "Proteção de dados em repouso não substitui restrições de acesso ao arquivo compartilhado. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Proteção de dados em repouso não substitui restrições de acesso ao arquivo compartilhado. Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
     "concept": "Criptografia protege confidencialidade conforme chaves e implementação; HTTPS protege a conexão; permissões definem quem pode acessar recursos.",
-    "trap": "Evite o erro conceitual: O protocolo utiliza TLS para proteger a comunicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: O protocolo utiliza TLS para proteger a comunicação.",
     "examTip": "HTTPS protege propriedades da conexão com o domínio; não garante que o conteúdo seja legítimo nem que o sistema jamais sofra falhas.",
-    "newExample": "Na coordenação, a equipe organiza backup e continuidade de serviço. Para decidir o problema, o setor emprega a seguinte regra técnica: Proteção de dados em repouso não substitui restrições de acesso ao arquivo compartilhado.",
-    "challenge": "No tema criptografia, https e armazenamento protegido, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “HTTPS pode proteger o trânsito dos dados entre cliente e servidor” e apresente uma consequência prática.",
+    "newExample": "O setor revisou destinatários de um arquivo e as permissões do link, mesmo sabendo que os computadores tinham criptografia de disco. Os controles atuam em camadas distintas.",
+    "challenge": "Se todos os laptops da equipe tiverem disco criptografado, é correto abrir acesso de edição irrestrito aos relatórios compartilhados? Por quê?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -362,15 +363,15 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Incorreta: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades."
     ],
-    "explanation": "CERTO: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
     "concept": "Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
-    "trap": "Evite o erro conceitual: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades.",
     "examTip": "Backup, recuperação e continuidade se relacionam, mas cópia existente sem teste ou procedimento de retorno não garante atendimento ao público.",
-    "newExample": "No balcão de atendimento, contas e sessões precisam ficar protegidas. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: Verificar a recuperação mostra se os arquivos têm integridade, acesso e adequação às necessidades.",
-    "challenge": "No tema backup, restauração e continuidade do trabalho, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Uma cópia foi criada no servidor, mas o setor só confiou no procedimento após restaurar o arquivo em teste controlado e comparar o conteúdo recuperado.",
+    "challenge": "Que informação um teste de restauração revela que o simples registro 'backup concluído' não fornece?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -390,17 +391,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A propagação mais rápida pode replicar a exclusão sem preservar histórico. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Uma cópia histórica protegida permite voltar a ponto adequado antes da exclusão. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Mudar formatos não garante cópia histórica nem recuperação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A apresentação visual não cria versões recuperáveis. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A propagação mais rápida pode replicar a exclusão sem preservar histórico.",
+      "Correta: Uma cópia histórica protegida permite voltar a ponto adequado antes da exclusão.",
+      "Incorreta: Mudar formatos não garante cópia histórica nem recuperação.",
+      "Incorreta: A apresentação visual não cria versões recuperáveis."
     ],
-    "explanation": "Recuperação depende de cópias e versões, não somente do espelhamento entre dispositivos. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Recuperação depende de cópias e versões, não somente do espelhamento entre dispositivos. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
     "concept": "Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
-    "trap": "Evite o erro conceitual: A propagação mais rápida pode replicar a exclusão sem preservar histórico. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A propagação mais rápida pode replicar a exclusão sem preservar histórico.",
     "examTip": "Backup, recuperação e continuidade se relacionam, mas cópia existente sem teste ou procedimento de retorno não garante atendimento ao público.",
-    "newExample": "Na sala de reuniões, dispositivos exigem configuração segura. Para comparar o problema, o setor emprega a seguinte regra técnica: Recuperação depende de cópias e versões, não somente do espelhamento entre dispositivos.",
-    "challenge": "No tema backup, restauração e continuidade do trabalho, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas ativar sincronização mais rápida entre dispositivos” e apresente uma consequência prática.",
+    "newExample": "A sincronização removeu um arquivo de todos os dispositivos. A equipe recorreu a versões retidas por uma solução de backup separada, segundo a política de continuidade.",
+    "challenge": "Uma planilha foi substituída por engano e sincronizada. Como uma versão de recuperação independente poderia resolver a perda?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -420,17 +421,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é F, pois Ponto recuperável pode não incluir alterações recentes importantes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois Criar cópia e recuperar dados a partir dela são etapas distintas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é V, pois Plano de continuidade deve considerar necessidades e riscos institucionais. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Cópias, testes e prioridades operacionais se complementam. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação erra ao avaliar II é F, pois Ponto recuperável pode não incluir alterações recentes importantes.",
+      "Incorreta: A combinação erra ao avaliar I é V, pois Criar cópia e recuperar dados a partir dela são etapas distintas.",
+      "Incorreta: A combinação erra ao avaliar III é V, pois Plano de continuidade deve considerar necessidades e riscos institucionais.",
+      "Correta: Cópias, testes e prioridades operacionais se complementam."
     ],
-    "explanation": "Sequência V – F – V. Cópias, testes e prioridades operacionais se complementam. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. Cópias, testes e prioridades operacionais se complementam. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
     "concept": "Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Ponto recuperável pode não incluir alterações recentes importantes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é F, pois Ponto recuperável pode não incluir alterações recentes importantes.",
     "examTip": "Backup, recuperação e continuidade se relacionam, mas cópia existente sem teste ou procedimento de retorno não garante atendimento ao público.",
-    "newExample": "No setor de contratos, planilhas circulam com permissões restritas. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. Cópias, testes e prioridades operacionais se complementam.",
-    "challenge": "No tema backup, restauração e continuidade do trabalho, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – V – V” e apresente uma consequência prática.",
+    "newExample": "Um setor definiu que seus registros mais críticos deveriam poder ser recuperados em prazo compatível com o atendimento. Um backup antigo ou inacessível poderia não atender à necessidade.",
+    "challenge": "Dois departamentos possuem cópias, mas só um testou o tempo de restauração. Que aspecto do plano de continuidade ainda deve ser verificado no outro?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -450,17 +451,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Sincronização pode espelhar erros ou exclusões sem retenção suficiente. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Testes mostram se a cópia pode ser utilizada. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Continuidade também envolve processos e pessoas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A atualização dos dados influencia periodicidade e retenção. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Sincronização pode espelhar erros ou exclusões sem retenção suficiente.",
+      "Incorreta: Testes mostram se a cópia pode ser utilizada.",
+      "Incorreta: Continuidade também envolve processos e pessoas.",
+      "Incorreta: A atualização dos dados influencia periodicidade e retenção."
     ],
-    "explanation": "Espelhamento simples não garante cópia separada para recuperação histórica. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Espelhamento simples não garante cópia separada para recuperação histórica. Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
     "concept": "Backup é cópia destinada à recuperação; restauração recupera dados utilizáveis; continuidade considera processos e tempo de indisponibilidade.",
-    "trap": "Evite o erro conceitual: Testes mostram se a cópia pode ser utilizada. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Testes mostram se a cópia pode ser utilizada.",
     "examTip": "Backup, recuperação e continuidade se relacionam, mas cópia existente sem teste ou procedimento de retorno não garante atendimento ao público.",
-    "newExample": "Na coordenação, a equipe organiza backup e continuidade de serviço. Para decidir o problema, o setor emprega a seguinte regra técnica: Espelhamento simples não garante cópia separada para recuperação histórica.",
-    "challenge": "No tema backup, restauração e continuidade do trabalho, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Verificar periodicamente a restauração de arquivos importantes” e apresente uma consequência prática.",
+    "newExample": "Uma coordenação tratou sincronização como conveniência de acesso, não como garantia universal de recuperação de exclusões. A política incluiu retenção e testes.",
+    "challenge": "Um gestor diz que a nuvem elimina a necessidade de planejar restauração. Que riscos de exclusão e versionamento você apresentaria?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -478,15 +479,15 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Incorreta: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações."
     ],
-    "explanation": "CERTO: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
     "concept": "Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
-    "trap": "Evite o erro conceitual: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações.",
     "examTip": "Avalie sempre finalidade, dados necessários, destinatários e nível de permissão — não confunda link restrito com link acessível a qualquer pessoa.",
-    "newExample": "No balcão de atendimento, contas e sessões precisam ficar protegidas. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: A identificação de pessoa natural pode decorrer de diferentes dados ou combinações.",
-    "challenge": "No tema dados pessoais, compartilhamento e boas práticas, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Antes de compartilhar um relatório, a comissão removeu colunas de identificação desnecessárias e revisou quem poderia abrir o arquivo. O modo 'somente leitura' não resolveria sozinho a exposição a destinatários indevidos.",
+    "challenge": "Um documento permite apenas visualização, mas seu link está disponível publicamente. Como isso pode comprometer dados pessoais?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -506,17 +507,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Extensão e layout da janela não substituem avaliação de permissões. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Direitos de acesso e finalidade adequada orientam o compartilhamento. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A aparência da planilha não determina proteção de dados. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Configuração visual ou velocidade de rede não define finalidade. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Extensão e layout da janela não substituem avaliação de permissões.",
+      "Correta: Direitos de acesso e finalidade adequada orientam o compartilhamento.",
+      "Incorreta: A aparência da planilha não determina proteção de dados.",
+      "Incorreta: Configuração visual ou velocidade de rede não define finalidade."
     ],
-    "explanation": "Acesso proporcional e finalidade legítima devem orientar a divulgação de dados. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Acesso proporcional e finalidade legítima devem orientar a divulgação de dados. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
     "concept": "Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
-    "trap": "Evite o erro conceitual: Extensão e layout da janela não substituem avaliação de permissões. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Extensão e layout da janela não substituem avaliação de permissões.",
     "examTip": "Avalie sempre finalidade, dados necessários, destinatários e nível de permissão — não confunda link restrito com link acessível a qualquer pessoa.",
-    "newExample": "Na sala de reuniões, dispositivos exigem configuração segura. Para comparar o problema, o setor emprega a seguinte regra técnica: Acesso proporcional e finalidade legítima devem orientar a divulgação de dados.",
-    "challenge": "No tema dados pessoais, compartilhamento e boas práticas, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “extensões; posição da janela” e apresente uma consequência prática.",
+    "newExample": "Uma secretaria enviou um recorte da planilha contendo somente informações necessárias à tarefa, para destinatários autorizados. As permissões foram ajustadas à finalidade.",
+    "challenge": "Um parceiro solicita edição total de dados para apenas conferir quantidades. Que tipo de acesso e quais campos você avaliaria oferecer?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -536,17 +537,17 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A visualização concede menos operações quando não há necessidade de edição. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Minimização e restrição de compartilhamento dependem da finalidade de acesso. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Link irrestrito pode ampliar exposição indevida dos dados. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Ocultar muda a exibição, não remove necessariamente o conteúdo. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A visualização concede menos operações quando não há necessidade de edição.",
+      "Correta: Minimização e restrição de compartilhamento dependem da finalidade de acesso.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Link irrestrito pode ampliar exposição indevida dos dados.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Ocultar muda a exibição, não remove necessariamente o conteúdo."
     ],
-    "explanation": "Minimização e restrição de compartilhamento dependem da finalidade de acesso. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Minimização e restrição de compartilhamento dependem da finalidade de acesso. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
     "concept": "Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva II: A visualização concede menos operações quando não há necessidade de edição. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva II: A visualização concede menos operações quando não há necessidade de edição.",
     "examTip": "Avalie sempre finalidade, dados necessários, destinatários e nível de permissão — não confunda link restrito com link acessível a qualquer pessoa.",
-    "newExample": "No setor de contratos, planilhas circulam com permissões restritas. Para avaliar o problema, o setor emprega a seguinte regra técnica: Minimização e restrição de compartilhamento dependem da finalidade de acesso.",
-    "challenge": "No tema dados pessoais, compartilhamento e boas práticas, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas I” e apresente uma consequência prática.",
+    "newExample": "Uma aba com dados pessoais foi ocultada na interface, mas permaneceu no arquivo compartilhado. A equipe gerou uma cópia sanitizada antes da divulgação.",
+    "challenge": "Uma tabela inclui notas de alunos em coluna oculta. Por que ocultar a coluna não equivale a removê-la de uma cópia distribuída?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -557,7 +558,7 @@ export const INF_20_QUESTIONS = Object.freeze([
     "topic": "Dados pessoais, compartilhamento e boas práticas",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Uma comissão compartilha planilha com dados do público. Qual ação é inadequada?",
+    "stem": "Uma comissão compartilha uma planilha com dados do público. As medidas seguintes são apropriadas, EXCETO:",
     "options": [
       "Verificar destinatários e política de compartilhamento do órgão.",
       "Apenas ocultar abas sensíveis e publicar o arquivo em link aberto.",
@@ -566,18 +567,19 @@ export const INF_20_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Público autorizado deve ser compatível com finalidade institucional. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Abas ocultas normalmente permanecem no arquivo e link aberto amplia acesso. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A minimização reduz exposição sem finalidade. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Restringir poderes atende ao princípio do menor privilégio. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Público autorizado deve ser compatível com finalidade institucional.",
+      "Correta: Abas ocultas normalmente permanecem no arquivo e link aberto amplia acesso.",
+      "Incorreta: A minimização reduz exposição sem finalidade.",
+      "Incorreta: Restringir poderes atende ao princípio do menor privilégio."
     ],
-    "explanation": "Ocultar não equivale a retirar dados do arquivo nem define público autorizado. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Ocultar não equivale a retirar dados do arquivo nem define público autorizado. Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
     "concept": "Compartilhamento de dados pessoais exige finalidade legítima, necessidade, permissões compatíveis e cuidado com destinatários.",
-    "trap": "Evite o erro conceitual: Público autorizado deve ser compatível com finalidade institucional. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Público autorizado deve ser compatível com finalidade institucional.",
     "examTip": "Avalie sempre finalidade, dados necessários, destinatários e nível de permissão — não confunda link restrito com link acessível a qualquer pessoa.",
-    "newExample": "Na coordenação, a equipe organiza backup e continuidade de serviço. Para decidir o problema, o setor emprega a seguinte regra técnica: Ocultar não equivale a retirar dados do arquivo nem define público autorizado.",
-    "challenge": "No tema dados pessoais, compartilhamento e boas práticas, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Verificar destinatários e política de compartilhamento do órgão” e apresente uma consequência prática.",
+    "newExample": "Para uma publicação de estatísticas, o departamento separou os totais agregados das fichas individuais e restringiu o acesso ao arquivo original.",
+    "challenge": "Um relatório será publicado na página pública do órgão. Como decidir se nomes e telefones devem estar nesse arquivo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
-]);
+]
+);

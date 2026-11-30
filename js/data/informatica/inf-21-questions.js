@@ -1,5 +1,6 @@
 /** INFO-ESTUDO — INF-21, material pedagógico autoral e defensivo. */
-export const INF_21_QUESTIONS = Object.freeze([
+export const INF_21_QUESTIONS = Object.freeze(
+[
   {
     "id": "Q-INF-21-001-01",
     "moduleId": "INF-21",
@@ -14,15 +15,15 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Incorreta: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes."
     ],
-    "explanation": "CERTO: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
     "concept": "Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
-    "trap": "Evite o erro conceitual: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes.",
     "examTip": "Word 2024/Microsoft 365: .docx é formato de edição; PDF costuma preservar disposição de página; Salvar como permite diferenciar nome e destino.",
-    "newExample": "Na secretaria, uma servidora está redigindo um memorando no Word. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: Exportação de formato pode manter o documento de origem; PDF e DOCX possuem finalidades diferentes.",
-    "challenge": "No tema interface, criação e edição de documentos, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Uma minuta permaneceu em DOCX para receber alterações, e uma cópia foi exportada para PDF para circulação. Renomear a extensão não foi usado como conversão.",
+    "challenge": "Uma equipe precisa revisar o documento na semana seguinte. Que formato manteria para edição e qual entregaria para visualização com layout estável?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -42,17 +43,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: DOCX preserva edição e PDF serve à circulação de versão com apresentação prevista. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: PDF não substitui automaticamente a finalidade de edição estruturada do DOCX. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A versão descrita oferece maneiras de salvar ou exportar PDF. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Trocar somente a extensão não converte corretamente a estrutura interna do arquivo. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: DOCX preserva edição e PDF serve à circulação de versão com apresentação prevista.",
+      "Incorreta: PDF não substitui automaticamente a finalidade de edição estruturada do DOCX.",
+      "Incorreta: A versão descrita oferece maneiras de salvar ou exportar PDF.",
+      "Incorreta: Trocar somente a extensão não converte corretamente a estrutura interna do arquivo."
     ],
-    "explanation": "Arquivo editável e cópia final para distribuição cumprem propósitos diferentes. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Arquivo editável e cópia final para distribuição cumprem propósitos diferentes. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
     "concept": "Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
-    "trap": "Evite o erro conceitual: PDF não substitui automaticamente a finalidade de edição estruturada do DOCX. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: PDF não substitui automaticamente a finalidade de edição estruturada do DOCX.",
     "examTip": "Word 2024/Microsoft 365: .docx é formato de edição; PDF costuma preservar disposição de página; Salvar como permite diferenciar nome e destino.",
-    "newExample": "Na assessoria, a equipe prepara um relatório com texto e tabelas. Para comparar o problema, o setor emprega a seguinte regra técnica: Arquivo editável e cópia final para distribuição cumprem propósitos diferentes.",
-    "challenge": "No tema interface, criação e edição de documentos, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apagar o DOCX assim que gerar PDF porque os formatos são idênticos” e apresente uma consequência prática.",
+    "newExample": "O setor de contratos manteve o original editável e forneceu PDF para leitura. O fluxo permitiu revisar dados posteriormente sem depender da conversão de volta do PDF.",
+    "challenge": "Uma versão PDF foi enviada para assinatura, mas o texto precisará de correções futuras. Que arquivo deve ser preservado para facilitar a edição?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -72,17 +73,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é V, pois A operação possibilita produzir arquivo distinto conforme opções. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é F, pois AutoSave depende da versão e de condições como armazenamento e configuração. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Salvar, Salvar como e exportar devem ser interpretados conforme efeito sobre o arquivo. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois DOCX é formato padrão comum do editor. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A combinação erra ao avaliar II é V, pois A operação possibilita produzir arquivo distinto conforme opções.",
+      "Incorreta: A combinação erra ao avaliar III é F, pois AutoSave depende da versão e de condições como armazenamento e configuração.",
+      "Correta: Salvar, Salvar como e exportar devem ser interpretados conforme efeito sobre o arquivo.",
+      "Incorreta: A combinação erra ao avaliar I é V, pois DOCX é formato padrão comum do editor."
     ],
-    "explanation": "Sequência V – V – F. Salvar, Salvar como e exportar devem ser interpretados conforme efeito sobre o arquivo. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – V – F. Salvar, Salvar como e exportar devem ser interpretados conforme efeito sobre o arquivo. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
     "concept": "Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é V, pois A operação possibilita produzir arquivo distinto conforme opções. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é V, pois A operação possibilita produzir arquivo distinto conforme opções.",
     "examTip": "Word 2024/Microsoft 365: .docx é formato de edição; PDF costuma preservar disposição de página; Salvar como permite diferenciar nome e destino.",
-    "newExample": "No gabinete, um documento longo precisa manter estrutura consistente. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – V – F. Salvar, Salvar como e exportar devem ser interpretados conforme efeito sobre o arquivo.",
-    "challenge": "No tema interface, criação e edição de documentos, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – F – F” e apresente uma consequência prática.",
+    "newExample": "Um documento local não mostrou o mesmo comportamento de AutoSave de um arquivo hospedado no OneDrive. A equipe verificou a configuração antes de confiar em salvamento automático.",
+    "challenge": "Um funcionário afirma que todo documento Word é salvo automaticamente em qualquer pasta. Que condições precisam ser verificadas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -93,7 +94,7 @@ export const INF_21_QUESTIONS = Object.freeze([
     "topic": "Interface, criação e edição de documentos",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Ao produzir minuta no Word para Microsoft 365, qual afirmação é incorreta?",
+    "stem": "Ao produzir uma minuta no Word para Microsoft 365, são afirmações corretas sobre edição e exportação, EXCETO:",
     "options": [
       "Salvar como permite criar outra versão em local ou formato apropriado.",
       "Exportar PDF é uma opção para distribuir apresentação final.",
@@ -102,17 +103,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A opção ajuda a preservar original e produzir nova cópia. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: PDF costuma ser usado para circulação do layout. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: O formato permite edição estruturada no aplicativo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Mudar a extensão não realiza a exportação do conteúdo para PDF. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A opção ajuda a preservar original e produzir nova cópia.",
+      "Incorreta: PDF costuma ser usado para circulação do layout.",
+      "Incorreta: O formato permite edição estruturada no aplicativo.",
+      "Correta: Mudar a extensão não realiza a exportação do conteúdo para PDF."
     ],
-    "explanation": "A alteração do sufixo do nome do arquivo não equivale à conversão de formato. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "A alteração do sufixo do nome do arquivo não equivale à conversão de formato. Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
     "concept": "Word edita documentos de texto; .docx é formato padrão moderno; salvar e salvar como têm efeitos sobre arquivo, nome e destino.",
-    "trap": "Evite o erro conceitual: A opção ajuda a preservar original e produzir nova cópia. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A opção ajuda a preservar original e produzir nova cópia.",
     "examTip": "Word 2024/Microsoft 365: .docx é formato de edição; PDF costuma preservar disposição de página; Salvar como permite diferenciar nome e destino.",
-    "newExample": "Na direção, a equipe verifica a versão final em PDF. Para decidir o problema, o setor emprega a seguinte regra técnica: A alteração do sufixo do nome do arquivo não equivale à conversão de formato.",
-    "challenge": "No tema interface, criação e edição de documentos, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Salvar como permite criar outra versão em local ou formato apropriado” e apresente uma consequência prática.",
+    "newExample": "Uma pessoa mudou apenas o nome 'relatorio.docx' para 'relatorio.pdf'. O conteúdo interno continuou sendo DOCX; a exportação adequada produz um arquivo realmente PDF.",
+    "challenge": "Ao receber um arquivo com extensão .pdf que não abre corretamente, por que verificar sua origem e formato pode ser mais útil que renomeá-lo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -130,15 +131,15 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Correta: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página."
     ],
-    "explanation": "ERRADO: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
     "concept": "Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
-    "trap": "Evite o erro conceitual: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
     "examTip": "Identifique o nível da configuração: fonte = caracteres; alinhamento/recuo = parágrafo; margem = página.",
-    "newExample": "Na secretaria, uma servidora está redigindo um memorando no Word. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: Recuo afeta o parágrafo; margem delimita região geral de conteúdo na página.",
-    "challenge": "No tema formatação de fontes e parágrafos, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "A margem do documento ficou em 2,5 cm, enquanto o recuo de primeira linha foi ajustado só nos parágrafos. São medidas aplicadas em níveis diferentes.",
+    "challenge": "Se somente os parágrafos de uma seção estão muito recuados, por que alterar a margem de toda a página pode ser uma correção inadequada?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -158,17 +159,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Formato de saída e lista numerada não definem recuo e margem. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Recuo é propriedade do parágrafo, margem pertence ao layout de página. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Marcador organiza listas e orientação define retrato/paisagem, não a posição do parágrafo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Cabeçalho é área da página e justificação regula alinhamento do texto. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Formato de saída e lista numerada não definem recuo e margem.",
+      "Correta: Recuo é propriedade do parágrafo, margem pertence ao layout de página.",
+      "Incorreta: Marcador organiza listas e orientação define retrato/paisagem, não a posição do parágrafo.",
+      "Incorreta: Cabeçalho é área da página e justificação regula alinhamento do texto."
     ],
-    "explanation": "Distinguir nível de formatação evita trocar configurações de parágrafo por configurações de página. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Distinguir nível de formatação evita trocar configurações de parágrafo por configurações de página. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
     "concept": "Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
-    "trap": "Evite o erro conceitual: Formato de saída e lista numerada não definem recuo e margem. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Formato de saída e lista numerada não definem recuo e margem.",
     "examTip": "Identifique o nível da configuração: fonte = caracteres; alinhamento/recuo = parágrafo; margem = página.",
-    "newExample": "Na assessoria, a equipe prepara um relatório com texto e tabelas. Para comparar o problema, o setor emprega a seguinte regra técnica: Distinguir nível de formatação evita trocar configurações de parágrafo por configurações de página.",
-    "challenge": "No tema formatação de fontes e parágrafos, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “PDF; numeração” e apresente uma consequência prática.",
+    "newExample": "A secretaria definiu margem segundo o modelo do ofício e configurou recuo para a primeira linha de parágrafos específicos. As opções não são sinônimas.",
+    "challenge": "Um texto começa próximo demais da borda do papel, mesmo sem recuo no parágrafo. Qual configuração investigar primeiro?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -188,17 +189,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Formatação visual e conteúdo textual devem ser avaliados separadamente. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Justificação distribui texto entre limites, enquanto centralização alinha ao centro. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Negrito modifica apresentação visual, não necessariamente os caracteres. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A configuração cria separação sem inserir Enter adicional. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Formatação visual e conteúdo textual devem ser avaliados separadamente.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Justificação distribui texto entre limites, enquanto centralização alinha ao centro.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Negrito modifica apresentação visual, não necessariamente os caracteres.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: A configuração cria separação sem inserir Enter adicional."
     ],
-    "explanation": "Formatação visual e conteúdo textual devem ser avaliados separadamente. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Formatação visual e conteúdo textual devem ser avaliados separadamente. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
     "concept": "Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: Justificação distribui texto entre limites, enquanto centralização alinha ao centro. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva I: Justificação distribui texto entre limites, enquanto centralização alinha ao centro.",
     "examTip": "Identifique o nível da configuração: fonte = caracteres; alinhamento/recuo = parágrafo; margem = página.",
-    "newExample": "No gabinete, um documento longo precisa manter estrutura consistente. Para avaliar o problema, o setor emprega a seguinte regra técnica: Formatação visual e conteúdo textual devem ser avaliados separadamente.",
-    "challenge": "No tema formatação de fontes e parágrafos, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas II” e apresente uma consequência prática.",
+    "newExample": "Um relatório usou espaçamento após parágrafos para separar blocos, sem inserir quebras vazias. Negrito destacou termos sem mudar as palavras escritas.",
+    "challenge": "Uma pessoa usa várias linhas vazias para distanciar parágrafos. Que ajuste de formatação é mais estável ao revisar o documento?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -209,7 +210,7 @@ export const INF_21_QUESTIONS = Object.freeze([
     "topic": "Formatação de fontes e parágrafos",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Na formatação de relatório do Word, qual prática NÃO representa o ajuste adequado?",
+    "stem": "Na formatação de um relatório no Word, são procedimentos adequados, EXCETO:",
     "options": [
       "Aplicar recuo de primeira linha quando a norma exigir entrada de parágrafo.",
       "Inserir muitos espaços para simular margem e estrutura do documento.",
@@ -218,17 +219,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: O recuo controla a posição do início da primeira linha. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Espaços repetidos não substituem configuração de layout e podem causar desalinhamento. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: O recurso define distância de forma mais consistente que linhas vazias. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Esse alinhamento distribui o texto entre os limites da linha. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: O recuo controla a posição do início da primeira linha.",
+      "Correta: Espaços repetidos não substituem configuração de layout e podem causar desalinhamento.",
+      "Incorreta: O recurso define distância de forma mais consistente que linhas vazias.",
+      "Incorreta: Esse alinhamento distribui o texto entre os limites da linha."
     ],
-    "explanation": "Espaços usados como substituto de margens ou tabulação são frágeis diante de alterações do layout. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Espaços usados como substituto de margens ou tabulação são frágeis diante de alterações do layout. Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
     "concept": "Formatação de caracteres modifica seleção; formatação de parágrafos controla alinhamento, espaçamento, recuos e marcadores estruturais.",
-    "trap": "Evite o erro conceitual: O recuo controla a posição do início da primeira linha. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: O recuo controla a posição do início da primeira linha.",
     "examTip": "Identifique o nível da configuração: fonte = caracteres; alinhamento/recuo = parágrafo; margem = página.",
-    "newExample": "Na direção, a equipe verifica a versão final em PDF. Para decidir o problema, o setor emprega a seguinte regra técnica: Espaços usados como substituto de margens ou tabulação são frágeis diante de alterações do layout.",
-    "challenge": "No tema formatação de fontes e parágrafos, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Aplicar recuo de primeira linha quando a norma exigir entrada de parágrafo” e apresente uma consequência prática.",
+    "newExample": "Uma tabela foi alinhada com células, e a margem do documento foi configurada por recurso de página. A inserção de espaços repetidos não reproduziria essa estrutura.",
+    "challenge": "Se o documento for aberto em outra máquina com fonte diferente, por que espaços usados para simular margem podem falhar?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -246,15 +247,15 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Correta: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo."
     ],
-    "explanation": "ERRADO: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
     "concept": "Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
-    "trap": "Evite o erro conceitual: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
     "examTip": "Estilo de título não é simplesmente fonte grande. Na prova, destaque estrutura, consistência, navegação e sumário.",
-    "newExample": "Na secretaria, uma servidora está redigindo um memorando no Word. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: A formatação direta altera aparência, mas não aplica necessariamente o estilo de título reconhecido pelo aplicativo.",
-    "challenge": "No tema estilos, títulos, cabeçalhos e rodapés, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "A equipe aplicou o estilo Título 1 a cada capítulo e usou a estrutura para gerar sumário. Apenas aumentar a fonte do título não ofereceria a mesma semântica.",
+    "challenge": "Um documento tem capítulos em negrito, mas o sumário automático ignora alguns. Qual propriedade dos títulos deve ser verificada?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -274,17 +275,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Estrutura por estilos e elementos de página possuem finalidades distintas. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Rodapé corresponde a Área recorrente na parte inferior da página, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Estilo Título 1 corresponde a Define estrutura hierárquica reconhecida no documento, não à definição designada pela letra A. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Cabeçalho corresponde a Área recorrente na parte superior da página, não à definição designada pela letra D. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Estrutura por estilos e elementos de página possuem finalidades distintas.",
+      "Incorreta: Rodapé corresponde a Área recorrente na parte inferior da página, não à definição designada pela letra B.",
+      "Incorreta: Estilo Título 1 corresponde a Define estrutura hierárquica reconhecida no documento, não à definição designada pela letra A.",
+      "Incorreta: Cabeçalho corresponde a Área recorrente na parte superior da página, não à definição designada pela letra D."
     ],
-    "explanation": "Estrutura por estilos e elementos de página possuem finalidades distintas. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Estrutura por estilos e elementos de página possuem finalidades distintas. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
     "concept": "Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
-    "trap": "Evite o erro conceitual: Rodapé corresponde a Área recorrente na parte inferior da página, não à definição designada pela letra B. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Rodapé corresponde a Área recorrente na parte inferior da página, não à definição designada pela letra B.",
     "examTip": "Estilo de título não é simplesmente fonte grande. Na prova, destaque estrutura, consistência, navegação e sumário.",
-    "newExample": "Na assessoria, a equipe prepara um relatório com texto e tabelas. Para comparar o problema, o setor emprega a seguinte regra técnica: Estrutura por estilos e elementos de página possuem finalidades distintas.",
-    "challenge": "No tema estilos, títulos, cabeçalhos e rodapés, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “1–C; 2–A; 3–B; 4–D” e apresente uma consequência prática.",
+    "newExample": "Os cabeçalhos exibiram identificação do órgão no topo; os rodapés trouxeram número de página. A equipe reservou quebras de seção para partes com layout próprio.",
+    "challenge": "Um anexo precisa de orientação paisagem sem mudar a parte anterior. Que recurso de organização de páginas pode ser necessário?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -304,17 +305,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar II é V, pois Seções organizam alterações próprias de layout, conforme aplicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar III é F, pois Cabeçalho é uma região própria, distinta do corpo do documento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois A estrutura de títulos é reconhecida pelos recursos do editor. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Estilos semânticos, regiões de página e seções não se confundem com aparência direta. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A combinação erra ao avaliar II é V, pois Seções organizam alterações próprias de layout, conforme aplicação.",
+      "Incorreta: A combinação erra ao avaliar III é F, pois Cabeçalho é uma região própria, distinta do corpo do documento.",
+      "Incorreta: A combinação erra ao avaliar I é V, pois A estrutura de títulos é reconhecida pelos recursos do editor.",
+      "Correta: Estilos semânticos, regiões de página e seções não se confundem com aparência direta."
     ],
-    "explanation": "Sequência V – V – F. Estilos semânticos, regiões de página e seções não se confundem com aparência direta. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – V – F. Estilos semânticos, regiões de página e seções não se confundem com aparência direta. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
     "concept": "Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é V, pois Seções organizam alterações próprias de layout, conforme aplicação. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação erra ao avaliar II é V, pois Seções organizam alterações próprias de layout, conforme aplicação.",
     "examTip": "Estilo de título não é simplesmente fonte grande. Na prova, destaque estrutura, consistência, navegação e sumário.",
-    "newExample": "No gabinete, um documento longo precisa manter estrutura consistente. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – V – F. Estilos semânticos, regiões de página e seções não se confundem com aparência direta.",
-    "challenge": "No tema estilos, títulos, cabeçalhos e rodapés, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – F – F” e apresente uma consequência prática.",
+    "newExample": "Uma atualização do título de uma seção foi refletida na estrutura de navegação do documento, porque o estilo de título foi usado corretamente.",
+    "challenge": "Como aplicar estilos hierárquicos evita reconstruir manualmente um sumário após inserir novos capítulos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -325,7 +326,7 @@ export const INF_21_QUESTIONS = Object.freeze([
     "topic": "Estilos, títulos, cabeçalhos e rodapés",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Um relatório longo terá sumário automático e numeração no rodapé. Qual ação é inadequada?",
+    "stem": "Um relatório longo terá sumário automático e numeração no rodapé. As ações seguintes ajudam a manter sua estrutura, EXCETO:",
     "options": [
       "Inserir número de página no rodapé apropriado.",
       "Acreditar que deixar palavras em negrito cria obrigatoriamente Título 1.",
@@ -334,17 +335,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Rodapé é região comum para paginação e informações recorrentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Negrito não atribui necessariamente estilo semântico de título. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Seções podem acomodar variações de layout conforme necessidade. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Estilos fornecem estrutura ao documento para navegação e sumário. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Rodapé é região comum para paginação e informações recorrentes.",
+      "Correta: Negrito não atribui necessariamente estilo semântico de título.",
+      "Incorreta: Seções podem acomodar variações de layout conforme necessidade.",
+      "Incorreta: Estilos fornecem estrutura ao documento para navegação e sumário."
     ],
-    "explanation": "O recurso de sumário depende da estrutura, não somente do destaque visual. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "O recurso de sumário depende da estrutura, não somente do destaque visual. Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
     "concept": "Estilos aplicam formatação consistente e semântica de títulos; cabeçalho e rodapé ocupam áreas recorrentes da página.",
-    "trap": "Evite o erro conceitual: Rodapé é região comum para paginação e informações recorrentes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Rodapé é região comum para paginação e informações recorrentes.",
     "examTip": "Estilo de título não é simplesmente fonte grande. Na prova, destaque estrutura, consistência, navegação e sumário.",
-    "newExample": "Na direção, a equipe verifica a versão final em PDF. Para decidir o problema, o setor emprega a seguinte regra técnica: O recurso de sumário depende da estrutura, não somente do destaque visual.",
-    "challenge": "No tema estilos, títulos, cabeçalhos e rodapés, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Inserir número de página no rodapé apropriado” e apresente uma consequência prática.",
+    "newExample": "O relatório utilizou títulos estilizados e números de página no rodapé; palavras isoladas em negrito no corpo não foram tratadas como capítulos.",
+    "challenge": "Uma chefia pede sumário atualizável para documento extenso. Por que apenas aplicar negrito em cada subtítulo não basta?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -362,15 +363,15 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Incorreta: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células."
     ],
-    "explanation": "CERTO: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "CERTO: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
     "concept": "Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
-    "trap": "Evite o erro conceitual: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células. A classificação oposta confunde operações e seus efeitos técnicos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células.",
     "examTip": "Tabela = linhas, colunas e células; marcadores = lista; numeração = sequência. Word não substitui automaticamente a análise de planilhas.",
-    "newExample": "Na secretaria, uma servidora está redigindo um memorando no Word. Para identificar o problema, o setor emprega a seguinte regra técnica: CERTO: Tabelas possuem estrutura própria e permitem manipular linhas, colunas e células.",
-    "challenge": "No tema tabelas, listas e inserção de objetos, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “ERRADO” e apresente uma consequência prática.",
+    "newExample": "Uma relação de patrimônio foi organizada em tabela com código, sala e responsável; novas linhas podiam ser inseridas sem desalinhamento por espaços.",
+    "challenge": "Se novos itens forem acrescentados a uma lista patrimonial, que vantagem a estrutura de células oferece sobre colunas feitas com espaços?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -390,17 +391,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: Espaços não criam estrutura de células nem mantêm alinhamento estável. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Rodapés têm finalidade de conteúdo recorrente de página, não cadastro tabular. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Imagem dificulta edição estruturada de cada campo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A tabela proporciona estrutura tabular apropriada e permite acrescentar registros. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Espaços não criam estrutura de células nem mantêm alinhamento estável.",
+      "Incorreta: Rodapés têm finalidade de conteúdo recorrente de página, não cadastro tabular.",
+      "Incorreta: Imagem dificulta edição estruturada de cada campo.",
+      "Correta: A tabela proporciona estrutura tabular apropriada e permite acrescentar registros."
     ],
-    "explanation": "Uma relação com campos repetidos em registros exige células estruturadas, não alinhamento manual por espaços. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Uma relação com campos repetidos em registros exige células estruturadas, não alinhamento manual por espaços. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
     "concept": "Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
-    "trap": "Evite o erro conceitual: Espaços não criam estrutura de células nem mantêm alinhamento estável. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Espaços não criam estrutura de células nem mantêm alinhamento estável.",
     "examTip": "Tabela = linhas, colunas e células; marcadores = lista; numeração = sequência. Word não substitui automaticamente a análise de planilhas.",
-    "newExample": "Na assessoria, a equipe prepara um relatório com texto e tabelas. Para comparar o problema, o setor emprega a seguinte regra técnica: Uma relação com campos repetidos em registros exige células estruturadas, não alinhamento manual por espaços.",
-    "challenge": "No tema tabelas, listas e inserção de objetos, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “Usar espaços repetidos para alinhar campos e fingir colunas” e apresente uma consequência prática.",
+    "newExample": "A tabela possuía uma coluna de patrimônio e outra de localização, permitindo ordenação visual consistente. A equipe não construiu a grade usando espaços.",
+    "challenge": "Uma auxiliar precisa reorganizar uma listagem de bens por setor. Por que uma tabela é mais apropriada que espaçamento manual?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -420,17 +421,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: Itens numerados, tabelas e objetos são estruturas distintas com comportamento próprio. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: O layout do objeto determina parte da relação com o texto. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Numeração apoia ordenação de itens. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Objetos inseridos não convertem a função principal do editor de textos. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Correta: Itens numerados, tabelas e objetos são estruturas distintas com comportamento próprio.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva II: O layout do objeto determina parte da relação com o texto.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva I: Numeração apoia ordenação de itens.",
+      "Incorreta: A combinação inclui ou exclui indevidamente a assertiva III: Objetos inseridos não convertem a função principal do editor de textos."
     ],
-    "explanation": "Itens numerados, tabelas e objetos são estruturas distintas com comportamento próprio. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Itens numerados, tabelas e objetos são estruturas distintas com comportamento próprio. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
     "concept": "Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
-    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva II: O layout do objeto determina parte da relação com o texto. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação inclui ou exclui indevidamente a assertiva II: O layout do objeto determina parte da relação com o texto.",
     "examTip": "Tabela = linhas, colunas e células; marcadores = lista; numeração = sequência. Word não substitui automaticamente a análise de planilhas.",
-    "newExample": "No gabinete, um documento longo precisa manter estrutura consistente. Para avaliar o problema, o setor emprega a seguinte regra técnica: Itens numerados, tabelas e objetos são estruturas distintas com comportamento próprio.",
-    "challenge": "No tema tabelas, listas e inserção de objetos, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “Apenas I” e apresente uma consequência prática.",
+    "newExample": "Uma instrução de atendimento foi numerada passo a passo, enquanto uma imagem teve ajuste de texto configurado. Esses recursos têm funções diferentes.",
+    "challenge": "Um documento terá uma sequência de procedimentos e uma fotografia ilustrativa. Como você escolheria os recursos para manter a leitura clara?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -441,7 +442,7 @@ export const INF_21_QUESTIONS = Object.freeze([
     "topic": "Tabelas, listas e inserção de objetos",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Ao estruturar relatório no Word, qual prática não é recomendável?",
+    "stem": "Ao estruturar um relatório no Word, são boas práticas de organização, EXCETO:",
     "options": [
       "Inserir texto alternativo em imagem informativa quando necessário.",
       "Verificar como o ajuste de texto posiciona imagem ou gráfico.",
@@ -450,17 +451,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "Incorreta: A descrição pode apoiar acessibilidade. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Objetos podem ter posicionamento diferente do texto linear. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Espaços não fornecem operações próprias de tabela. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A estrutura é apropriada a registros tabulares. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: O texto alternativo permite comunicar a informação essencial da imagem a usuários de tecnologias assistivas; portanto, é uma boa prática e não responde ao EXCETO.",
+      "Incorreta: Objetos podem ter posicionamento diferente do texto linear.",
+      "Correta: Espaços não fornecem operações próprias de tabela.",
+      "Incorreta: A estrutura é apropriada a registros tabulares."
     ],
-    "explanation": "Tabela verdadeira e espaços de alinhamento não são recursos equivalentes. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Tabela verdadeira e espaços de alinhamento não são recursos equivalentes. Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
     "concept": "Tabelas organizam informações em linhas e colunas; listas estruturam itens; objetos inseridos requerem tratamento de posicionamento e acessibilidade.",
-    "trap": "Evite o erro conceitual: A descrição pode apoiar acessibilidade. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A descrição pode apoiar acessibilidade.",
     "examTip": "Tabela = linhas, colunas e células; marcadores = lista; numeração = sequência. Word não substitui automaticamente a análise de planilhas.",
-    "newExample": "Na direção, a equipe verifica a versão final em PDF. Para decidir o problema, o setor emprega a seguinte regra técnica: Tabela verdadeira e espaços de alinhamento não são recursos equivalentes.",
-    "challenge": "No tema tabelas, listas e inserção de objetos, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Inserir texto alternativo em imagem informativa quando necessário” e apresente uma consequência prática.",
+    "newExample": "Um formulário do Word passou a usar tabela verdadeira para organizar campos. Ao acrescentar registros, as células permaneceram alinhadas, diferentemente do antigo modelo com espaços.",
+    "challenge": "Um relatório com dados tabulares quebra o alinhamento após mudar a fonte. Qual mudança estrutural evita o problema?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -478,15 +479,15 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente. A classificação oposta confunde operações e seus efeitos técnicos. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
+      "Correta: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente."
     ],
-    "explanation": "ERRADO: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "ERRADO: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
     "concept": "Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
-    "trap": "Evite o erro conceitual: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente. A afirmação deve ser julgada pela função do recurso, não por sua aparência de interface.",
     "examTip": "Página: margens, tamanho e orientação. Parágrafo: recuos e alinhamento. Saída: impressão física ou arquivo PDF.",
-    "newExample": "Na secretaria, uma servidora está redigindo um memorando no Word. Para identificar o problema, o setor emprega a seguinte regra técnica: ERRADO: Exportar para PDF gera arquivo digital; impressão pode encaminhar saída a impressora ou serviço diferente.",
-    "challenge": "No tema configuração de páginas, impressão e pdf, como você aplicaria o critério ao identificar uma ocorrência semelhante? Compare com o erro conceitual representado por “CERTO” e apresente uma consequência prática.",
+    "newExample": "A equipe gerou um PDF digital a partir do Word e enviou o arquivo por meio eletrônico; nenhuma cópia física foi produzida naquele momento.",
+    "challenge": "Uma pessoa confunde Exportar PDF com Imprimir. Quais saídas diferentes cada operação pode produzir?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -506,17 +507,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 3,
     "optionComments": [
-      "Incorreta: A disposição da página não reordena automaticamente as palavras do documento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Autenticação e sincronização não definem retrato/paisagem ou cortes. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Cor e autenticação não são os efeitos centrais dos recursos descritos. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: A orientação muda a disposição da página e a prévia permite conferir quebra e apresentação. O fundamento corresponde exatamente à situação e ao comando da questão."
+      "Incorreta: A disposição da página não reordena automaticamente as palavras do documento.",
+      "Incorreta: Autenticação e sincronização não definem retrato/paisagem ou cortes.",
+      "Incorreta: Cor e autenticação não são os efeitos centrais dos recursos descritos.",
+      "Correta: A orientação muda a disposição da página e a prévia permite conferir quebra e apresentação."
     ],
-    "explanation": "Orientação e visualização de impressão pertencem ao layout e à saída do documento. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Orientação e visualização de impressão pertencem ao layout e à saída do documento. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
     "concept": "Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
-    "trap": "Evite o erro conceitual: A disposição da página não reordena automaticamente as palavras do documento. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A disposição da página não reordena automaticamente as palavras do documento.",
     "examTip": "Página: margens, tamanho e orientação. Parágrafo: recuos e alinhamento. Saída: impressão física ou arquivo PDF.",
-    "newExample": "Na assessoria, a equipe prepara um relatório com texto e tabelas. Para comparar o problema, o setor emprega a seguinte regra técnica: Orientação e visualização de impressão pertencem ao layout e à saída do documento.",
-    "challenge": "No tema configuração de páginas, impressão e pdf, como você aplicaria o critério ao comparar uma ocorrência semelhante? Compare com o erro conceitual representado por “ordem das palavras; disponibilidade” e apresente uma consequência prática.",
+    "newExample": "Uma tabela extensa foi revisada em orientação paisagem pela visualização de impressão. A equipe conferiu paginação antes de gerar a versão final.",
+    "challenge": "Se colunas importantes forem cortadas na prévia de impressão, quais configurações de página você examinaria antes da saída?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -536,17 +537,17 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: A combinação erra ao avaliar III é V, pois A visualização permite revisar o layout final da impressão. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: Layout de página e operações de saída são níveis diferentes de configuração. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A combinação erra ao avaliar II é F, pois Margem define área de conteúdo da página, recuo atua no parágrafo. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: A combinação erra ao avaliar I é V, pois A largura de página maior pode beneficiar conteúdo tabular. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: A combinação erra ao avaliar III é V, pois A visualização permite revisar o layout final da impressão.",
+      "Correta: Layout de página e operações de saída são níveis diferentes de configuração.",
+      "Incorreta: A combinação erra ao avaliar II é F, pois Margem define área de conteúdo da página, recuo atua no parágrafo.",
+      "Incorreta: A combinação erra ao avaliar I é V, pois A largura de página maior pode beneficiar conteúdo tabular."
     ],
-    "explanation": "Sequência V – F – V. Layout de página e operações de saída são níveis diferentes de configuração. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "Sequência V – F – V. Layout de página e operações de saída são níveis diferentes de configuração. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
     "concept": "Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
-    "trap": "Evite o erro conceitual: A combinação erra ao avaliar III é V, pois A visualização permite revisar o layout final da impressão. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: A combinação erra ao avaliar III é V, pois A visualização permite revisar o layout final da impressão.",
     "examTip": "Página: margens, tamanho e orientação. Parágrafo: recuos e alinhamento. Saída: impressão física ou arquivo PDF.",
-    "newExample": "No gabinete, um documento longo precisa manter estrutura consistente. Para avaliar o problema, o setor emprega a seguinte regra técnica: Sequência V – F – V. Layout de página e operações de saída são níveis diferentes de configuração.",
-    "challenge": "No tema configuração de páginas, impressão e pdf, como você aplicaria o critério ao avaliar uma ocorrência semelhante? Compare com o erro conceitual representado por “V – F – F” e apresente uma consequência prática.",
+    "newExample": "Um servidor ajustou orientação e margens para evitar cortar uma tabela larga, mantendo os recuos de parágrafo separadamente.",
+    "challenge": "Quando apenas a tabela final exige orientação diferente, que decisão de layout evita afetar todas as páginas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -557,7 +558,7 @@ export const INF_21_QUESTIONS = Object.freeze([
     "topic": "Configuração de páginas, impressão e PDF",
     "type": "exceto",
     "difficulty": "dificil",
-    "stem": "Ao entregar relatório institucional em PDF, qual procedimento é inadequado?",
+    "stem": "Ao entregar um relatório institucional em PDF, são procedimentos adequados, EXCETO:",
     "options": [
       "Preservar DOCX quando ainda for necessária edição futura.",
       "Tratar PDF exportado como prova de que ninguém poderá alterar seu conteúdo.",
@@ -566,18 +567,19 @@ export const INF_21_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "Incorreta: Manter versão editável atende a alterações posteriores. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Correta: PDF não é garantia absoluta de imutabilidade ou autenticidade. O fundamento corresponde exatamente à situação e ao comando da questão.",
-      "Incorreta: A revisão reduz risco de páginas cortadas ou tabelas incompletas. A distinção técnica indicada torna essa resposta inadequada ao comando.",
-      "Incorreta: Ajustes de página ajudam a acomodar conteúdo. A distinção técnica indicada torna essa resposta inadequada ao comando."
+      "Incorreta: Manter versão editável atende a alterações posteriores.",
+      "Correta: PDF não é garantia absoluta de imutabilidade ou autenticidade.",
+      "Incorreta: A revisão reduz risco de páginas cortadas ou tabelas incompletas.",
+      "Incorreta: Ajustes de página ajudam a acomodar conteúdo."
     ],
-    "explanation": "PDF é formato de apresentação, não prova isolada de inviolabilidade do arquivo. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida. Essa distinção modifica o procedimento que a equipe deve adotar para não confundir as funções avaliadas.",
+    "explanation": "PDF é formato de apresentação, não prova isolada de inviolabilidade do arquivo. Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
     "concept": "Margens e orientação são configurações de layout de página; imprimir envia saída à impressora; exportar PDF produz arquivo com apresentação definida.",
-    "trap": "Evite o erro conceitual: Manter versão editável atende a alterações posteriores. A distinção técnica indicada torna essa resposta inadequada ao comando.",
+    "trap": "Evite o erro conceitual: Manter versão editável atende a alterações posteriores.",
     "examTip": "Página: margens, tamanho e orientação. Parágrafo: recuos e alinhamento. Saída: impressão física ou arquivo PDF.",
-    "newExample": "Na direção, a equipe verifica a versão final em PDF. Para decidir o problema, o setor emprega a seguinte regra técnica: PDF é formato de apresentação, não prova isolada de inviolabilidade do arquivo.",
-    "challenge": "No tema configuração de páginas, impressão e pdf, como você aplicaria o critério ao decidir uma ocorrência semelhante? Compare com o erro conceitual representado por “Preservar DOCX quando ainda for necessária edição futura” e apresente uma consequência prática.",
+    "newExample": "O órgão distribuiu PDF após conferir o layout, mas não tratou a extensão como garantia automática de autenticidade ou inviolabilidade.",
+    "challenge": "Um destinatário afirma que PDFs não podem ser alterados. Como explicar a diferença entre formato de apresentação e controles de integridade?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
-]);
+]
+);
