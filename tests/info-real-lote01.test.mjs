@@ -17,11 +17,11 @@ const byId=new Map(QUESTIONS.map(q=>[q.id,q]));
 const blank=()=>({innerHTML:''});
 
 test('Catálogo mantém os 520 autorais, 13 REAL do Lote 01 e 10 REAL do Lote 02',()=>{
- assert.equal(QUESTIONS.length,643);
+ assert.equal(QUESTIONS.length,679);
  assert.equal(authorial.length,520);
  assert.equal(real.length,13);
  assert.equal(INF_REAL_LOTE_01_QUESTIONS.length,13);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,643);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,679);
  assert.equal(MODULES.length,26);
  assert.deepEqual(validateCatalog(),[]);
  assert.ok(QUESTIONS.slice(0,500).every(q=>q.origem==='AUTORAL_INEDITA'));
@@ -67,20 +67,20 @@ test('O banco inicia em Ambas e mantém filtros antigos salvos',()=>{
  assert.equal(s.progress.questionBank.filter.limit,'10');
  assert.ok(box.innerHTML.includes('data-bank-quick="origem"'));
  assert.ok(box.innerHTML.includes('Origem das questões'));
- assert.ok(box.innerHTML.includes('643'));
+ assert.ok(box.innerHTML.includes('679'));
  assert.equal(updateBankFilter(s,'subtopicId','INF-01-003'),false);
  assert.equal(updateBankFilter(s,'type','classica'),false);
  assert.equal(updateBankFilter(s,'origem','invalida'),false);
 });
 
-test('Filtro Reais seleciona os 123 itens e preserva a leitura dos 13 do Lote 01',()=>{
+test('Filtro Reais seleciona os 159 itens e preserva a leitura dos 13 do Lote 01',()=>{
  const s=createInitialState(),box=blank();
  assert.ok(updateBankFilter(s,'origem','real'));
  renderQuestionBank(box,s);
- assert.ok(box.innerHTML.includes('123 questão'));
+ assert.ok(box.innerHTML.includes('159 questão'));
  assert.ok(startBankSession(s));
  const session=s.progress.questionBank.session;
- assert.equal(session.ids.length,123);
+ assert.equal(session.ids.length,159);
  assert.ok(session.ids.every(id=>byId.get(id)?.origem==='REAL'));
  const id=session.ids[0],q=byId.get(id);
  renderQuestionBank(box,s);
@@ -107,7 +107,7 @@ test('Filtro Autorais seleciona as 500 e combina com módulo sem fugir do currí
  assert.ok(closeBankSession(s));
  assert.ok(resetBankFilters(s));
  assert.ok(startBankSession(s));
- assert.equal(s.progress.questionBank.session.ids.length,643);
+ assert.equal(s.progress.questionBank.session.ids.length,679);
 });
 
 test('Novas sessões de exercícios usam 10 médias autorais + 6 difíceis autorais',()=>{

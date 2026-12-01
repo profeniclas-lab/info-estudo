@@ -42,16 +42,16 @@ const expected={
  'UNIFAE-2026-18':['A','INF-23','INF-23-002']
 };
 
-test('Acervo acumulado permanece com 520 autorais e 123 reais após o Lote 07',()=>{
- assert.equal(QUESTIONS.length,643);
+test('Acervo acumulado permanece com 520 autorais e 159 reais após o Lote 07',()=>{
+ assert.equal(QUESTIONS.length,679);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,520);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,123);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,159);
  assert.equal(INF_REAL_LOTE_01_QUESTIONS.length,13);
  assert.equal(INF_REAL_LOTE_02_QUESTIONS.length,10);
  assert.equal(L3.length,24);
  assert.equal(Object.keys(expected).length,24);
  assert.deepEqual(QUESTIONS.filter(q=>L3.includes(q)).map(q=>q.id),L3.map(q=>q.id));
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,643);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,679);
 });
 
 test('24 itens por prova: gabaritos transcritos, módulos e subtópicos válidos',()=>{
@@ -128,8 +128,8 @@ test('Símbolo AutoSoma preserva gabarito A e alerta de transcrição só após 
  assert.ok(validateStateForSaving(s));
 });
 
-test('Filtros de origem preservam 520 autorais, 123 reais, 643 ambas',()=>{
- for(const [origem,count] of [['autoral',520],['real',123],['ambas',643]]){
+test('Filtros de origem preservam 520 autorais, 159 reais, 679 ambas',()=>{
+ for(const [origem,count] of [['autoral',520],['real',159],['ambas',679]]){
   const s=createInitialState(),main=blank();
   assert.ok(updateBankFilter(s,'origem',origem));
   renderQuestionBank(main,s);

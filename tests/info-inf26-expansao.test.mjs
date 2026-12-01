@@ -46,14 +46,14 @@ test('Cinco aulas inéditas longas e cinco diagnósticos por subtópico',()=>{
  assert.equal(new Set(cards.map(c=>c.question)).size,5);
 });
 
-test('Catálogo: 520 autorais, 123 reais, 643 no total, sem IDs repetidos',()=>{
- assert.equal(QUESTIONS.length,643);
+test('Catálogo: 520 autorais, 159 reais, 679 no total, sem IDs repetidos',()=>{
+ assert.equal(QUESTIONS.length,679);
  assert.equal(autorais.length,520);
- assert.equal(reais.length,123);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,643);
+ assert.equal(reais.length,159);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,679);
  assert.equal(INF_26_QUESTIONS.length,20);
- assert.equal(questionsForModule(mid).length,26);
- assert.equal(reais.filter(q=>q.moduleId===mid).length,6);
+ assert.equal(questionsForModule(mid).length,42);
+ assert.equal(reais.filter(q=>q.moduleId===mid).length,22);
 });
 
 test('20 questões: quatro por subtópico, comentários individuais, sete formatos e gabaritos auditados',()=>{
@@ -103,7 +103,7 @@ test('Simulado completo de INF-26 e Banco com filtro REAL/AUTORAL/AMBAS',()=>{
  const ids=st.progress.simulados.active.ids;assert.equal(ids.length,20);assert.equal(new Set(ids).size,20);
  for(const id of ids){const q=QUESTIONS.find(q=>q.id===id);assert.ok(answerSimulado(st,id,q.answer));}
  assert.ok(finishSimulado(st));assert.equal(st.progress.simulados.active.correct,20);
- for(const [origin,count] of [['real',123],['autoral',520],['ambas',643]]){
+ for(const [origin,count] of [['real',159],['autoral',520],['ambas',679]]){
   const s=createInitialState(),main={innerHTML:''};assert.ok(updateBankFilter(s,'origem',origin));
   renderQuestionBank(main,s);assert.ok(startBankSession(s));assert.equal(s.progress.questionBank.session.ids.length,count);
  }

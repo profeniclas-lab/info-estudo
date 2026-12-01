@@ -22,18 +22,18 @@ const expected = new Map([
  ['Q-REAL-INF-PROCON-RJ-2026-020-L07', ['INF-26-002','A',0,'DEFINITIVO_CONFORME_TXT']]
 ]);
 
-test('L07 soma oito reais, catálogo 643, com IDs únicos e preservação da ordem dos lotes anteriores',()=>{
- assert.equal(QUESTIONS.length,643);
+test('L07 soma oito reais, catálogo 679, com IDs únicos e preservação da ordem dos lotes anteriores',()=>{
+ assert.equal(QUESTIONS.length,679);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,520);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,123);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,159);
  assert.equal(L7.length,8);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,643);
- assert.deepEqual(QUESTIONS.slice(-30,-22).map(q=>q.id),L7.map(q=>q.id));
- assert.deepEqual(QUESTIONS.slice(-45,-30).map(q=>q.id),L6.map(q=>q.id));
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,679);
+ assert.deepEqual(QUESTIONS.slice(-66,-58).map(q=>q.id),L7.map(q=>q.id));
+ assert.deepEqual(QUESTIONS.slice(-81,-66).map(q=>q.id),L6.map(q=>q.id));
  assert.equal(L7.filter(q=>q.moduleId==='INF-26').length,6);
  assert.equal(L7.filter(q=>q.moduleId==='INF-15').length,1);
  assert.equal(L7.filter(q=>q.moduleId==='INF-20').length,1);
- assert.equal(questionsForModule('INF-26').length,26);
+ assert.equal(questionsForModule('INF-26').length,42);
 });
 
 test('Gabaritos conferidos, módulos válidos e todos os campos pedagógicos com comentários individualizados',()=>{
@@ -72,7 +72,7 @@ test('Sem LibreOffice Math, AndroidManifest e textos de pescaria; julgamento CER
 });
 
 test('Banco: filtros REAL, AUTORAL e AMBAS incluem corretamente as oito questões',()=>{
- for(const [origin,total] of [['real',123],['autoral',520],['ambas',643]]){
+ for(const [origin,total] of [['real',159],['autoral',520],['ambas',679]]){
   const st=createInitialState();assert.ok(updateBankFilter(st,'origem',origin));
   const el={innerHTML:''};renderQuestionBank(el,st);
   assert.ok(startBankSession(st));assert.equal(st.progress.questionBank.session.ids.length,total);
@@ -84,13 +84,13 @@ test('Simulados de INF-26 comportam seis questões reais e progresso antigo não
  const st=createInitialState();const id='Q-INF-25-001-01';
  st.progress.questionHistory[id]={lastAnswer:0,correct:false,assessment:'duvida',updatedAt:'2026-11-30T00:00:00.000Z'};
  const old=JSON.stringify(st.progress.questionHistory[id]);
- assert.ok(startSimulado(st,'modulo:INF-26',26).ok);
+ assert.ok(startSimulado(st,'modulo:INF-26',40).ok);
  const ids=st.progress.simulados.active.ids;
- assert.equal(ids.length,26);
- assert.equal(new Set(ids).size,26);
+ assert.equal(ids.length,40);
+ assert.equal(new Set(ids).size,40);
  assert.equal(ids.filter(x=>L7.some(q=>q.id===x)).length,6);
  for(const qid of ids){const q=QUESTIONS.find(q=>q.id===qid);assert.ok(answerSimulado(st,qid,q.answer));}
- assert.ok(finishSimulado(st));assert.equal(st.progress.simulados.active.correct,26);
+ assert.ok(finishSimulado(st));assert.equal(st.progress.simulados.active.correct,40);
  assert.equal(JSON.stringify(st.progress.questionHistory[id]),old);
  assert.ok(validateStateForSaving(st));assert.ok(inspectProgressIdentity(st).ok);
 });

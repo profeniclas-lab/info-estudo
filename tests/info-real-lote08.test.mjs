@@ -14,14 +14,14 @@ const byId=new Map(QUESTIONS.map(q=>[q.id,q]));
 const subtopics=new Set(MODULES.flatMap(m=>m.subtopics.map(t=>t.id)));
 const seen=new Set('4364833 4432066 4482878 4341593 4320885 4369695 4773507 4309699 4634433 4386378 4369697 4792949 4394698 4314442 4634435 4314434 4387559 4752625 4386122 4328942 4277773 4074306'.split(' '));
 
-test('L08 incorpora 22 IDs Gran únicos; catálogo 520 autorais + 123 reais',()=>{
+test('L08 incorpora 22 IDs Gran únicos; catálogo 520 autorais + 159 reais',()=>{
  assert.equal(L8.length,22);
- assert.equal(QUESTIONS.length,643);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,123);
+ assert.equal(QUESTIONS.length,679);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,159);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,520);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,643);
- assert.deepEqual(QUESTIONS.slice(-22).map(q=>q.id),L8.map(q=>q.id));
- assert.deepEqual(QUESTIONS.slice(-30,-22).map(q=>q.id),L7.map(q=>q.id));
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,679);
+ assert.deepEqual(QUESTIONS.slice(-58,-36).map(q=>q.id),L8.map(q=>q.id));
+ assert.deepEqual(QUESTIONS.slice(-66,-58).map(q=>q.id),L7.map(q=>q.id));
  assert.deepEqual(new Set(L8.map(q=>q.fonte.identificacaoGran.slice(1))),seen);
 });
 
@@ -55,8 +55,8 @@ test('INF-06, INF-09 e INF-10 deixam de estar zerados; mantém-se a origem das q
  assert.ok(!L8.some(q=>['4369690','4849928'].some(k=>q.fonte.identificacaoGran==='Q'+k)));
 });
 
-test('Filtros do banco mantêm 123 reais, 520 autorais e 643 itens no conjunto',()=>{
- for(const [origin,count] of [['real',123],['autoral',520],['ambas',643]]){
+test('Filtros do banco mantêm 159 reais, 520 autorais e 679 itens no conjunto',()=>{
+ for(const [origin,count] of [['real',159],['autoral',520],['ambas',679]]){
   const st=createInitialState();assert.ok(updateBankFilter(st,'origem',origin));
   const out={innerHTML:''};renderQuestionBank(out,st);
   assert.ok(startBankSession(st));assert.equal(st.progress.questionBank.session.ids.length,count);
