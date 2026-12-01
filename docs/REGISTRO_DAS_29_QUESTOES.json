@@ -1,0 +1,301 @@
+[
+  {
+    "identificacao": "UFT-2026-016",
+    "status": "INCLUIDA",
+    "moduleId": "INF-03",
+    "subtopicId": "INF-03-005",
+    "gabaritoInformado": "A",
+    "resolucaoIndependente": "A",
+    "situacaoGabarito": "PROVISORIO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFT-2026-017",
+    "status": "INCLUIDA",
+    "moduleId": "INF-12",
+    "subtopicId": "INF-12-002",
+    "gabaritoInformado": "E",
+    "resolucaoIndependente": "E",
+    "situacaoGabarito": "PROVISORIO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFT-2026-018",
+    "status": "INCLUIDA",
+    "moduleId": "INF-05",
+    "subtopicId": "INF-05-002",
+    "gabaritoInformado": "A",
+    "resolucaoIndependente": "A",
+    "situacaoGabarito": "PROVISORIO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFT-2026-019",
+    "status": "INCLUIDA",
+    "moduleId": "INF-23",
+    "subtopicId": "INF-23-001",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "PROVISORIO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFT-2026-020",
+    "status": "INCLUIDA",
+    "moduleId": "INF-22",
+    "subtopicId": "INF-22-004",
+    "gabaritoInformado": "B",
+    "resolucaoIndependente": "B",
+    "situacaoGabarito": "PROVISORIO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFAC-2026-011",
+    "status": "INCLUIDA",
+    "moduleId": "INF-02",
+    "subtopicId": "INF-02-002",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "PRELIMINAR",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFAC-2026-012",
+    "status": "INCLUIDA",
+    "moduleId": "INF-24",
+    "subtopicId": "INF-24-001",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "PRELIMINAR",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFAC-2026-013",
+    "status": "INCLUIDA",
+    "moduleId": "INF-16",
+    "subtopicId": "INF-16-003",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "PRELIMINAR",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFAC-2026-014",
+    "status": "INCLUIDA",
+    "moduleId": "INF-16",
+    "subtopicId": "INF-16-003",
+    "gabaritoInformado": "D",
+    "resolucaoIndependente": "D",
+    "situacaoGabarito": "PRELIMINAR",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UFAC-2026-015",
+    "status": "INCLUIDA",
+    "moduleId": "INF-18",
+    "subtopicId": "INF-18-003",
+    "gabaritoInformado": "D",
+    "resolucaoIndependente": "D",
+    "situacaoGabarito": "PRELIMINAR",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "FAFIPA-2026-11",
+    "status": "INCLUIDA",
+    "moduleId": "INF-03",
+    "subtopicId": "INF-03-002",
+    "gabaritoInformado": "E",
+    "resolucaoIndependente": "E",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "FAFIPA-2026-12",
+    "status": "INCLUIDA",
+    "moduleId": "INF-12",
+    "subtopicId": "INF-12-001",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "FAFIPA-2026-13",
+    "status": "PENDENTE",
+    "motivo": "Aprendizado não supervisionado e agrupamento (IA) não aparece em subtópico próprio dos 25 módulos.",
+    "gabaritoInformado": "A",
+    "situacaoGabarito": "DEFINITIVO (Edital nº 08.001/2026)"
+  },
+  {
+    "identificacao": "FAFIPA-2026-14",
+    "status": "INCLUIDA",
+    "moduleId": "INF-23",
+    "subtopicId": "INF-23-001",
+    "gabaritoInformado": "D",
+    "resolucaoIndependente": "D",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "FAFIPA-2026-15",
+    "status": "INCLUIDA",
+    "moduleId": "INF-14",
+    "subtopicId": "INF-14-002",
+    "gabaritoInformado": "D",
+    "resolucaoIndependente": "D",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "FAFIPA-2026-16",
+    "status": "PENDENTE",
+    "motivo": "Algoritmos de clusterização e aprendizagem não supervisionada não constam do currículo dos módulos publicados.",
+    "gabaritoInformado": "B",
+    "situacaoGabarito": "DEFINITIVO (Edital nº 08.001/2026)"
+  },
+  {
+    "identificacao": "FAFIPA-2026-17",
+    "status": "INCLUIDA",
+    "moduleId": "INF-03",
+    "subtopicId": "INF-03-005",
+    "gabaritoInformado": "B",
+    "resolucaoIndependente": "B",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "FAFIPA-2026-18",
+    "status": "PENDENTE",
+    "motivo": "Aprendizado supervisionado/rotulação de dados é assunto de inteligência artificial fora da matriz atual.",
+    "gabaritoInformado": "B",
+    "situacaoGabarito": "DEFINITIVO (Edital nº 08.001/2026)"
+  },
+  {
+    "identificacao": "FAFIPA-2026-19",
+    "status": "INCLUIDA",
+    "moduleId": "INF-03",
+    "subtopicId": "INF-03-002",
+    "gabaritoInformado": "E",
+    "resolucaoIndependente": "E",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAP-2026-11",
+    "status": "INCLUIDA",
+    "moduleId": "INF-05",
+    "subtopicId": "INF-05-004",
+    "gabaritoInformado": "B",
+    "resolucaoIndependente": "B",
+    "situacaoGabarito": "NAO_IDENTIFICADO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAP-2026-12",
+    "status": "INCLUIDA",
+    "moduleId": "INF-15",
+    "subtopicId": "INF-15-001",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "NAO_IDENTIFICADO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAP-2026-13",
+    "status": "INCLUIDA",
+    "moduleId": "INF-23",
+    "subtopicId": "INF-23-002",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "NAO_IDENTIFICADO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAP-2026-14",
+    "status": "INCLUIDA",
+    "moduleId": "INF-12",
+    "subtopicId": "INF-12-001",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "NAO_IDENTIFICADO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAP-2026-15",
+    "status": "INCLUIDA",
+    "moduleId": "INF-04",
+    "subtopicId": "INF-04-002",
+    "gabaritoInformado": "D",
+    "resolucaoIndependente": "D",
+    "situacaoGabarito": "NAO_IDENTIFICADO",
+    "comentarios": 5,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAE-2026-16",
+    "status": "INCLUIDA",
+    "moduleId": "INF-03",
+    "subtopicId": "INF-03-002",
+    "gabaritoInformado": "B",
+    "resolucaoIndependente": "B",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 4,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAE-2026-17",
+    "status": "INCLUIDA",
+    "moduleId": "INF-23",
+    "subtopicId": "INF-23-002",
+    "gabaritoInformado": "C",
+    "resolucaoIndependente": "C",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 4,
+    "observacaoTecnica": false
+  },
+  {
+    "identificacao": "UNIFAE-2026-18",
+    "status": "INCLUIDA",
+    "moduleId": "INF-23",
+    "subtopicId": "INF-23-002",
+    "gabaritoInformado": "A",
+    "resolucaoIndependente": "A",
+    "situacaoGabarito": "DEFINITIVO_INFORMADO_NO_TXT",
+    "comentarios": 4,
+    "observacaoTecnica": true
+  },
+  {
+    "identificacao": "UNIFAE-2026-19",
+    "status": "PENDENTE",
+    "motivo": "Questão exige a figura UNIFAE_Q19_WORD_INTERFACE.png, não anexada com o arquivo TXT; não há base para verificar o ponto indicado.",
+    "gabaritoInformado": "D",
+    "situacaoGabarito": "DEFINITIVO"
+  },
+  {
+    "identificacao": "UNIFAE-2026-20",
+    "status": "PENDENTE",
+    "motivo": "Questão depende da figura UNIFAE_Q20_WORD_COMENTARIOS.png, não anexada; não é possível confirmar o recurso mostrado.",
+    "gabaritoInformado": "B",
+    "situacaoGabarito": "DEFINITIVO"
+  }
+]

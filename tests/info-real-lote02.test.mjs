@@ -29,14 +29,14 @@ const expected={
  'CRA-PR-2026-20':['B','INF-11','INF-11-001']
 };
 
-test('Catálogo acumulado mantém 500 autorais, 13 REAL anteriores e 10 REAL do Lote 02',()=>{
- assert.equal(QUESTIONS.length,523);
+test('Catálogo acumulado mantém 500 autorais, 13 REAL do Lote 01, 10 REAL do Lote 02 e 24 REAL do Lote 03',()=>{
+ assert.equal(QUESTIONS.length,547);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,500);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,23);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,47);
  assert.equal(INF_REAL_LOTE_01_QUESTIONS.length,13);
  assert.equal(INF_REAL_LOTE_02_QUESTIONS.length,10);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,523);
- assert.deepEqual(QUESTIONS.slice(-10).map(q=>q.id),INF_REAL_LOTE_02_QUESTIONS.map(q=>q.id));
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,547);
+ assert.deepEqual(QUESTIONS.slice(-34,-24).map(q=>q.id),INF_REAL_LOTE_02_QUESTIONS.map(q=>q.id));
 });
 
 test('Dez origens de prova, números originais, respostas oficiais informadas e módulos corretos',()=>{
@@ -111,8 +111,8 @@ test('Questão UFPR 24 mantém D e ressalva técnica é exibida só após respon
  assert.ok(inspectProgressIdentity(s).ok);assert.ok(validateStateForSaving(s));
 });
 
-test('Filtros Reais / Autorais / Ambas exibem 23 / 500 / 523 questões',()=>{
- for(const [filter,count] of [['real',23],['autoral',500],['ambas',523]]){
+test('Filtros Reais / Autorais / Ambas exibem 47 / 500 / 547 questões',()=>{
+ for(const [filter,count] of [['real',47],['autoral',500],['ambas',547]]){
   const s=createInitialState(),out=blank();
   assert.ok(updateBankFilter(s,'origem',filter));
   renderQuestionBank(out,s);
@@ -138,7 +138,7 @@ test('25 sessões novas preservam 10 médias + 6 difíceis autorais',()=>{
 test('Simulado por módulo inclui questões REAL, corrige e mantém histórico válido',()=>{
  const s=createInitialState();
  const n=questionsForModule('INF-12').length;
- assert.equal(n,22);
+ assert.equal(n,25);
  assert.ok(startSimulado(s,'modulo:INF-12',String(n)).ok);
  const ids=s.progress.simulados.active.ids;
  assert.equal(ids.length,n);

@@ -1,0 +1,844 @@
+TAP version 13
+# Subtest: Constantes de identidade são exclusivas de Informática
+ok 1 - Constantes de identidade são exclusivas de Informática
+  ---
+  duration_ms: 0.730765
+  type: 'test'
+  ...
+# Subtest: Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+ok 2 - Carregar, salvar e reiniciar não leem nem sobrescrevem PT/ADM
+  ---
+  duration_ms: 2.786091
+  type: 'test'
+  ...
+# Subtest: Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+ok 3 - Backups INFO são válidos; PT e ADM são rejeitados sem escrita
+  ---
+  duration_ms: 1.256429
+  type: 'test'
+  ...
+# Subtest: Validação profunda bloqueia referências cruzadas e aceita texto livre
+ok 4 - Validação profunda bloqueia referências cruzadas e aceita texto livre
+  ---
+  duration_ms: 1.265983
+  type: 'test'
+  ...
+# Subtest: Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+ok 5 - Restauração INFO não acessa chaves PT/ADM; restauração PT é recusada
+  ---
+  duration_ms: 0.773268
+  type: 'test'
+  ...
+# Subtest: Catálogo INF: 25 módulos disponíveis, nenhum planejado pendente e nenhum dado PT/ADM carregado
+ok 6 - Catálogo INF: 25 módulos disponíveis, nenhum planejado pendente e nenhum dado PT/ADM carregado
+  ---
+  duration_ms: 0.781892
+  type: 'test'
+  ...
+# Subtest: Primeira pintura e botão de tema usam exclusivamente a chave INFO
+ok 7 - Primeira pintura e botão de tema usam exclusivamente a chave INFO
+  ---
+  duration_ms: 19.919288
+  type: 'test'
+  ...
+# Subtest: Catálogo publicado: INF-01 a INF-25 completos; 25 módulos disponíveis
+ok 8 - Catálogo publicado: INF-01 a INF-25 completos; 25 módulos disponíveis
+  ---
+  duration_ms: 2.982147
+  type: 'test'
+  ...
+# Subtest: Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+ok 9 - Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta
+  ---
+  duration_ms: 1.606468
+  type: 'test'
+  ...
+# Subtest: Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+ok 10 - Exercícios e simulados: sessão seleciona 10 médias + 6 difíceis e 20 IDs distintos
+  ---
+  duration_ms: 16.987976
+  type: 'test'
+  ...
+# Subtest: INF é permitido; INFO, Português, Redação e Administração são bloqueados
+ok 11 - INF é permitido; INFO, Português, Redação e Administração são bloqueados
+  ---
+  duration_ms: 4.511259
+  type: 'test'
+  ...
+# Subtest: Backups INF registram quantitativos corretos sem alterar a identidade INFO
+ok 12 - Backups INF registram quantitativos corretos sem alterar a identidade INFO
+  ---
+  duration_ms: 0.712167
+  type: 'test'
+  ...
+# Subtest: Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+ok 13 - Module-detail: somente aproveitamento no topo; indicadores e desempenho no final
+  ---
+  duration_ms: 30.227037
+  type: 'test'
+  ...
+# Subtest: Banco preservado com filtro de origem, sem subtópico/formato
+ok 14 - Banco preservado com filtro de origem, sem subtópico/formato
+  ---
+  duration_ms: 8.834804
+  type: 'test'
+  ...
+# Subtest: Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+ok 15 - Diagnósticos locais: backup, persistência e roundtrip passaram sem dados externos
+  ---
+  duration_ms: 3.946144
+  type: 'test'
+  ...
+# Subtest: 25 módulos e 125 subtópicos planejados
+ok 16 - 25 módulos e 125 subtópicos planejados
+  ---
+  duration_ms: 0.948183
+  type: 'test'
+  ...
+# Subtest: IDs, área e status consistentes; nada publicado como disponível
+ok 17 - IDs, área e status consistentes; nada publicado como disponível
+  ---
+  duration_ms: 0.444231
+  type: 'test'
+  ...
+# Subtest: Pré-requisitos acíclicos e existentes
+ok 18 - Pré-requisitos acíclicos e existentes
+  ---
+  duration_ms: 0.200893
+  type: 'test'
+  ...
+# Subtest: Cada um dos cinco módulos iniciais possui um cartão por subtópico
+ok 19 - Cada um dos cinco módulos iniciais possui um cartão por subtópico
+  ---
+  duration_ms: 0.706838
+  type: 'test'
+  ...
+# Subtest: Perguntas e respostas diagnósticas não repetidas
+ok 20 - Perguntas e respostas diagnósticas não repetidas
+  ---
+  duration_ms: 0.161544
+  type: 'test'
+  ...
+# Subtest: Matriz mantém meta matemática: 4 questões por subtópico
+ok 21 - Matriz mantém meta matemática: 4 questões por subtópico
+  ---
+  duration_ms: 0.11258
+  type: 'test'
+  ...
+# Subtest: INF-01: cinco aulas compatíveis com campos existentes
+ok 22 - INF-01: cinco aulas compatíveis com campos existentes
+  ---
+  duration_ms: 0.215606
+  type: 'test'
+  ...
+# Subtest: INF-01: quatro questões/subtópico, duas médias e duas difíceis
+ok 23 - INF-01: quatro questões/subtópico, duas médias e duas difíceis
+  ---
+  duration_ms: 0.207043
+  type: 'test'
+  ...
+# Subtest: INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+ok 24 - INF-01: sete formatos, IDs, gabaritos e comentários individualizados
+  ---
+  duration_ms: 0.829955
+  type: 'test'
+  ...
+# Subtest: INF-01: segunda verificação de gabarito contra resolução independente
+ok 25 - INF-01: segunda verificação de gabarito contra resolução independente
+  ---
+  duration_ms: 0.617333
+  type: 'test'
+  ...
+# Subtest: Matriz: 25 módulos planejados e todos publicados
+ok 26 - Matriz: 25 módulos planejados e todos publicados
+  ---
+  duration_ms: 2.093113
+  type: 'test'
+  ...
+# Subtest: Aulas: 20 novas e uma para cada subtópico, com desenvolvimento próprio
+ok 27 - Aulas: 20 novas e uma para cada subtópico, com desenvolvimento próprio
+  ---
+  duration_ms: 0.955394
+  type: 'test'
+  ...
+# Subtest: Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro módulos
+ok 28 - Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro módulos
+  ---
+  duration_ms: 0.499765
+  type: 'test'
+  ...
+# Subtest: 80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos
+ok 29 - 80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos
+  ---
+  duration_ms: 1.829736
+  type: 'test'
+  ...
+# Subtest: Exemplos e desafios inéditos não são duplicados no lote
+ok 30 - Exemplos e desafios inéditos não são duplicados no lote
+  ---
+  duration_ms: 0.470741
+  type: 'test'
+  ...
+# Subtest: Conferência interna das 80 respostas em registro editorial separado
+ok 31 - Conferência interna das 80 respostas em registro editorial separado
+  ---
+  duration_ms: 0.832559
+  type: 'test'
+  ...
+# Subtest: Geração de exercícios: 16 por módulo, 10 médias e 6 difíceis, 20 vezes
+ok 32 - Geração de exercícios: 16 por módulo, 10 médias e 6 difíceis, 20 vezes
+  ---
+  duration_ms: 38.298538
+  type: 'test'
+  ...
+# Subtest: Correção de uma questão e autoavaliação preservam progresso válido
+ok 33 - Correção de uma questão e autoavaliação preservam progresso válido
+  ---
+  duration_ms: 1.314587
+  type: 'test'
+  ...
+# Subtest: Simulados integrados: 20 IDs distintos, filtragem por módulo e área
+ok 34 - Simulados integrados: 20 IDs distintos, filtragem por módulo e área
+  ---
+  duration_ms: 26.571187
+  type: 'test'
+  ...
+# Subtest: Isolamento: estado e backup INF válidos; PT/ADM recusados
+ok 35 - Isolamento: estado e backup INF válidos; PT/ADM recusados
+  ---
+  duration_ms: 2.092712
+  type: 'test'
+  ...
+# Subtest: Tela dos novos módulos mantém aproveitamento no topo e demais indicadores no fim
+ok 36 - Tela dos novos módulos mantém aproveitamento no topo e demais indicadores no fim
+  ---
+  duration_ms: 24.352869
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 módulos previstos e todos publicados
+ok 37 - Catálogo: 25 módulos previstos e todos publicados
+  ---
+  duration_ms: 1.876206
+  type: 'test'
+  ...
+# Subtest: 20 aulas aprofundadas, uma por subtópico, com campos completos e material único
+ok 38 - 20 aulas aprofundadas, uma por subtópico, com campos completos e material único
+  ---
+  duration_ms: 0.472344
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos explicativos completos, um por subtópico
+ok 39 - 20 diagnósticos explicativos completos, um por subtópico
+  ---
+  duration_ms: 0.564553
+  type: 'test'
+  ...
+# Subtest: 80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos
+ok 40 - 80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos
+  ---
+  duration_ms: 1.036667
+  type: 'test'
+  ...
+# Subtest: Enunciados, exemplos e desafios únicos e distribuição equilibrada de C/E
+ok 41 - Enunciados, exemplos e desafios únicos e distribuição equilibrada de C/E
+  ---
+  duration_ms: 0.302056
+  type: 'test'
+  ...
+# Subtest: 80 registros de fundamentação interna de gabarito correspondem ao objeto publicado
+ok 42 - 80 registros de fundamentação interna de gabarito correspondem ao objeto publicado
+  ---
+  duration_ms: 1.375559
+  type: 'test'
+  ...
+# Subtest: 80 sessões em memória: dez médias + seis difíceis sem repetição e sem corromper alternativas
+ok 43 - 80 sessões em memória: dez médias + seis difíceis sem repetição e sem corromper alternativas
+  ---
+  duration_ms: 26.816732
+  type: 'test'
+  ...
+# Subtest: Respostas e autoavaliação constam do estado válido para cada módulo
+ok 44 - Respostas e autoavaliação constam do estado válido para cada módulo
+  ---
+  duration_ms: 2.377213
+  type: 'test'
+  ...
+# Subtest: Simulados selecionam 20 questões distintas por módulo e corrigem respostas
+ok 45 - Simulados selecionam 20 questões distintas por módulo e corrigem respostas
+  ---
+  duration_ms: 98.26131
+  type: 'test'
+  ...
+# Subtest: Banco preserva filtros existentes, inclui origem, sem subtópico/formato
+ok 46 - Banco preserva filtros existentes, inclui origem, sem subtópico/formato
+  ---
+  duration_ms: 27.589687
+  type: 'test'
+  ...
+# Subtest: Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados
+ok 47 - Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados
+  ---
+  duration_ms: 1.777937
+  type: 'test'
+  ...
+# Subtest: Telas de módulos novos mantêm índice no topo e estatísticas adicionais ao final
+ok 48 - Telas de módulos novos mantêm índice no topo e estatísticas adicionais ao final
+  ---
+  duration_ms: 32.200325
+  type: 'test'
+  ...
+# Subtest: Fórmulas: resolução aritmética reproduzível e deslocamentos mistos
+ok 49 - Fórmulas: resolução aritmética reproduzível e deslocamentos mistos
+  ---
+  duration_ms: 0.23159
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 planejados e 25 disponíveis
+ok 50 - Catálogo: 25 planejados e 25 disponíveis
+  ---
+  duration_ms: 2.943339
+  type: 'test'
+  ...
+# Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+ok 51 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+  ---
+  duration_ms: 0.666978
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+ok 52 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+  ---
+  duration_ms: 0.62871
+  type: 'test'
+  ...
+# Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+ok 53 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+  ---
+  duration_ms: 2.449452
+  type: 'test'
+  ...
+# Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+ok 54 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+  ---
+  duration_ms: 0.450856
+  type: 'test'
+  ...
+# Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+ok 55 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+  ---
+  duration_ms: 0.195896
+  type: 'test'
+  ...
+# Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+ok 56 - Registro editorial completo com 80 gabaritos e índices coerentes
+  ---
+  duration_ms: 0.436129
+  type: 'test'
+  ...
+# Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+ok 57 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+  ---
+  duration_ms: 35.275709
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+ok 58 - Resposta e autoavaliação do exercício preservam os identificadores originais
+  ---
+  duration_ms: 3.624558
+  type: 'test'
+  ...
+# Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+ok 59 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+  ---
+  duration_ms: 105.137673
+  type: 'test'
+  ...
+# Subtest: Banco global tem 547 itens e preserva filtros anteriores e origem
+ok 60 - Banco global tem 547 itens e preserva filtros anteriores e origem
+  ---
+  duration_ms: 7.786309
+  type: 'test'
+  ...
+# Subtest: Backup INFO aceita INF-13 e bloqueia registros PT/ADM/INFO antigos
+ok 61 - Backup INFO aceita INF-13 e bloqueia registros PT/ADM/INFO antigos
+  ---
+  duration_ms: 1.353246
+  type: 'test'
+  ...
+# Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+ok 62 - Module-detail preserva aproveitamento acima e informações finais abaixo
+  ---
+  duration_ms: 21.919611
+  type: 'test'
+  ...
+# Subtest: Conferência de três armadilhas conceituais diretamente nas opções corretas
+ok 63 - Conferência de três armadilhas conceituais diretamente nas opções corretas
+  ---
+  duration_ms: 0.177218
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 planejados e 25 disponíveis
+ok 64 - Catálogo: 25 planejados e 25 disponíveis
+  ---
+  duration_ms: 2.485106
+  type: 'test'
+  ...
+# Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+ok 65 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+  ---
+  duration_ms: 0.778677
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+ok 66 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+  ---
+  duration_ms: 1.23061
+  type: 'test'
+  ...
+# Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+ok 67 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+  ---
+  duration_ms: 1.777707
+  type: 'test'
+  ...
+# Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+ok 68 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+  ---
+  duration_ms: 0.272973
+  type: 'test'
+  ...
+# Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+ok 69 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+  ---
+  duration_ms: 0.223809
+  type: 'test'
+  ...
+# Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+ok 70 - Registro editorial completo com 80 gabaritos e índices coerentes
+  ---
+  duration_ms: 0.719357
+  type: 'test'
+  ...
+# Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+ok 71 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+  ---
+  duration_ms: 28.940503
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+ok 72 - Resposta e autoavaliação do exercício preservam os identificadores originais
+  ---
+  duration_ms: 6.831835
+  type: 'test'
+  ...
+# Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+ok 73 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+  ---
+  duration_ms: 106.932457
+  type: 'test'
+  ...
+# Subtest: Banco global tem 547 itens e preserva filtros anteriores e origem
+ok 74 - Banco global tem 547 itens e preserva filtros anteriores e origem
+  ---
+  duration_ms: 10.783328
+  type: 'test'
+  ...
+# Subtest: Backup INFO aceita INF-17 e bloqueia registros PT/ADM/INFO antigos
+ok 75 - Backup INFO aceita INF-17 e bloqueia registros PT/ADM/INFO antigos
+  ---
+  duration_ms: 1.705738
+  type: 'test'
+  ...
+# Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+ok 76 - Module-detail preserva aproveitamento acima e informações finais abaixo
+  ---
+  duration_ms: 19.330237
+  type: 'test'
+  ...
+# Subtest: Conferência de três armadilhas conceituais diretamente nas opções corretas do novo lote
+ok 77 - Conferência de três armadilhas conceituais diretamente nas opções corretas do novo lote
+  ---
+  duration_ms: 0.243999
+  type: 'test'
+  ...
+# Subtest: Conferência conceitual dirigida: campos de e-mail, conversões e protocolos
+ok 78 - Conferência conceitual dirigida: campos de e-mail, conversões e protocolos
+  ---
+  duration_ms: 0.190187
+  type: 'test'
+  ...
+# Subtest: Catálogo: 25 planejados e 25 disponíveis
+ok 79 - Catálogo: 25 planejados e 25 disponíveis
+  ---
+  duration_ms: 1.780862
+  type: 'test'
+  ...
+# Subtest: 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+ok 80 - 20 aulas: campos de ensino completos, explicações profundas, sem duplicatas
+  ---
+  duration_ms: 0.459234
+  type: 'test'
+  ...
+# Subtest: 20 diagnósticos com frente e verso, exatamente um por subtópico
+ok 81 - 20 diagnósticos com frente e verso, exatamente um por subtópico
+  ---
+  duration_ms: 0.68137
+  type: 'test'
+  ...
+# Subtest: 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+ok 82 - 80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários
+  ---
+  duration_ms: 1.244732
+  type: 'test'
+  ...
+# Subtest: Ineditismo de enunciados, exemplos e desafios entre 80 itens
+ok 83 - Ineditismo de enunciados, exemplos e desafios entre 80 itens
+  ---
+  duration_ms: 0.193242
+  type: 'test'
+  ...
+# Subtest: Certo/Errado equilibrado e demais posições de gabarito diversificadas
+ok 84 - Certo/Errado equilibrado e demais posições de gabarito diversificadas
+  ---
+  duration_ms: 0.174313
+  type: 'test'
+  ...
+# Subtest: Registro editorial completo com 80 gabaritos e índices coerentes
+ok 85 - Registro editorial completo com 80 gabaritos e índices coerentes
+  ---
+  duration_ms: 0.36439
+  type: 'test'
+  ...
+# Subtest: 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+ok 86 - 80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras
+  ---
+  duration_ms: 25.40576
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação do exercício preservam os identificadores originais
+ok 87 - Resposta e autoavaliação do exercício preservam os identificadores originais
+  ---
+  duration_ms: 4.420872
+  type: 'test'
+  ...
+# Subtest: Simulado de 20 itens por módulo registra respostas, acertos e histórico
+ok 88 - Simulado de 20 itens por módulo registra respostas, acertos e histórico
+  ---
+  duration_ms: 125.62802
+  type: 'test'
+  ...
+# Subtest: Banco global tem 547 itens e preserva filtros anteriores e origem
+ok 89 - Banco global tem 547 itens e preserva filtros anteriores e origem
+  ---
+  duration_ms: 9.98689
+  type: 'test'
+  ...
+# Subtest: Backup INFO aceita INF-21 e bloqueia registros PT/ADM/INFO antigos
+ok 90 - Backup INFO aceita INF-21 e bloqueia registros PT/ADM/INFO antigos
+  ---
+  duration_ms: 1.834553
+  type: 'test'
+  ...
+# Subtest: Module-detail preserva aproveitamento acima e informações finais abaixo
+ok 91 - Module-detail preserva aproveitamento acima e informações finais abaixo
+  ---
+  duration_ms: 23.207728
+  type: 'test'
+  ...
+# Subtest: Quatro gabaritos conceituais independentes por comparação ao conhecimento de referência
+ok 92 - Quatro gabaritos conceituais independentes por comparação ao conhecimento de referência
+  ---
+  duration_ms: 0.244961
+  type: 'test'
+  ...
+# Subtest: Associações possuem mapeamento semanticamente conferido e explicações individualizadas
+ok 93 - Associações possuem mapeamento semanticamente conferido e explicações individualizadas
+  ---
+  duration_ms: 0.264069
+  type: 'test'
+  ...
+# Subtest: Matriz final: 25 módulos, 125 subtópicos, todos disponíveis
+ok 94 - Matriz final: 25 módulos, 125 subtópicos, todos disponíveis
+  ---
+  duration_ms: 3.303513
+  type: 'test'
+  ...
+# Subtest: Vinte aulas com objetivos, explicações extensas, exemplos e recuperação ativa
+ok 95 - Vinte aulas com objetivos, explicações extensas, exemplos e recuperação ativa
+  ---
+  duration_ms: 1.503552
+  type: 'test'
+  ...
+# Subtest: Diagnósticos: exatamente cinco cartões de frente/verso vinculados por módulo
+ok 96 - Diagnósticos: exatamente cinco cartões de frente/verso vinculados por módulo
+  ---
+  duration_ms: 0.620688
+  type: 'test'
+  ...
+# Subtest: 80 questões válidas por IDs estáveis, comentários individuais e sete formatos
+ok 97 - 80 questões válidas por IDs estáveis, comentários individuais e sete formatos
+  ---
+  duration_ms: 2.704107
+  type: 'test'
+  ...
+# Subtest: Enunciados, exemplos e desafios são distintos entre 80 questões
+ok 98 - Enunciados, exemplos e desafios são distintos entre 80 questões
+  ---
+  duration_ms: 0.400215
+  type: 'test'
+  ...
+# Subtest: Gabaritos C/E equilibrados e opções não-C/E variam de posição
+ok 99 - Gabaritos C/E equilibrados e opções não-C/E variam de posição
+  ---
+  duration_ms: 0.40328
+  type: 'test'
+  ...
+# Subtest: Auditoria editorial de 80 respostas: índice, texto, formato e justificativa
+ok 100 - Auditoria editorial de 80 respostas: índice, texto, formato e justificativa
+  ---
+  duration_ms: 0.790255
+  type: 'test'
+  ...
+# Subtest: Exemplos calculados: intervalos, SOMASE, condicional e referências mistas
+ok 101 - Exemplos calculados: intervalos, SOMASE, condicional e referências mistas
+  ---
+  duration_ms: 0.34418
+  type: 'test'
+  ...
+# Subtest: Associações usam mapeamento conferido no enunciado
+ok 102 - Associações usam mapeamento conferido no enunciado
+  ---
+  duration_ms: 0.775302
+  type: 'test'
+  ...
+# Subtest: 80 sessões de prática: 10 médias e 6 difíceis sem repetição e ordem íntegra
+ok 103 - 80 sessões de prática: 10 médias e 6 difíceis sem repetição e ordem íntegra
+  ---
+  duration_ms: 34.499555
+  type: 'test'
+  ...
+# Subtest: Resposta e autoavaliação não modificam a identidade original dos itens
+ok 104 - Resposta e autoavaliação não modificam a identidade original dos itens
+  ---
+  duration_ms: 3.133636
+  type: 'test'
+  ...
+# Subtest: Simulado completo de 20 questões por módulo e histórico preservado
+ok 105 - Simulado completo de 20 questões por módulo e histórico preservado
+  ---
+  duration_ms: 94.345286
+  type: 'test'
+  ...
+# Subtest: Banco: 547 questões e filtros limitados aos existentes, com origem adicionada
+ok 106 - Banco: 547 questões e filtros limitados aos existentes, com origem adicionada
+  ---
+  duration_ms: 5.195303
+  type: 'test'
+  ...
+# Subtest: Backup reconhece INF-25 e rejeita IDs de Português/Administração
+ok 107 - Backup reconhece INF-25 e rejeita IDs de Português/Administração
+  ---
+  duration_ms: 1.046601
+  type: 'test'
+  ...
+# Subtest: Detalhe do módulo: aproveitamento no topo e indicadores após informações
+ok 108 - Detalhe do módulo: aproveitamento no topo e indicadores após informações
+  ---
+  duration_ms: 17.591269
+  type: 'test'
+  ...
+# Subtest: Catálogo mantém os 500 autorais, 13 REAL do Lote 01 e 10 REAL do Lote 02
+ok 109 - Catálogo mantém os 500 autorais, 13 REAL do Lote 01 e 10 REAL do Lote 02
+  ---
+  duration_ms: 1.629833
+  type: 'test'
+  ...
+# Subtest: Cada questão real contém cinco opções, correção por alternativa e referência contextualizada
+ok 110 - Cada questão real contém cinco opções, correção por alternativa e referência contextualizada
+  ---
+  duration_ms: 1.060954
+  type: 'test'
+  ...
+# Subtest: Situação documental permanece diferenciada entre CASAN e EPTC
+ok 111 - Situação documental permanece diferenciada entre CASAN e EPTC
+  ---
+  duration_ms: 0.13259
+  type: 'test'
+  ...
+# Subtest: O banco inicia em Ambas e mantém filtros antigos salvos
+ok 112 - O banco inicia em Ambas e mantém filtros antigos salvos
+  ---
+  duration_ms: 3.300829
+  type: 'test'
+  ...
+# Subtest: Filtro Reais seleciona os 47 itens e preserva a leitura dos 13 do Lote 01
+ok 113 - Filtro Reais seleciona os 47 itens e preserva a leitura dos 13 do Lote 01
+  ---
+  duration_ms: 7.416349
+  type: 'test'
+  ...
+# Subtest: Filtro Autorais seleciona as 500 e combina com módulo sem fugir do currículo
+ok 114 - Filtro Autorais seleciona as 500 e combina com módulo sem fugir do currículo
+  ---
+  duration_ms: 3.336763
+  type: 'test'
+  ...
+# Subtest: Novas sessões de exercícios usam 10 médias autorais + 6 difíceis autorais
+ok 115 - Novas sessões de exercícios usam 10 médias autorais + 6 difíceis autorais
+  ---
+  duration_ms: 5.59081
+  type: 'test'
+  ...
+# Subtest: Leitura de tentativa já iniciada é compatível com catálogo compartilhado
+ok 116 - Leitura de tentativa já iniciada é compatível com catálogo compartilhado
+  ---
+  duration_ms: 0.86676
+  type: 'test'
+  ...
+# Subtest: Simulado de módulo pode incluir REAL, finalizar e conservar histórico
+ok 117 - Simulado de módulo pode incluir REAL, finalizar e conservar histórico
+  ---
+  duration_ms: 23.939995
+  type: 'test'
+  ...
+# Subtest: Campo opcional de divergência fica oculto até a correção do Banco
+ok 118 - Campo opcional de divergência fica oculto até a correção do Banco
+  ---
+  duration_ms: 1.771648
+  type: 'test'
+  ...
+# Subtest: Catálogo acumulado mantém 500 autorais, 13 REAL do Lote 01, 10 REAL do Lote 02 e 24 REAL do Lote 03
+ok 119 - Catálogo acumulado mantém 500 autorais, 13 REAL do Lote 01, 10 REAL do Lote 02 e 24 REAL do Lote 03
+  ---
+  duration_ms: 1.795565
+  type: 'test'
+  ...
+# Subtest: Dez origens de prova, números originais, respostas oficiais informadas e módulos corretos
+ok 120 - Dez origens de prova, números originais, respostas oficiais informadas e módulos corretos
+  ---
+  duration_ms: 1.240395
+  type: 'test'
+  ...
+# Subtest: Questões da UFPR têm 5 alternativas; CRA-PR tem 4; comentários vinculados a cada posição
+ok 121 - Questões da UFPR têm 5 alternativas; CRA-PR tem 4; comentários vinculados a cada posição
+  ---
+  duration_ms: 0.364631
+  type: 'test'
+  ...
+# Subtest: Proveniência: UFPR PDF oficial consultado, CRA-PR preliminar, definitivos não declarados
+ok 122 - Proveniência: UFPR PDF oficial consultado, CRA-PR preliminar, definitivos não declarados
+  ---
+  duration_ms: 0.174734
+  type: 'test'
+  ...
+# Subtest: Questão UFPR 21 não depende da imagem: tabela transcrita e média calculável
+ok 123 - Questão UFPR 21 não depende da imagem: tabela transcrita e média calculável
+  ---
+  duration_ms: 0.133251
+  type: 'test'
+  ...
+# Subtest: Questão UFPR 24 mantém D e ressalva técnica é exibida só após responder
+ok 124 - Questão UFPR 24 mantém D e ressalva técnica é exibida só após responder
+  ---
+  duration_ms: 13.928713
+  type: 'test'
+  ...
+# Subtest: Filtros Reais / Autorais / Ambas exibem 47 / 500 / 547 questões
+ok 125 - Filtros Reais / Autorais / Ambas exibem 47 / 500 / 547 questões
+  ---
+  duration_ms: 21.96513
+  type: 'test'
+  ...
+# Subtest: 25 sessões novas preservam 10 médias + 6 difíceis autorais
+ok 126 - 25 sessões novas preservam 10 médias + 6 difíceis autorais
+  ---
+  duration_ms: 6.71516
+  type: 'test'
+  ...
+# Subtest: Simulado por módulo inclui questões REAL, corrige e mantém histórico válido
+ok 127 - Simulado por módulo inclui questões REAL, corrige e mantém histórico válido
+  ---
+  duration_ms: 39.128933
+  type: 'test'
+  ...
+# Subtest: IDs REAL novos aceitos pela identidade do INFO-ESTUDO e não afetam progresso preexistente
+ok 128 - IDs REAL novos aceitos pela identidade do INFO-ESTUDO e não afetam progresso preexistente
+  ---
+  duration_ms: 2.520209
+  type: 'test'
+  ...
+# Subtest: Acervo Lote 03: 500 autorais + 13 reais L1 + 10 reais L2 + 24 reais L3 = 547
+ok 129 - Acervo Lote 03: 500 autorais + 13 reais L1 + 10 reais L2 + 24 reais L3 = 547
+  ---
+  duration_ms: 1.398314
+  type: 'test'
+  ...
+# Subtest: 24 itens por prova: gabaritos transcritos, módulos e subtópicos válidos
+ok 130 - 24 itens por prova: gabaritos transcritos, módulos e subtópicos válidos
+  ---
+  duration_ms: 1.47509
+  type: 'test'
+  ...
+# Subtest: Somente provas de Informática e itens independentes de figuras ausentes
+ok 131 - Somente provas de Informática e itens independentes de figuras ausentes
+  ---
+  duration_ms: 0.35692
+  type: 'test'
+  ...
+# Subtest: Os 24 itens têm alternativas íntegros, comentários específicos e campos pedagógicos
+ok 132 - Os 24 itens têm alternativas íntegros, comentários específicos e campos pedagógicos
+  ---
+  duration_ms: 0.347696
+  type: 'test'
+  ...
+# Subtest: Situação documental diferencia provisório, preliminar, definitivo informado e não identificado
+ok 133 - Situação documental diferencia provisório, preliminar, definitivo informado e não identificado
+  ---
+  duration_ms: 0.18501
+  type: 'test'
+  ...
+# Subtest: Verificações matemáticas/conceituais dos gabaritos de Excel, backup e sequência V/F
+ok 134 - Verificações matemáticas/conceituais dos gabaritos de Excel, backup e sequência V/F
+  ---
+  duration_ms: 0.131659
+  type: 'test'
+  ...
+# Subtest: Símbolo AutoSoma preserva gabarito A e alerta de transcrição só após correção
+ok 135 - Símbolo AutoSoma preserva gabarito A e alerta de transcrição só após correção
+  ---
+  duration_ms: 7.19777
+  type: 'test'
+  ...
+# Subtest: Filtros de origem preservam 500 autorais, 47 reais, 547 ambas
+ok 136 - Filtros de origem preservam 500 autorais, 47 reais, 547 ambas
+  ---
+  duration_ms: 15.57411
+  type: 'test'
+  ...
+# Subtest: Exercícios dos 25 módulos mantêm 10 médias e 6 difíceis só autorais
+ok 137 - Exercícios dos 25 módulos mantêm 10 médias e 6 difíceis só autorais
+  ---
+  duration_ms: 5.969133
+  type: 'test'
+  ...
+# Subtest: Simulado de INF-03 aceita novas questões REAIS e corrige sem alterar o gabarito
+ok 138 - Simulado de INF-03 aceita novas questões REAIS e corrige sem alterar o gabarito
+  ---
+  duration_ms: 30.281619
+  type: 'test'
+  ...
+# Subtest: Registro do Lote 03 não altera IDs nem progresso dos Lotes 01 e 02
+ok 139 - Registro do Lote 03 não altera IDs nem progresso dos Lotes 01 e 02
+  ---
+  duration_ms: 0.414025
+  type: 'test'
+  ...
+1..139
+# tests 139
+# suites 0
+# pass 139
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1146.383331

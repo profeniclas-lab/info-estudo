@@ -1,105 +1,105 @@
 {
-  "repo": "https://github.com/profeniclas-lab/info-estudo",
+  "lote": "03",
   "branch": "nova-arquitetura",
-  "commit_base": "e30a4af8397dbd410decb22ea29b405900148469",
-  "newReal": 13,
-  "authorialPreserved": 500,
-  "newTotal": 513,
-  "testsInfoPassed": 118,
-  "testsInfoFailed": 0,
-  "globalTestsPassed": 159,
-  "globalTestsFailed": 17,
-  "files": [
+  "baseCommit": "65308a5235756b68db2eda839cf6654719ad455f",
+  "totalAnterior": 523,
+  "novasReais": 24,
+  "totalNovo": 547,
+  "autoraisPreservadas": 500,
+  "reaisTotais": 47,
+  "questoesRecebidas": 29,
+  "questoesPendentes": 5,
+  "arquivos": [
     {
-      "path": "js/data/informatica/questoes-reais-lote-01.js",
-      "action": "ADICIONAR",
-      "size": 55074,
-      "sha256": "a224430866d021d95fdacfad4bdd1ff967b10ef9cc8089b2255709822e10954c",
-      "sha256_original": null
+      "path": "js/data/informatica/questoes-reais-lote-03.js",
+      "operacao": "adicionar",
+      "sha256": "ef9daf9016cca47f96726b71bbf303ecb4745ade6767e5d076b695dce55890cd",
+      "sha256Base": null,
+      "bytes": 99074
     },
     {
       "path": "js/data/questions.js",
-      "action": "SUBSTITUIR",
-      "size": 2685,
-      "sha256": "e7237db9cc07d03a47e88a7bebe7b314c4fe2af0ff68c75b42e111f029c33702",
-      "sha256_original": "0ae0ca7604fbe1fa574183c153f684407e4a040ea4918bcf49089b5bac86b4ed"
-    },
-    {
-      "path": "js/features/exercises.js",
-      "action": "SUBSTITUIR",
-      "size": 10551,
-      "sha256": "4bb409a4c08cb2bcecf5aacc707149b0d76943e3347063917e0a5f5ccf0f9323",
-      "sha256_original": "05a1d9612a07bda9919f87fc7c3dd98fcea51d729ef792a4711226218393f12f"
-    },
-    {
-      "path": "js/features/banco-questoes.js",
-      "action": "SUBSTITUIR",
-      "size": 18434,
-      "sha256": "0c41a3389fe71b30a838ca3b7a1e093f3cf4466f6017b6837ac740dd6c3cd405",
-      "sha256_original": "c82b0ae5aa9d6435c2a62d7d46b0fa2f375710650de5e9d0d2594751667a427b"
+      "operacao": "substituir",
+      "sha256": "3b5e0e843feb8273f886828d8237464a6b46c925fc1f490ed0232642aa6df56d",
+      "sha256Base": "836a06fe5fbc34cbdd11610750ddcca1f7c338dcfb0c7414ea74f1e936db3894",
+      "bytes": 2919
     },
     {
       "path": "tests/info-fase-b-isolamento.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 8742,
-      "sha256": "c3bf6b559451727f2b4fa2c5d3f90afdc6dffe777a190968b3873697fe39c305",
-      "sha256_original": "a2c3a428ca069776850e3fae7e1b88fd8ee4bc66d28079edda538bd8cc938c5e"
+      "operacao": "substituir",
+      "sha256": "92d4a61c3c6f4aaab1b573b29b1d7c184b3e21a4a2c690066d10c8329115dad2",
+      "sha256Base": "dc42cb39981ebc82ba5314f7698fefc03bfb659d6b34f6cb0617e562b00c5770",
+      "bytes": 8742
     },
     {
       "path": "tests/info-fase-c-integracao.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 8210,
-      "sha256": "8ba94a22c93a77f9482193319340d63b21a8e60e25ff20160a6098015907ad76",
-      "sha256_original": "ba919e19dda100187dffcde8a40258961324d3855a0d445b39378c43453ad5d9"
+      "operacao": "substituir",
+      "sha256": "bf3fc9099ab84dae2ac394006d94fdc5c817120734cfbfaad835e94c7b0c8fa4",
+      "sha256Base": "b42741bb69cc8f5b620d639381fa199ef6c4e1f6ba42d3d11d7414b0ac6525ed",
+      "bytes": 8210
     },
     {
       "path": "tests/info-lote-inf02-05.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 8582,
-      "sha256": "096587d42dd2554b9fcbe90f5b605b5ad579ca93224239daf74e4972c8d00cbf",
-      "sha256_original": "ecc8dee18f43eff0b04544f55bd76f660d9a672263a1a6e92e8af9be8b96b4d5"
+      "operacao": "substituir",
+      "sha256": "3992391800527e1b24a024b6be94238af6fe7c54440737e194c27034bb5fe118",
+      "sha256Base": "faa77d2f6d37ce1aee21e3f8d113596e3d327d80936443b99a0b71cdf246ffa8",
+      "bytes": 8582
     },
     {
       "path": "tests/info-lote-inf06-09.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 10278,
-      "sha256": "7b885095683b4166346ef28ab5b15d6ae31b575e158fc044e470d7217a64668e",
-      "sha256_original": "4f0c4dac91feeac8f0e306b24575e0ba873e26f8f9eb2ac391ba2c46e05a37d6"
+      "operacao": "substituir",
+      "sha256": "95df05d0f305bf11ef1132dc62c3fb6d2a2968c3dacf626b67a511cf66699bfd",
+      "sha256Base": "26146a85a439a2824226cd2fdf2bf40210d26beee4727d5b2db8378f017657ac",
+      "bytes": 10297
     },
     {
       "path": "tests/info-lote-inf10-13.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 10422,
-      "sha256": "1d8ab11f569f3e33632723eee11e515c405cc17bac493f89e5325b0054caafc5",
-      "sha256_original": "8c5ad149f975bd6beaba67104b2a75a86765316df837016e09b40f6a000a5912"
+      "operacao": "substituir",
+      "sha256": "fb71ac65958e3b440b6b8e2ff064a29dd80fef6791dfc73f311169b6c64a5768",
+      "sha256Base": "38a84cb06d4fe3bc72e292d3b849de55e9984cc7a5cf1b0bf20274eee53bc0d3",
+      "bytes": 10422
     },
     {
       "path": "tests/info-lote-inf14-17.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 11080,
-      "sha256": "48a52d201fe7ed6cafef421bee1c80616e4d889fee74c8fc48125189bfd9641e",
-      "sha256_original": "5a0fbf1839e0e0984b6d9de0407a2f988a34ea3b4dedd6cf7309c3b59ba9655d"
+      "operacao": "substituir",
+      "sha256": "0ccd27eabeec82299f71045a8fb1ff58a5e7f432e54642b01853c367beeeab37",
+      "sha256Base": "c44912af9997304062129e0bdcf36a41cb3461a0e9772a146d83080d363a9665",
+      "bytes": 11080
     },
     {
       "path": "tests/info-lote-inf18-21.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 10884,
-      "sha256": "143469f11cbd1b098d284be42cfd4d14860faa795d5105296467e41d13b62769",
-      "sha256_original": "26ce939f2e30699f3a6eb6f68b1db1ba72db434089e90a67590ea6d45049d10b"
+      "operacao": "substituir",
+      "sha256": "4bcb822e05e3503c195a477f907cf506cde42bcce9d9e0b8034bdec52259bd49",
+      "sha256Base": "1f64ec9376d94ef0efc934dd36e964f0d9eeb102fd9102488953f87ad02c7d3d",
+      "bytes": 10884
     },
     {
       "path": "tests/info-lote-inf22-25.test.mjs",
-      "action": "SUBSTITUIR",
-      "size": 11139,
-      "sha256": "c92d72c4496c244377326c4412f13bac7c2d9913866a58a9b9fa74df8d4cfbe9",
-      "sha256_original": "196f258ba94d1e913fbea880b1dea80b41fa0ac35bc93747a4f85dd08ae95f0d"
+      "operacao": "substituir",
+      "sha256": "ebfe5ddaf5c93d07c9e7b030f372f792738b912e83c028482517d653e9d94135",
+      "sha256Base": "7b878b7d1c3e069515558a830b8742a489a4d8cc50bfb6562b9fe104a07b2ef2",
+      "bytes": 11139
     },
     {
       "path": "tests/info-real-lote01.test.mjs",
-      "action": "ADICIONAR",
-      "size": 8084,
-      "sha256": "ec26e6e493ae4620e4cf7aab36c8791a0d765508025dac65440779a17da4c1d8",
-      "sha256_original": null
+      "operacao": "substituir",
+      "sha256": "6ca5fe975da1c1f9c792eadd2b579fe2af935450d907d84926e4e3ff523b3919",
+      "sha256Base": "26aecbaf0a752f45a9a8e0365eb29b1b376baa9a98294496875499dd19acd7f9",
+      "bytes": 8132
+    },
+    {
+      "path": "tests/info-real-lote02.test.mjs",
+      "operacao": "substituir",
+      "sha256": "ffbb65f6233e403d79864411c00d214c09310b6583d69d5c4e25f1920f9b879e",
+      "sha256Base": "cec694cf851b1fd0a6156de5cd3723025c058ec1a5ad56d69ee1e51e6e261e94",
+      "bytes": 8471
+    },
+    {
+      "path": "tests/info-real-lote03.test.mjs",
+      "operacao": "adicionar",
+      "sha256": "1ba5a7b5b8067442bfe7da2626aa665345a38c450a4228d3d5dcb3f5643026ce",
+      "sha256Base": null,
+      "bytes": 9068
     }
   ]
 }
