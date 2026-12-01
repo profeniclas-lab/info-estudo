@@ -1,0 +1,102 @@
+[
+  {
+    "path": "docs/INFO_REAL_LOTE05_MANIFESTO.json",
+    "sha256": "ea5ab8390034a25a675d9e4a1b5900a98701b0800455782387a7b2c0a48864d1",
+    "bytes": 1294
+  },
+  {
+    "path": "docs/LOTE05_UPLOAD_WEB.md",
+    "sha256": "bbd98fbc31a6d07fa79f44b712503578c06c899744245ddb11abf33280f35958",
+    "bytes": 2168
+  },
+  {
+    "path": "docs/INFO_REAL_LOTE05_RELATORIO.md",
+    "sha256": "36d9cedf7da3d5af8d2fa171fa1eb044373a6feaf873e4b2a55b0674a3917d04",
+    "bytes": 3581
+  },
+  {
+    "path": "tests/info-lote-inf14-17.test.mjs",
+    "sha256": "9077ef47f2b60e3f57d0477f8ea660e8c9cb7138164e522108ddf30f65a7ae18",
+    "bytes": 11080
+  },
+  {
+    "path": "tests/info-fase-c-integracao.test.mjs",
+    "sha256": "b0ec6539b317e46da013cd85a3f40c73e2749fe7e272503b68379a4731bdb294",
+    "bytes": 8210
+  },
+  {
+    "path": "tests/info-lote-inf10-13.test.mjs",
+    "sha256": "aa16b95fb3ec107b7fcf7203ec1294774cd94a29da47c1fbb2ae6ec403958c5c",
+    "bytes": 10422
+  },
+  {
+    "path": "tests/info-lote-inf22-25.test.mjs",
+    "sha256": "25e44d0b6ee804b22bfc940fd7f5937e6ea705c558f4d9509a68ebf6c2609b51",
+    "bytes": 11139
+  },
+  {
+    "path": "tests/info-fase-b-isolamento.test.mjs",
+    "sha256": "6ac7c2a2cd4ed5621dca5f28fd82433856084fc7409b7101716d15390ae0a5dc",
+    "bytes": 8742
+  },
+  {
+    "path": "tests/info-lote-inf06-09.test.mjs",
+    "sha256": "05eb26bc73982238c25c23e5561830a77e6182e3bc5e9e2e470acfe96a58ed14",
+    "bytes": 10297
+  },
+  {
+    "path": "tests/info-real-lote04-integracao.test.mjs",
+    "sha256": "45a39e440a43a3321193651c74612c90cc7a87df42d0b0b2331a0c1bcc52a13d",
+    "bytes": 4578
+  },
+  {
+    "path": "tests/info-real-lote03.test.mjs",
+    "sha256": "466ecd1316a0846262b9a71ff159d6588f6cd590172e7273fe3905d7030c3a6f",
+    "bytes": 9116
+  },
+  {
+    "path": "tests/info-lote-inf18-21.test.mjs",
+    "sha256": "406717b0ee388d9f2c7492aed71f835b61fdabbae720befb9b3edaeb68dda21c",
+    "bytes": 10884
+  },
+  {
+    "path": "tests/info-real-lote02.test.mjs",
+    "sha256": "19e743f7ef12116d7ea8a6af36ed8c5c991dcc8fa221238ad9c94d6125ff457b",
+    "bytes": 8506
+  },
+  {
+    "path": "tests/info-real-lote01.test.mjs",
+    "sha256": "6b524c897056a1a7bacf636a660d47e95c5da1f22eef591a0c8b3426e5c7289f",
+    "bytes": 8135
+  },
+  {
+    "path": "tests/info-real-lote05.test.mjs",
+    "sha256": "25cbeb93ded6a44e3937491074ad34e865385cb4137f8f450883db1b599263fe",
+    "bytes": 7411
+  },
+  {
+    "path": "tests/info-lote-inf02-05.test.mjs",
+    "sha256": "b0a77967cd70df1cefd0208cf59c9a3ca993b13484dc27770ad912f85f11242a",
+    "bytes": 8582
+  },
+  {
+    "path": "assets/questoes-reais/lote-05/unifae-2026-q20.png",
+    "sha256": "35615d23c6bd7e969f9680f33710fb1c8ea0be0363a8702120c8fdeaa5565f73",
+    "bytes": 17306
+  },
+  {
+    "path": "assets/questoes-reais/lote-05/unifae-2026-q19.png",
+    "sha256": "fd574dc23910996883d5d0752d662dceac6fee6a0e019a2ef03e5082a0dc8b6a",
+    "bytes": 21091
+  },
+  {
+    "path": "js/data/questions.js",
+    "sha256": "7ed79eec5e47176611da05bc1a6a0281a979c2ae628406a5cec549bc07334e6b",
+    "bytes": 3153
+  },
+  {
+    "path": "js/data/informatica/questoes-reais-lote-05.js",
+    "sha256": "69658e49ddef941b68e6ca06ffc96721be2016036f07e23e4b670b9846defd1c",
+    "bytes": 65155
+  }
+]

@@ -30,7 +30,7 @@ test('Matriz final: 25 módulos, 125 subtópicos, todos disponíveis',()=>{
  assert.equal(MODULES.length,25);assert.equal(PENDING_MODULES.length,0);
  assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:25},(_,i)=>`INF-${String(i+1).padStart(2,'0')}`));
  assert.deepEqual(validateCatalog(),[]);
- assert.equal(QUESTIONS.length,562);assert.equal(Object.keys(LESSONS).length,125);assert.equal(Object.keys(DIAGNOSTICS).length,25);
+ assert.equal(QUESTIONS.length,578);assert.equal(Object.keys(LESSONS).length,125);assert.equal(Object.keys(DIAGNOSTICS).length,25);
 });
 test('Vinte aulas com objetivos, explicações extensas, exemplos e recuperação ativa',()=>{
  const seen=new Set();
@@ -51,7 +51,7 @@ test('Diagnósticos: exatamente cinco cartões de frente/verso vinculados por m�
  assert.equal(new Set(questions).size,20);
 });
 test('80 questões válidas por IDs estáveis, comentários individuais e sete formatos',()=>{
- assert.equal(newQs.length,80);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,562);
+ assert.equal(newQs.length,80);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,578);
  for(const mid of mids){const module=getModuleById(mid),qs=authorialForModule(mid);
   assert.equal(qs.length,20);assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),types);
   for(const topic of module.subtopics){const four=qs.filter(q=>q.subtopicId===topic.id);
@@ -126,11 +126,11 @@ test('Simulado completo de 20 questões por módulo e histórico preservado',()=
   assert.ok(validateStateForSaving(state));assert.equal(closeSimulado(state),true);
  }
 });
-test('Banco: 562 questões e filtros limitados aos existentes, com origem adicionada',()=>{
+test('Banco: 578 questões e filtros limitados aos existentes, com origem adicionada',()=>{
  const state=createInitialState(),element={innerHTML:''};renderQuestionBank(element,state);
  for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(state,key,state.progress.questionBank.filter[key]));
  for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(state,key,'todas'),false);
- assert.ok(element.innerHTML.includes('Não respondidas'));assert.ok(startBankSession(state));assert.equal(state.progress.questionBank.session.ids.length,562);
+ assert.ok(element.innerHTML.includes('Não respondidas'));assert.ok(startBankSession(state));assert.equal(state.progress.questionBank.session.ids.length,578);
 });
 test('Backup reconhece INF-25 e rejeita IDs de Português/Administração',()=>{
  const state=createInitialState();state.progress.modules['INF-25']={started:true};state.progress.questionHistory['Q-INF-25-005-04']={attempts:[]};

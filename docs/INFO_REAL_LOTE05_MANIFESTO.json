@@ -1,0 +1,37 @@
+{
+  "lote": 5,
+  "prova": {
+    "FAFIPA": 9,
+    "UNIFAP": 5,
+    "UNIFAE": 5
+  },
+  "recebidas": 19,
+  "aproveitadas": 16,
+  "pendentes": [
+    {
+      "identificacao": "FAFIPA-2026-13",
+      "motivo": "Conteúdo de aprendizado de máquina fora dos 25 módulos e 125 subtópicos; aguardando autorização curricular.",
+      "gabaritoInformado": "A"
+    },
+    {
+      "identificacao": "FAFIPA-2026-16",
+      "motivo": "Conteúdo de aprendizado de máquina fora dos 25 módulos e 125 subtópicos; aguardando autorização curricular.",
+      "gabaritoInformado": "B"
+    },
+    {
+      "identificacao": "FAFIPA-2026-18",
+      "motivo": "Conteúdo de aprendizado de máquina fora dos 25 módulos e 125 subtópicos; aguardando autorização curricular.",
+      "gabaritoInformado": "B"
+    }
+  ],
+  "imagens": [
+    "assets/questoes-reais/lote-05/unifae-2026-q19.png",
+    "assets/questoes-reais/lote-05/unifae-2026-q20.png"
+  ],
+  "gabaritosDivergentes": [],
+  "avisos": [
+    "Resolução independente fundada no conteúdo TXT e nas imagens fornecidas; não houve verificação dos PDFs completos.",
+    "Não foi realizada auditoria de duplicações de conteúdo; IDs são únicos e novos.",
+    "Direitos das imagens originais para publicação pública pendentes de verificação."
+  ]
+}
