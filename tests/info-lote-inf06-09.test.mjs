@@ -50,7 +50,7 @@ test('20 diagnósticos explicativos completos, um por subtópico',()=>{
  }
 });
 test('80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos',()=>{
- assert.equal(QUESTIONS.length,513);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,513);
+ assert.equal(QUESTIONS.length,523);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,523);
  for(const mid of mids){
   const qs=authorialForModule(mid),m=MODULES.find(x=>x.id===mid);
   assert.equal(qs.length,20,mid);
@@ -122,7 +122,7 @@ test('Simulados selecionam 20 questões distintas por módulo e corrigem respost
   const s=createInitialState();assert.ok(startSimulado(s,`modulo:${mid}`,20).ok);
   const a=s.progress.simulados.active;assert.equal(a.ids.length,20);
   assert.equal(new Set(a.ids).size,20);
-  for(const id of a.ids){assert.ok(id.startsWith(`Q-${mid}-`));assert.equal(answerSimulado(s,id,QUESTIONS.find(q=>q.id===id).answer),true);}
+  for(const id of a.ids){assert.equal(QUESTIONS.find(q=>q.id===id)?.moduleId,mid);assert.equal(answerSimulado(s,id,QUESTIONS.find(q=>q.id===id).answer),true);}
   assert.equal(finishSimulado(s),true);assert.equal(s.progress.simulados.active.correct,20);assert.equal(s.progress.simulados.active.score,100);
   assert.ok(validateStateForSaving(s));assert.equal(closeSimulado(s),true);
  }
@@ -132,7 +132,7 @@ test('Banco preserva filtros existentes, inclui origem, sem subtópico/formato',
  for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
  for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
  assert.ok(main.innerHTML.includes('Não respondidas'));assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,513);
+ assert.equal(s.progress.questionBank.session.ids.length,523);
 });
 test('Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados',()=>{
  const s=createInitialState();s.progress.modules['INF-09']={started:true};s.progress.questionHistory['Q-INF-09-005-04']={attempts:[]};

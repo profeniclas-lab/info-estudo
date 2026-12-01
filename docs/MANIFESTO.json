@@ -1,0 +1,96 @@
+{
+  "lote": "INFO-ESTUDO REAL Lote 02",
+  "baseCommit": "b44c8efff6fdf047624ab66d37fc247ebaf25cb3",
+  "questoesRecebidas": 90,
+  "questoesInformatica": 10,
+  "questoesPrevistasAposInstalar": 523,
+  "reaisPorLote": {
+    "Lote 01": 13,
+    "Lote 02": 10
+  },
+  "testesEspecificos": {
+    "passaram": 128,
+    "falharam": 0
+  },
+  "testesGlobais": {
+    "passaram": 169,
+    "falharam": 17,
+    "observacao": "Falhas preexistentes em testes PT"
+  },
+  "arquivosDeCodigo": [
+    "js/data/informatica/questoes-reais-lote-02.js",
+    "js/data/questions.js",
+    "tests/info-fase-b-isolamento.test.mjs",
+    "tests/info-fase-c-integracao.test.mjs",
+    "tests/info-lote-inf02-05.test.mjs",
+    "tests/info-lote-inf06-09.test.mjs",
+    "tests/info-lote-inf10-13.test.mjs",
+    "tests/info-lote-inf14-17.test.mjs",
+    "tests/info-lote-inf18-21.test.mjs",
+    "tests/info-lote-inf22-25.test.mjs",
+    "tests/info-real-lote01.test.mjs",
+    "tests/info-real-lote02.test.mjs"
+  ],
+  "artefatos": [
+    {
+      "path": "js/data/informatica/questoes-reais-lote-02.js",
+      "sha256": "1dfaafe0d2030a852db317b40d07b9edbd1a317651dfef0000c208c1dcadf78c",
+      "bytes": 46132
+    },
+    {
+      "path": "js/data/questions.js",
+      "sha256": "836a06fe5fbc34cbdd11610750ddcca1f7c338dcfb0c7414ea74f1e936db3894",
+      "bytes": 2802
+    },
+    {
+      "path": "tests/info-fase-b-isolamento.test.mjs",
+      "sha256": "dc42cb39981ebc82ba5314f7698fefc03bfb659d6b34f6cb0617e562b00c5770",
+      "bytes": 8742
+    },
+    {
+      "path": "tests/info-fase-c-integracao.test.mjs",
+      "sha256": "b42741bb69cc8f5b620d639381fa199ef6c4e1f6ba42d3d11d7414b0ac6525ed",
+      "bytes": 8210
+    },
+    {
+      "path": "tests/info-lote-inf02-05.test.mjs",
+      "sha256": "faa77d2f6d37ce1aee21e3f8d113596e3d327d80936443b99a0b71cdf246ffa8",
+      "bytes": 8582
+    },
+    {
+      "path": "tests/info-lote-inf06-09.test.mjs",
+      "sha256": "26146a85a439a2824226cd2fdf2bf40210d26beee4727d5b2db8378f017657ac",
+      "bytes": 10297
+    },
+    {
+      "path": "tests/info-lote-inf10-13.test.mjs",
+      "sha256": "38a84cb06d4fe3bc72e292d3b849de55e9984cc7a5cf1b0bf20274eee53bc0d3",
+      "bytes": 10422
+    },
+    {
+      "path": "tests/info-lote-inf14-17.test.mjs",
+      "sha256": "c44912af9997304062129e0bdcf36a41cb3461a0e9772a146d83080d363a9665",
+      "bytes": 11080
+    },
+    {
+      "path": "tests/info-lote-inf18-21.test.mjs",
+      "sha256": "1f64ec9376d94ef0efc934dd36e964f0d9eeb102fd9102488953f87ad02c7d3d",
+      "bytes": 10884
+    },
+    {
+      "path": "tests/info-lote-inf22-25.test.mjs",
+      "sha256": "7b878b7d1c3e069515558a830b8742a489a4d8cc50bfb6562b9fe104a07b2ef2",
+      "bytes": 11139
+    },
+    {
+      "path": "tests/info-real-lote01.test.mjs",
+      "sha256": "26aecbaf0a752f45a9a8e0365eb29b1b376baa9a98294496875499dd19acd7f9",
+      "bytes": 8132
+    },
+    {
+      "path": "tests/info-real-lote02.test.mjs",
+      "sha256": "cec694cf851b1fd0a6156de5cd3723025c058ec1a5ad56d69ee1e51e6e261e94",
+      "bytes": 8447
+    }
+  ]
+}

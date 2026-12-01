@@ -132,7 +132,7 @@ test('Catálogo INF: 25 módulos disponíveis, nenhum planejado pendente e nenhu
   assert.deepEqual(Object.keys(AREAS),['INFO']);
   assert.deepEqual(MODULES.map(x=>x.id),['INF-01','INF-02','INF-03','INF-04','INF-05','INF-06','INF-07','INF-08','INF-09','INF-10','INF-11','INF-12','INF-13','INF-14','INF-15','INF-16','INF-17','INF-18','INF-19','INF-20','INF-21','INF-22','INF-23','INF-24','INF-25']);
   assert.equal(PENDING_MODULES.length,0);
-  assert.equal(QUESTIONS.length,513);
+  assert.equal(QUESTIONS.length,523);
   assert.equal(Object.keys(LESSONS).length,125);
   assert.deepEqual(Object.keys(DIAGNOSTICS),['INF-01','INF-02','INF-03','INF-04','INF-05','INF-06','INF-07','INF-08','INF-09','INF-10','INF-11','INF-12','INF-13','INF-14','INF-15','INF-16','INF-17','INF-18','INF-19','INF-20','INF-21','INF-22','INF-23','INF-24','INF-25']);
   assert.deepEqual(validateCatalog(),[]);

@@ -1,0 +1,11 @@
+node --test tests/info*.mjs
+# tests 128
+# pass 128
+# fail 0
+
+node --test tests/*.mjs
+# tests 186
+# pass 169
+# fail 17 (suites legadas PT)
+
+node --check para 245 arquivos JS: OK

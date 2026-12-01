@@ -61,8 +61,8 @@ test('Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro mód
 });
 
 test('80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos',()=>{
- assert.equal(QUESTIONS.length,513);
- const ids=new Set(QUESTIONS.map(q=>q.id));assert.equal(ids.size,513);
+ assert.equal(QUESTIONS.length,523);
+ const ids=new Set(QUESTIONS.map(q=>q.id));assert.equal(ids.size,523);
  for(const id of mids){
   const m=MODULES.find(x=>x.id===id),qs=authorialForModule(id);
   assert.equal(qs.length,20,id);
