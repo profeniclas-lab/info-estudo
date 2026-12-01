@@ -7,6 +7,7 @@ import { recordBankReview } from '../core/review-events.js';
 import { questionsForModule } from '../data/questions.js';
 import { matchesQuestionStatus, countQuestionStatuses, QUESTION_STATUS_OPTIONS } from '../core/question-status.js';
 
+import { renderQuestionMedia, renderTechnicalNote } from '../core/question-media.js';
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
   ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const shuffle = values => {
@@ -276,6 +277,8 @@ function renderAnswer(main, session) {
     ${q.concept ? `<div class="qb-explain-extra"><h4>Conceito principal</h4><p>${esc(q.concept)}</p></div>` : ''}
     ${q.trap ? `<div class="qb-explain-extra"><h4>Atenção à pegadinha</h4><p>${esc(q.trap)}</p></div>` : ''}
     ${q.newExample ? `<div class="qb-explain-extra"><h4>Exemplo adicional</h4><p>${esc(q.newExample)}</p></div>` : ''}
+    ${q.examTip ? `<div class="qb-explain-extra"><h4>Dica de prova</h4><p>${esc(q.examTip)}</p></div>` : ''}
+    ${q.challenge ? `<div class="qb-explain-extra"><h4>Desafio</h4><p>${esc(q.challenge)}</p></div>` : ''}
   </section>` : '';
 
   main.innerHTML = `<section class="module-detail qb-page qb-session" aria-labelledby="qb-session-title">
@@ -298,6 +301,7 @@ function renderAnswer(main, session) {
         ${q.difficulty ? `<span>${esc(difficultyLabels[q.difficulty] || q.difficulty)}</span>` : ''}</div>
       ${isReal(q) ? `<p class="qb-question-help"><strong>Prova:</strong> ${esc(q.prova||'Cargo não informado')} · ${esc(q.orgao||'Órgão não informado')}${q.numeroQuestao?` · Questão ${esc(q.numeroQuestao)}`:''}</p>`:''}
       <h1 id="qb-session-title" class="qb-question-title">${esc(q.stem)}</h1>
+      ${renderQuestionMedia(q,esc)}
       <div class="qb-question-help">${answered ? 'Resposta registrada. Consulte a correção abaixo.' : 'Escolha uma alternativa para ver a correção.'}</div>
       <div class="qb-options" role="group" aria-label="Alternativas">
         ${order.map((original, position) => {

@@ -42,16 +42,16 @@ const expected={
  'UNIFAE-2026-18':['A','INF-23','INF-23-002']
 };
 
-test('Acervo Lote 03: 500 autorais + 13 reais L1 + 10 reais L2 + 24 reais L3 = 547',()=>{
- assert.equal(QUESTIONS.length,547);
+test('Acervo Lote 03: 500 autorais + 13 reais L1 + 10 reais L2 + 24 reais L3 = 562',()=>{
+ assert.equal(QUESTIONS.length,562);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,500);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,47);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,62);
  assert.equal(INF_REAL_LOTE_01_QUESTIONS.length,13);
  assert.equal(INF_REAL_LOTE_02_QUESTIONS.length,10);
  assert.equal(L3.length,24);
  assert.equal(Object.keys(expected).length,24);
- assert.deepEqual(QUESTIONS.slice(-24).map(q=>q.id),L3.map(q=>q.id));
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,547);
+ assert.deepEqual(QUESTIONS.filter(q=>L3.includes(q)).map(q=>q.id),L3.map(q=>q.id));
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,562);
 });
 
 test('24 itens por prova: gabaritos transcritos, módulos e subtópicos válidos',()=>{
@@ -128,8 +128,8 @@ test('Símbolo AutoSoma preserva gabarito A e alerta de transcrição só após 
  assert.ok(validateStateForSaving(s));
 });
 
-test('Filtros de origem preservam 500 autorais, 47 reais, 547 ambas',()=>{
- for(const [origem,count] of [['autoral',500],['real',47],['ambas',547]]){
+test('Filtros de origem preservam 500 autorais, 62 reais, 562 ambas',()=>{
+ for(const [origem,count] of [['autoral',500],['real',62],['ambas',562]]){
   const s=createInitialState(),main=blank();
   assert.ok(updateBankFilter(s,'origem',origem));
   renderQuestionBank(main,s);
@@ -154,14 +154,14 @@ test('Exercícios dos 25 módulos mantêm 10 médias e 6 difíceis só autorais'
 test('Simulado de INF-03 aceita novas questões REAIS e corrige sem alterar o gabarito',()=>{
  const idsWanted=L3.filter(q=>q.moduleId==='INF-03').map(q=>q.id);
  const pool=questionsForModule('INF-03');
- assert.equal(pool.length,27);
- const s=createInitialState();assert.ok(startSimulado(s,'modulo:INF-03','27').ok);
+ assert.equal(pool.length,30);
+ const s=createInitialState();assert.ok(startSimulado(s,'modulo:INF-03','30').ok);
  const ids=s.progress.simulados.active.ids;
- assert.equal(ids.length,27);
+ assert.equal(ids.length,30);
  assert.ok(idsWanted.every(id=>ids.includes(id)));
  for(const id of ids)assert.ok(answerSimulado(s,id,byId.get(id).answer),id);
  assert.ok(finishSimulado(s));
- assert.equal(s.progress.simulados.history.at(-1).correct,27);
+ assert.equal(s.progress.simulados.history.at(-1).correct,30);
  assert.ok(inspectProgressIdentity(s).ok);assert.ok(validateStateForSaving(s));
 });
 

@@ -1,0 +1,32 @@
+{
+  "lote": "04",
+  "status": "PREPARADO_NAO_INTEGRADO",
+  "commit_base": "15802b17a30cb37cc5a2d606f25a9842316fb1f9",
+  "questoes_recebidas": 15,
+  "questoes_informatica": 15,
+  "questoes_preparadas": 15,
+  "figuras_recebidas": 2,
+  "vinculos_figuras": 3,
+  "gabaritos_divergentes": 0,
+  "total_anterior": 547,
+  "total_previsto_apos_integracao": 562,
+  "ids": [
+    "Q-REAL-INF-CRT-RS-2026-036",
+    "Q-REAL-INF-CRT-RS-2026-037",
+    "Q-REAL-INF-CRT-RS-2026-038",
+    "Q-REAL-INF-CRT-RS-2026-039",
+    "Q-REAL-INF-CRT-RS-2026-040",
+    "Q-REAL-INF-CEFET-MG-2026-021",
+    "Q-REAL-INF-CEFET-MG-2026-022",
+    "Q-REAL-INF-CEFET-MG-2026-023",
+    "Q-REAL-INF-CEFET-MG-2026-024",
+    "Q-REAL-INF-CEFET-MG-2026-025",
+    "Q-REAL-INF-CRA-MG-2026-016",
+    "Q-REAL-INF-CRA-MG-2026-017",
+    "Q-REAL-INF-CRA-MG-2026-018",
+    "Q-REAL-INF-CRA-MG-2026-019",
+    "Q-REAL-INF-CRA-MG-2026-020"
+  ],
+  "conferiuPDF": false,
+  "direitosImagens": "PENDENTE_VERIFICACAO"
+}
