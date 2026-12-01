@@ -12,9 +12,9 @@ import { INF_01_QUESTIONS } from '../js/data/informatica/inf-01-questions.js';
 const diagnostics = [INF_01_DIAGNOSTICS, INF_02_DIAGNOSTICS, INF_03_DIAGNOSTICS, INF_04_DIAGNOSTICS, INF_05_DIAGNOSTICS];
 const modules = MATRIZ_CURRICULAR_INFO;
 const ids = new Set();
-test('25 módulos e 125 subtópicos planejados', () => {
- assert.equal(modules.length,25);
- assert.equal(modules.reduce((n,m)=>n+m.subtopics.length,0),125);
+test('26 módulos e 130 subtópicos planejados', () => {
+ assert.equal(modules.length,26);
+ assert.equal(modules.reduce((n,m)=>n+m.subtopics.length,0),130);
 });
 test('IDs, área e status consistentes; nada publicado como disponível', () => {
  for(const [i,m] of modules.entries()) {
@@ -49,7 +49,7 @@ test('Perguntas e respostas diagnósticas não repetidas',()=>{
 });
 test('Matriz mantém meta matemática: 4 questões por subtópico',()=>{
  const topics=modules.flatMap(m=>m.subtopics);
- assert.equal(topics.length*4,500);
+ assert.equal(topics.length*4,520);
  assert.equal(modules.slice(0,5).reduce((s,m)=>s+m.subtopics.length*4,0),100);
 });
 

@@ -23,15 +23,15 @@ const types=['ce','vf','afirmacoes','associacao','lacunas','classica','exceto'].
 const audit=JSON.parse(readFileSync(new URL('../docs/FASE_C_INF06_09_GABARITOS.json',import.meta.url),'utf8'));
 const envelope=s=>({format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:s.schemaVersion,state:s});
 
-test('Catálogo: 25 módulos previstos e todos publicados',()=>{
- assert.equal(ALL_PLANNED_MODULES.length,25);
- assert.equal(ALL_PLANNED_MODULES.reduce((n,m)=>n+m.subtopics.length,0),125);
- assert.equal(MODULES.length,25);assert.equal(PENDING_MODULES.length,0);
- assert.deepEqual(MODULES.map(x=>x.id),Array.from({length:25},(_,i)=>`INF-${String(i+1).padStart(2,'0')}`));
+test('Catálogo: 26 módulos previstos e todos publicados',()=>{
+ assert.equal(ALL_PLANNED_MODULES.length,26);
+ assert.equal(ALL_PLANNED_MODULES.reduce((n,m)=>n+m.subtopics.length,0),130);
+ assert.equal(MODULES.length,26);assert.equal(PENDING_MODULES.length,0);
+ assert.deepEqual(MODULES.map(x=>x.id),Array.from({length:26},(_,i)=>`INF-${String(i+1).padStart(2,'0')}`));
  assert.deepEqual(validateCatalog(),[]);assert.equal(Boolean(LESSONS['INF-22-001']),true);
 });
 test('20 aulas aprofundadas, uma por subtópico, com campos completos e material único',()=>{
- assert.equal(Object.keys(LESSONS).length,125);
+ assert.equal(Object.keys(LESSONS).length,130);
  for(const mid of mids){
   const m=MODULES.find(x=>x.id===mid);assert.ok(m);
   for(const topic of m.subtopics){
@@ -50,7 +50,7 @@ test('20 diagnósticos explicativos completos, um por subtópico',()=>{
  }
 });
 test('80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos',()=>{
- assert.equal(QUESTIONS.length,593);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,593);
+ assert.equal(QUESTIONS.length,613);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,613);
  for(const mid of mids){
   const qs=authorialForModule(mid),m=MODULES.find(x=>x.id===mid);
   assert.equal(qs.length,20,mid);
@@ -132,7 +132,7 @@ test('Banco preserva filtros existentes, inclui origem, sem subtópico/formato',
  for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
  for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
  assert.ok(main.innerHTML.includes('Não respondidas'));assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,593);
+ assert.equal(s.progress.questionBank.session.ids.length,613);
 });
 test('Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados',()=>{
  const s=createInitialState();s.progress.modules['INF-09']={started:true};s.progress.questionHistory['Q-INF-09-005-04']={attempts:[]};

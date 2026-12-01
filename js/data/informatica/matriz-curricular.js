@@ -951,5 +951,44 @@ export const MATRIZ_CURRICULAR_INFO = Object.freeze([
       }
     ],
     "status": "planejado"
+  },
+  {
+    "id": "INF-26",
+    "area": "INFO",
+    "title": "Inteligência Artificial e aplicações no serviço público",
+    "priority": "alta",
+    "objective": "Compreender conceitos de IA, uso de ferramentas, aprendizagem de máquina e riscos em rotinas administrativas de nível médio.",
+    "prerequisites": [
+      "INF-01",
+      "INF-20"
+    ],
+    "subtopics": [
+      {
+        "id": "INF-26-001",
+        "title": "Fundamentos de IA e aplicações administrativas",
+        "priority": "alta"
+      },
+      {
+        "id": "INF-26-002",
+        "title": "Aprendizado de máquina, redes neurais e deep learning",
+        "priority": "alta"
+      },
+      {
+        "id": "INF-26-003",
+        "title": "IA generativa, modelos de linguagem e prompts",
+        "priority": "alta"
+      },
+      {
+        "id": "INF-26-004",
+        "title": "Confiabilidade, vieses, alucinações e desinformação",
+        "priority": "alta"
+      },
+      {
+        "id": "INF-26-005",
+        "title": "Ética, privacidade e uso responsável no serviço público",
+        "priority": "alta"
+      }
+    ],
+    "status": "planejado"
   }
 ]);
