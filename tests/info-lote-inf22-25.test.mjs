@@ -6,6 +6,9 @@ import { MODULES, ALL_PLANNED_MODULES, PENDING_MODULES, getModuleById, validateC
 import { LESSONS } from '../js/data/lessons.js';
 import { DIAGNOSTICS, getDiagnosticCards } from '../js/data/diagnostics.js';
 import { QUESTIONS, questionsForModule } from '../js/data/questions.js';
+const AUTHORIAL_QUESTIONS = QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA');
+const authorialForModule = id => AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
+
 import { createInitialState } from '../js/core/state.js';
 import { createExerciseSession, answerExercise, assessExercise } from '../js/features/exercises.js';
 import { startSimulado, answerSimulado, finishSimulado, closeSimulado } from '../js/features/simulados.js';
@@ -17,7 +20,7 @@ import { STORAGE_KEY } from '../js/core/storage.js';
 import { validateStateForSaving } from '../js/core/storage-safety.js';
 const mids=['INF-22','INF-23','INF-24','INF-25'];
 const types=['ce','vf','afirmacoes','associacao','lacunas','classica','exceto'].sort();
-const newQs=mids.flatMap(questionsForModule);
+const newQs=mids.flatMap(authorialForModule);
 const audit=JSON.parse(readFileSync(new URL('../docs/FASE_C_INF22_25_GABARITOS.json',import.meta.url),'utf8'));
 const envelope=state=>({format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:state.schemaVersion,state});
 
@@ -27,7 +30,7 @@ test('Matriz final: 25 módulos, 125 subtópicos, todos disponíveis',()=>{
  assert.equal(MODULES.length,25);assert.equal(PENDING_MODULES.length,0);
  assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:25},(_,i)=>`INF-${String(i+1).padStart(2,'0')}`));
  assert.deepEqual(validateCatalog(),[]);
- assert.equal(QUESTIONS.length,500);assert.equal(Object.keys(LESSONS).length,125);assert.equal(Object.keys(DIAGNOSTICS).length,25);
+ assert.equal(QUESTIONS.length,513);assert.equal(Object.keys(LESSONS).length,125);assert.equal(Object.keys(DIAGNOSTICS).length,25);
 });
 test('Vinte aulas com objetivos, explicações extensas, exemplos e recuperação ativa',()=>{
  const seen=new Set();
@@ -48,8 +51,8 @@ test('Diagnósticos: exatamente cinco cartões de frente/verso vinculados por m�
  assert.equal(new Set(questions).size,20);
 });
 test('80 questões válidas por IDs estáveis, comentários individuais e sete formatos',()=>{
- assert.equal(newQs.length,80);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,500);
- for(const mid of mids){const module=getModuleById(mid),qs=questionsForModule(mid);
+ assert.equal(newQs.length,80);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,513);
+ for(const mid of mids){const module=getModuleById(mid),qs=authorialForModule(mid);
   assert.equal(qs.length,20);assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),types);
   for(const topic of module.subtopics){const four=qs.filter(q=>q.subtopicId===topic.id);
    assert.equal(four.length,4,topic.id);assert.deepEqual(four.map(q=>q.difficulty),['media','media','dificil','dificil']);assert.equal(four[0].type,'ce');
@@ -98,7 +101,7 @@ test('Associações usam mapeamento conferido no enunciado',()=>{
  }
 });
 test('80 sessões de prática: 10 médias e 6 difíceis sem repetição e ordem íntegra',()=>{
- for(const mid of mids){const m=new Map(questionsForModule(mid).map(q=>[q.id,q]));
+ for(const mid of mids){const m=new Map(authorialForModule(mid).map(q=>[q.id,q]));
   for(let i=0;i<20;i++){const state=createInitialState();assert.equal(createExerciseSession(state,mid),true);
    const s=state.progress.exercises[mid];assert.equal(s.ids.length,16);assert.equal(new Set(s.ids).size,16);
    assert.equal(s.ids.filter(id=>m.get(id).difficulty==='media').length,10);
@@ -123,11 +126,11 @@ test('Simulado completo de 20 questões por módulo e histórico preservado',()=
   assert.ok(validateStateForSaving(state));assert.equal(closeSimulado(state),true);
  }
 });
-test('Banco: 500 questões e filtros limitados aos existentes, sem novos filtros',()=>{
+test('Banco: 513 questões e filtros limitados aos existentes, com origem adicionada',()=>{
  const state=createInitialState(),element={innerHTML:''};renderQuestionBank(element,state);
- for(const key of ['area','moduleId','difficulty','situation','limit'])assert.ok(updateBankFilter(state,key,state.progress.questionBank.filter[key]));
- for(const key of ['origem','tipo','subtopicId','format','source'])assert.equal(updateBankFilter(state,key,'todas'),false);
- assert.ok(element.innerHTML.includes('Não respondidas'));assert.ok(startBankSession(state));assert.equal(state.progress.questionBank.session.ids.length,500);
+ for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(state,key,state.progress.questionBank.filter[key]));
+ for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(state,key,'todas'),false);
+ assert.ok(element.innerHTML.includes('Não respondidas'));assert.ok(startBankSession(state));assert.equal(state.progress.questionBank.session.ids.length,513);
 });
 test('Backup reconhece INF-25 e rejeita IDs de Português/Administração',()=>{
  const state=createInitialState();state.progress.modules['INF-25']={started:true};state.progress.questionHistory['Q-INF-25-005-04']={attempts:[]};

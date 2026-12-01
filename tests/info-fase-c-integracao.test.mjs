@@ -7,6 +7,9 @@ import { ALL_PLANNED_MODULES, MODULES, PENDING_MODULES, validateCatalog } from '
 import { LESSONS } from '../js/data/lessons.js';
 import { getDiagnosticCards } from '../js/data/diagnostics.js';
 import { QUESTIONS, questionsForModule } from '../js/data/questions.js';
+const AUTHORIAL_QUESTIONS = QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA');
+const authorialForModule = id => AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
+
 import { createExerciseSession } from '../js/features/exercises.js';
 import { startSimulado, finishSimulado } from '../js/features/simulados.js';
 import { renderModuleDetail } from '../js/features/module-detail.js';
@@ -32,15 +35,15 @@ test('Catálogo publicado: INF-01 a INF-25 completos; 25 módulos disponíveis',
  assert.deepEqual(validateCatalog(),[]);
  assert.equal(Object.keys(LESSONS).length,125);
  assert.equal(getDiagnosticCards(MODULES[0]).length,5);
- assert.equal(QUESTIONS.length,500);
- assert.equal(questionsForModule('INF-02').length,20);
- assert.equal(questionsForModule('INF-22').length,20);
+ assert.equal(QUESTIONS.length,513);
+ assert.equal(authorialForModule('INF-02').length,20);
+ assert.equal(authorialForModule('INF-22').length,20);
  for(const m of PENDING_MODULES) assert.ok(!MODULES.some(x=>x.id===m.id));
 });
 
 test('Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORAL correta',()=>{
  const ids=new Set();
- for(const q of QUESTIONS){
+ for(const q of AUTHORIAL_QUESTIONS){
   assert.ok(!ids.has(q.id));ids.add(q.id);
   assert.ok(MODULES.some(m=>m.id===q.moduleId && m.subtopics.some(t=>t.id===q.subtopicId)));
   assert.ok(q.tipo==='AUTORAL');assert.equal(q.origem,'AUTORAL_INEDITA');
@@ -48,7 +51,7 @@ test('Questões integradas: 4 por subtópico, gabaritos válidos e origem AUTORA
   assert.equal(q.options.length,q.optionComments.length);
  }
  for(const sub of MODULES[0].subtopics){
-  const a=QUESTIONS.filter(q=>q.subtopicId===sub.id);
+  const a=AUTHORIAL_QUESTIONS.filter(q=>q.subtopicId===sub.id);
   assert.equal(a.length,4);
   assert.equal(a.filter(q=>q.difficulty==='media').length,2);
   assert.equal(a.filter(q=>q.difficulty==='dificil').length,2);
@@ -116,18 +119,18 @@ test('Module-detail: somente aproveitamento no topo; indicadores e desempenho no
  assert.ok(!summaryChunk.includes('Diagnóstico')&&!summaryChunk.includes('Banco de Questões'));
 });
 
-test('Banco preservado sem filtros de origem/subtópico/formato',()=>{
+test('Banco preservado com filtro de origem, sem subtópico/formato',()=>{
  const s=createInitialState(),main={innerHTML:''};
  renderQuestionBank(main,s);
  assert.ok(main.innerHTML.includes('Banco de Questões'));
  assert.ok(main.innerHTML.includes('Não respondidas'));
- for(const key of ['area','moduleId','difficulty','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
- for(const key of ['origem','tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
- assert.ok(!main.innerHTML.includes('data-bank-filter="origem"'));
+ for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
+ for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
+ assert.ok(main.innerHTML.includes('data-bank-quick="origem"'));
  assert.ok(!main.innerHTML.includes('data-bank-filter="subtopicId"'));
  assert.ok(!main.innerHTML.includes('data-bank-filter="type"'));
  assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,500);
+ assert.equal(s.progress.questionBank.session.ids.length,513);
  assert.ok(validateStateForSaving(s));
 });
 

@@ -6,6 +6,9 @@ import {MODULES, PENDING_MODULES, ALL_PLANNED_MODULES, validateCatalog} from '..
 import {LESSONS} from '../js/data/lessons.js';
 import {DIAGNOSTICS, getDiagnosticCards} from '../js/data/diagnostics.js';
 import {QUESTIONS, questionsForModule} from '../js/data/questions.js';
+const AUTHORIAL_QUESTIONS = QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA');
+const authorialForModule = id => AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
+
 import {createInitialState} from '../js/core/state.js';
 import {createExerciseSession, answerExercise, assessExercise} from '../js/features/exercises.js';
 import {startSimulado, answerSimulado, finishSimulado, closeSimulado} from '../js/features/simulados.js';
@@ -47,9 +50,9 @@ test('20 diagnósticos explicativos completos, um por subtópico',()=>{
  }
 });
 test('80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos',()=>{
- assert.equal(QUESTIONS.length,500);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,500);
+ assert.equal(QUESTIONS.length,513);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,513);
  for(const mid of mids){
-  const qs=questionsForModule(mid),m=MODULES.find(x=>x.id===mid);
+  const qs=authorialForModule(mid),m=MODULES.find(x=>x.id===mid);
   assert.equal(qs.length,20,mid);
   assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),types);
   for(const s of m.subtopics){
@@ -72,7 +75,7 @@ test('80 novas questões: formatos, níveis, IDs, comentários, origem e gabarit
  }
 });
 test('Enunciados, exemplos e desafios únicos e distribuição equilibrada de C/E',()=>{
- const qs=mids.flatMap(questionsForModule);
+ const qs=mids.flatMap(authorialForModule);
  for(const key of ['stem','newExample','challenge'])assert.equal(new Set(qs.map(x=>x[key])).size,80,key);
  const ce=qs.filter(q=>q.type==='ce');assert.equal(ce.length,20);
  assert.equal(ce.filter(q=>q.answer===0).length,10);
@@ -89,7 +92,7 @@ test('80 registros de fundamentação interna de gabarito correspondem ao objeto
 });
 test('80 sessões em memória: dez médias + seis difíceis sem repetição e sem corromper alternativas',()=>{
  for(const mid of mids){
-  const qmap=new Map(questionsForModule(mid).map(q=>[q.id,q]));
+  const qmap=new Map(authorialForModule(mid).map(q=>[q.id,q]));
   for(let x=0;x<20;x++){
    const s=createInitialState();assert.equal(createExerciseSession(s,mid),true,mid);
    const session=s.progress.exercises[mid];assert.equal(session.ids.length,16);
@@ -124,12 +127,12 @@ test('Simulados selecionam 20 questões distintas por módulo e corrigem respost
   assert.ok(validateStateForSaving(s));assert.equal(closeSimulado(s),true);
  }
 });
-test('Banco preserva filtros existentes, não introduz origem nem subtópico/formato',()=>{
+test('Banco preserva filtros existentes, inclui origem, sem subtópico/formato',()=>{
  const s=createInitialState(),main={innerHTML:''};renderQuestionBank(main,s);
- for(const key of ['area','moduleId','difficulty','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
- for(const key of ['origem','tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
+ for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
+ for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
  assert.ok(main.innerHTML.includes('Não respondidas'));assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,500);
+ assert.equal(s.progress.questionBank.session.ids.length,513);
 });
 test('Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados',()=>{
  const s=createInitialState();s.progress.modules['INF-09']={started:true};s.progress.questionHistory['Q-INF-09-005-04']={attempts:[]};
@@ -159,6 +162,6 @@ test('Fórmulas: resolução aritmética reproduzível e deslocamentos mistos',(
  const sectors=['Arquivo','Protocolo','Arquivo'],vals=[3,5,7];
  assert.equal(sectors.filter(s=>s==='Arquivo').length,2);
  assert.equal(sectors.reduce((sum,s,i)=>sum+(s==='Arquivo'?vals[i]:0),0),10);
- const correct=mids.flatMap(questionsForModule).find(q=>q.id==='Q-INF-09-002-04');
+ const correct=mids.flatMap(authorialForModule).find(q=>q.id==='Q-INF-09-002-04');
  assert.ok(correct.options[correct.answer].includes('$A3')&&correct.options[correct.answer].includes('C$1'));
 });

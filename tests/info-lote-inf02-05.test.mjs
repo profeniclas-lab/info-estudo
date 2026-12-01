@@ -6,6 +6,9 @@ import { ALL_PLANNED_MODULES, MODULES, PENDING_MODULES, validateCatalog } from '
 import { LESSONS } from '../js/data/lessons.js';
 import { getDiagnosticCards } from '../js/data/diagnostics.js';
 import { QUESTIONS, questionsForModule } from '../js/data/questions.js';
+const AUTHORIAL_QUESTIONS = QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA');
+const authorialForModule = id => AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
+
 import { createInitialState } from '../js/core/state.js';
 import { createExerciseSession, answerExercise, assessExercise } from '../js/features/exercises.js';
 import { startSimulado, finishSimulado } from '../js/features/simulados.js';
@@ -58,10 +61,10 @@ test('Diagnóstico: um flashcard para cada um dos 25 subtópicos dos quatro mód
 });
 
 test('80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos válidos',()=>{
- assert.equal(QUESTIONS.length,500);
- const ids=new Set(QUESTIONS.map(q=>q.id));assert.equal(ids.size,500);
+ assert.equal(QUESTIONS.length,513);
+ const ids=new Set(QUESTIONS.map(q=>q.id));assert.equal(ids.size,513);
  for(const id of mids){
-  const m=MODULES.find(x=>x.id===id),qs=questionsForModule(id);
+  const m=MODULES.find(x=>x.id===id),qs=authorialForModule(id);
   assert.equal(qs.length,20,id);
   assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),qtypes,id);
   for(const t of m.subtopics){
@@ -84,7 +87,7 @@ test('80 novas questões, quatro por subtópico, origem AUTORAL, gabaritos váli
 });
 
 test('Exemplos e desafios inéditos não são duplicados no lote',()=>{
- const arr=mids.flatMap(id=>questionsForModule(id));
+ const arr=mids.flatMap(id=>authorialForModule(id));
  assert.equal(new Set(arr.map(q=>q.newExample)).size,80);
  assert.equal(new Set(arr.map(q=>q.challenge)).size,80);
 });
@@ -107,7 +110,7 @@ test('Geração de exercícios: 16 por módulo, 10 médias e 6 difíceis, 20 vez
    const s=createInitialState();assert.equal(createExerciseSession(s,mid),true,`${mid}/${i}`);
    const ids=s.progress.exercises[mid].ids;
    assert.equal(ids.length,16);assert.equal(new Set(ids).size,16);
-   const qs=questionsForModule(mid);
+   const qs=authorialForModule(mid);
    assert.equal(ids.filter(id=>qs.find(q=>q.id===id)?.difficulty==='media').length,10);
    assert.equal(ids.filter(id=>qs.find(q=>q.id===id)?.difficulty==='dificil').length,6);
    const orders=s.progress.exercises[mid].optionOrders;
@@ -135,7 +138,7 @@ test('Simulados integrados: 20 IDs distintos, filtragem por módulo e área',()=
   assert.equal(start.ok,true,`${area} ${start.message}`);
   const ids=s.progress.simulados.active.ids;
   assert.equal(ids.length,20);assert.equal(new Set(ids).size,20);
-  if(area.startsWith('modulo:'))assert.ok(ids.every(id=>id.startsWith(`Q-${area.slice(7)}-`)));
+  if(area.startsWith('modulo:'))assert.ok(ids.every(id=>QUESTIONS.find(q=>q.id===id)?.moduleId===area.slice(7)));
   assert.ok(validateStateForSaving(s));
  }
 });

@@ -15,10 +15,13 @@ const REVIEW = Object.freeze({seguro:{days:7,label:'Acertei com segurança'},duv
 const selfAssessOptions=(correct)=>correct?['seguro','duvida','chute']:['desconhecimento','pegadinha','interpretacao','desatencao'];
 const shuffle=a=>{const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;};
 export function exercisePool(moduleId){return questionsForModule(moduleId)}
+// Apenas a criação de NOVAS sessões usa o núcleo autoral; a consulta ao catálogo
+// completo preserva sessões antigas, ID, gabarito, histórico e revisão.
+const learningPool=moduleId=>exercisePool(moduleId).filter(q=>q.origem!=='REAL' && q.tipo!=='REAL');
 export function createExerciseSession(state,moduleId){
- const all=exercisePool(moduleId),base=all.filter(q=>q.difficulty==='media');
- const hard=all.filter(q=>q.difficulty==='dificil');
- if(!base.length||hard.length<6)return false;
+ const all=exercisePool(moduleId),authorial=learningPool(moduleId),base=authorial.filter(q=>q.difficulty==='media');
+ const hard=authorial.filter(q=>q.difficulty==='dificil');
+ if(base.length!==10||hard.length<6)return false;
  // Distribui as seis questões difíceis por subtópico sempre que possível.
  // Primeiro escolhe uma de cada subtópico; depois completa as vagas com
  // questões restantes, sem repetir ID, embaralhando a cada tentativa.
@@ -84,10 +87,10 @@ export function assessExercise(state,moduleId,qid,reason){
 }
 
 export function renderExercises(main,moduleId,state){
- const all=exercisePool(moduleId),s=state.progress?.exercises?.[moduleId];
+ const all=exercisePool(moduleId),authorial=learningPool(moduleId),s=state.progress?.exercises?.[moduleId];
  if(!all.length){main.innerHTML='<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Exercícios em preparação</h1><p>As questões deste módulo ainda não foram elaboradas.</p></section>';return;}
  const summary=exerciseSummary(state,moduleId);
- if(!s?.ids?.length){main.innerHTML=`<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Praticar o que aprendi</h1><p>${all.filter(q=>q.difficulty==='media').length} questões de aprendizagem e 6 difíceis sorteadas entre ${all.filter(q=>q.difficulty==='dificil').length} disponíveis.</p><p>Você receberá a correção após responder a cada questão. As respostas são salvas no navegador.</p><button class="btn btn-primary" data-action="exercise-start">Iniciar atividade</button></section>`;return;}
+ if(!s?.ids?.length){main.innerHTML=`<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Praticar o que aprendi</h1><p>${authorial.filter(q=>q.difficulty==='media').length} questões de aprendizagem e 6 difíceis sorteadas entre ${authorial.filter(q=>q.difficulty==='dificil').length} disponíveis.</p><p>Você receberá a correção após responder a cada questão. As respostas são salvas no navegador.</p><button class="btn btn-primary" data-action="exercise-start">Iniciar atividade</button></section>`;return;}
  const cursor=Math.min(Math.max(Number(s.cursor)||0,0),s.ids.length-1);
  const current=all.find(x=>x.id===s.ids[cursor]);
  const selected=s.answers[current.id],answered=Number.isInteger(selected),assessed=!!s.assessments?.[current.id],idx=s.ids.indexOf(current.id);

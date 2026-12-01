@@ -6,6 +6,9 @@ import { MODULES, ALL_PLANNED_MODULES, PENDING_MODULES, validateCatalog } from '
 import { LESSONS } from '../js/data/lessons.js';
 import { DIAGNOSTICS, getDiagnosticCards } from '../js/data/diagnostics.js';
 import { QUESTIONS, questionsForModule } from '../js/data/questions.js';
+const AUTHORIAL_QUESTIONS = QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA');
+const authorialForModule = id => AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
+
 import { createInitialState } from '../js/core/state.js';
 import { createExerciseSession, answerExercise, assessExercise } from '../js/features/exercises.js';
 import { startSimulado, answerSimulado, finishSimulado, closeSimulado } from '../js/features/simulados.js';
@@ -17,7 +20,7 @@ import { STORAGE_KEY } from '../js/core/storage.js';
 import { validateStateForSaving } from '../js/core/storage-safety.js';
 const mids=['INF-18','INF-19','INF-20','INF-21'];
 const types=['ce','vf','afirmacoes','associacao','lacunas','classica','exceto'].sort();
-const newQs=mids.flatMap(questionsForModule);
+const newQs=mids.flatMap(authorialForModule);
 const audit=JSON.parse(readFileSync(new URL('../docs/FASE_C_INF18_21_GABARITOS.json',import.meta.url),'utf8'));
 const envelope=state=>({format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:state.schemaVersion,state});
 
@@ -26,7 +29,7 @@ test('Catálogo: 25 planejados e 25 disponíveis',()=>{
  assert.equal(MODULES.length,25);assert.equal(PENDING_MODULES.length,0);
  assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:25},(_,i)=>`INF-${String(i+1).padStart(2,'0')}`));
  assert.deepEqual(validateCatalog(),[]);assert.equal(Boolean(LESSONS['INF-22-001']),true);
- assert.equal(QUESTIONS.length,500);assert.equal(Object.keys(LESSONS).length,125);
+ assert.equal(QUESTIONS.length,513);assert.equal(Object.keys(LESSONS).length,125);
  assert.equal(Object.keys(DIAGNOSTICS).length,25);
 });
 test('20 aulas: campos de ensino completos, explicações profundas, sem duplicatas',()=>{
@@ -49,8 +52,8 @@ test('20 diagnósticos com frente e verso, exatamente um por subtópico',()=>{
  assert.equal(new Set(all.map(x=>x.question)).size,20);
 });
 test('80 questões: quatro por tópico, dois níveis, sete formatos, origem, gabaritos e comentários',()=>{
- assert.equal(newQs.length,80);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,500);
- for(const mid of mids){const m=MODULES.find(m=>m.id===mid),qs=questionsForModule(mid);
+ assert.equal(newQs.length,80);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,513);
+ for(const mid of mids){const m=MODULES.find(m=>m.id===mid),qs=authorialForModule(mid);
   assert.equal(qs.length,20);assert.deepEqual([...new Set(qs.map(q=>q.type))].sort(),types);
   for(const t of m.subtopics){const four=qs.filter(q=>q.subtopicId===t.id);
    assert.equal(four.length,4,t.id);assert.deepEqual(four.map(q=>q.difficulty),['media','media','dificil','dificil']);assert.equal(four[0].type,'ce');
@@ -83,7 +86,7 @@ test('Registro editorial completo com 80 gabaritos e índices coerentes',()=>{
  }
 });
 test('80 simulações de sessão de aprendizagem com 10 médias e 6 difíceis e permutações íntegras',()=>{
- for(const mid of mids){const qmap=new Map(questionsForModule(mid).map(q=>[q.id,q]));
+ for(const mid of mids){const qmap=new Map(authorialForModule(mid).map(q=>[q.id,q]));
   for(let i=0;i<20;i++){const s=createInitialState();assert.equal(createExerciseSession(s,mid),true);
    const session=s.progress.exercises[mid];assert.equal(session.ids.length,16);assert.equal(new Set(session.ids).size,16);
    assert.equal(session.ids.filter(id=>qmap.get(id).difficulty==='media').length,10);
@@ -110,12 +113,12 @@ test('Simulado de 20 itens por módulo registra respostas, acertos e histórico'
   assert.ok(validateStateForSaving(s));assert.equal(closeSimulado(s),true);
  }
 });
-test('Banco global tem 500 itens e preserva apenas filtros previamente aprovados',()=>{
+test('Banco global tem 513 itens e preserva filtros anteriores e origem',()=>{
  const s=createInitialState(),main={innerHTML:''};renderQuestionBank(main,s);
- for(const key of ['area','moduleId','difficulty','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
- for(const key of ['origem','tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
+ for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
+ for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
  assert.ok(main.innerHTML.includes('Não respondidas'));assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,500);
+ assert.equal(s.progress.questionBank.session.ids.length,513);
 });
 test('Backup INFO aceita INF-21 e bloqueia registros PT/ADM/INFO antigos',()=>{
  const s=createInitialState();s.progress.modules['INF-21']={started:true};s.progress.questionHistory['Q-INF-21-005-04']={attempts:[]};

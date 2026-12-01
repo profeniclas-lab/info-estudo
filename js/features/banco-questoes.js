@@ -21,12 +21,15 @@ const valid = q => q && typeof q.id === 'string' && Array.isArray(q.options)
   && q.options.length >= 2 && Number.isInteger(q.answer)
   && q.answer >= 0 && q.answer < q.options.length;
 const defaultFilter = () => ({
-  area: 'todas', moduleId: 'todos', difficulty: 'todas', situation: 'todas', limit: 'todas'
+  area: 'todas', moduleId: 'todos', difficulty: 'todas', origem: 'ambas', situation: 'todas', limit: 'todas'
 });
 const limitOptions = ['todas', '10', '20', '30'];
 const difficulties = [
   ['todas', 'Todas'], ['facil', 'Fácil'], ['media', 'Média'], ['dificil', 'Difícil']
 ];
+const originOptions = [['ambas','Ambas'],['real','Reais'],['autoral','Autorais']];
+const isReal = q => q?.origem==='REAL' || q?.tipo==='REAL';
+const matchesOrigin = (q,origem) => origem==='ambas' || (origem==='real'?isReal(q):!isReal(q));
 const situations = [
   ['todas', 'Todas'], ['nao-respondidas', 'Não respondidas'],
   ['respondidas', 'Respondidas'], ['erradas', 'Erradas'], ['acertadas', 'Acertadas']
@@ -57,12 +60,14 @@ function store(state) {
   const data = state.progress.questionBank;
   data.filter = {...defaultFilter(), ...(data.filter || {})};
   if (!limitOptions.includes(data.filter.limit)) data.filter.limit = 'todas';
+  if (!originOptions.some(([v])=>v===data.filter.origem)) data.filter.origem = 'ambas';
   return data;
 }
 function matches(q, filter, history) {
   return (filter.area === 'todas' || q.area === filter.area)
     && (filter.moduleId === 'todos' || q.moduleId === filter.moduleId)
     && (filter.difficulty === 'todas' || q.difficulty === filter.difficulty)
+    && matchesOrigin(q,filter.origem)
     && matchesQuestionStatus(q, history, filter.situation);
 }
 function option(value, label, selected) {
@@ -86,17 +91,18 @@ function field(label, id, content) {
   </label>`;
 }
 
-/** Mantém os mesmos quatro filtros antigos; 'limit' é opcional e inicia em 'todas'. */
+/** Preserva filtros existentes e acrescenta origem sem apagar filtros salvos. */
 export function updateBankFilter(state, key, value) {
   const data = store(state);
   if (data.session) return false;
-  if (!['area', 'moduleId', 'difficulty', 'situation', 'limit'].includes(key)) return false;
+  if (!['area', 'moduleId', 'difficulty', 'origem', 'situation', 'limit'].includes(key)) return false;
   const next = {...data.filter, [key]: value};
   if (key === 'area') next.moduleId = 'todos';
   if (!['todas', ...Object.keys(AREAS)].includes(next.area)) return false;
   if (next.moduleId !== 'todos' && !MODULES.some(m =>
     m.id === next.moduleId && (next.area === 'todas' || m.area === next.area))) return false;
   if (!difficulties.some(([v]) => v === next.difficulty)) return false;
+  if (!originOptions.some(([v])=>v===next.origem)) return false;
   if (!QUESTION_STATUS_OPTIONS.includes(next.situation)) return false;
   if (!limitOptions.includes(next.limit)) return false;
   data.filter = next;
@@ -161,11 +167,12 @@ function renderFilters(main, state, data, all) {
   const inScope = all.filter(q =>
     (filter.area === 'todas' || q.area === filter.area)
     && (filter.moduleId === 'todos' || q.moduleId === filter.moduleId)
-    && (filter.difficulty === 'todas' || q.difficulty === filter.difficulty));
+    && (filter.difficulty === 'todas' || q.difficulty === filter.difficulty)
+    && matchesOrigin(q,filter.origem));
   const counts = countQuestionStatuses(inScope, history);
   const modules = MODULES.filter(m => filter.area === 'todas' || m.area === filter.area);
   const filterCount = Number(filter.area !== 'todas') + Number(filter.moduleId !== 'todos')
-    + Number(filter.difficulty !== 'todas') + Number(filter.situation !== 'todas')
+    + Number(filter.difficulty !== 'todas') + Number(filter.origem !== 'ambas') + Number(filter.situation !== 'todas')
     + Number(filter.limit !== 'todas');
   const planned = filter.limit === 'todas'
     ? available.length : Math.min(available.length, Number(filter.limit));
@@ -202,6 +209,11 @@ function renderFilters(main, state, data, all) {
         <h3 id="qb-difficulty-label">Dificuldade</h3>
         <div class="qb-chips">${difficulties.map(([id, label]) =>
           quickButton('difficulty', id, label, null, filter.difficulty)).join('')}</div>
+      </div>
+      <div class="qb-choice-group" role="group" aria-labelledby="qb-origem-label">
+        <h3 id="qb-origem-label">Origem das questões</h3>
+        <div class="qb-chips">${originOptions.map(([id,label]) =>
+          quickButton('origem',id,label,id==='ambas'?all.length:all.filter(q=>matchesOrigin(q,id)).length,filter.origem)).join('')}</div>
       </div>
       <div class="qb-choice-group" role="group" aria-labelledby="qb-situation-label">
         <h3 id="qb-situation-label">Situação das questões</h3>
@@ -257,6 +269,7 @@ function renderAnswer(main, session) {
       <div><span class="qb-eyebrow">CORREÇÃO IMEDIATA</span>
         <h3>${correct ? 'Você acertou!' : 'Vamos revisar esta questão'}</h3></div></div>
     <p><strong>Resposta correta:</strong> ${esc(q.options[q.answer])}</p>
+    ${q.observacaoTecnicaGabarito ? `<div class="qb-explanation"><h4>Observação técnica sobre o gabarito</h4><p>${esc(q.observacaoTecnicaGabarito)}</p></div>` : ''}
     ${q.explanation ? `<div class="qb-explanation"><h4>Fundamento</h4><p>${esc(q.explanation)}</p></div>` : ''}
     ${order.some(i => q.optionComments?.[i]) ? `<details class="qb-details"><summary>Comentários das alternativas</summary>
       <ol>${commentItems}</ol></details>` : ''}
@@ -277,9 +290,13 @@ function renderAnswer(main, session) {
         <div class="qb-progress-fill" style="width:${progress}%"></div></div></div>
     <article class="qb-question-card">
       <div class="qb-question-tags"><span>${esc(q.moduleId)}</span>
+        <span>${isReal(q)?'Questão REAL':'Questão AUTORAL'}</span>
+        ${isReal(q)&&q.banca ? `<span>${esc(q.banca)}</span>` : ''}
+        ${isReal(q)&&q.ano ? `<span>${esc(q.ano)}</span>` : ''}
         ${q.subtopicId ? `<span>${esc(q.subtopicId)}</span>` : ''}
         ${q.type ? `<span>${esc(types[q.type] || q.type)}</span>` : ''}
         ${q.difficulty ? `<span>${esc(difficultyLabels[q.difficulty] || q.difficulty)}</span>` : ''}</div>
+      ${isReal(q) ? `<p class="qb-question-help"><strong>Prova:</strong> ${esc(q.prova||'Cargo não informado')} · ${esc(q.orgao||'Órgão não informado')}${q.numeroQuestao?` · Questão ${esc(q.numeroQuestao)}`:''}</p>`:''}
       <h1 id="qb-session-title" class="qb-question-title">${esc(q.stem)}</h1>
       <div class="qb-question-help">${answered ? 'Resposta registrada. Consulte a correção abaixo.' : 'Escolha uma alternativa para ver a correção.'}</div>
       <div class="qb-options" role="group" aria-label="Alternativas">
