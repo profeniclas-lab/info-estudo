@@ -1,0 +1,178 @@
+{
+  "header": "INFO-ESTUDO — Lote 06 (após descarte explícito do pacote anterior 05+06)",
+  "base_commit": "38db2d3643b9eac71ed69e68532dc8d9290bde47",
+  "files_received": [
+    "Disciplina_informatica(7).txt",
+    "Disciplina_informatica_e_tecnologia.txt",
+    "Consolidado_Informatica(1).txt"
+  ],
+  "total_distinct_in_sources": 22,
+  "already_in_consolidated": 22,
+  "repeated_in_technology_file": 5,
+  "integrated_count": 15,
+  "pending_count": 7,
+  "integrated": [
+    {
+      "key": "UFRJ-025",
+      "moduleId": "INF-25",
+      "subtopicId": "INF-25-004",
+      "gabarito": "A",
+      "independente": "A"
+    },
+    {
+      "key": "UFRJ-027",
+      "moduleId": "INF-12",
+      "subtopicId": "INF-12-003",
+      "gabarito": "E",
+      "independente": "E"
+    },
+    {
+      "key": "UFRJ-028",
+      "moduleId": "INF-03",
+      "subtopicId": "INF-03-002",
+      "gabarito": "B",
+      "independente": "B"
+    },
+    {
+      "key": "UFRJ-029",
+      "moduleId": "INF-20",
+      "subtopicId": "INF-20-004",
+      "gabarito": "D",
+      "independente": "D"
+    },
+    {
+      "key": "UFRJ-030",
+      "moduleId": "INF-05",
+      "subtopicId": "INF-05-004",
+      "gabarito": "C",
+      "independente": "C"
+    },
+    {
+      "key": "CRMV-RN-031",
+      "moduleId": "INF-02",
+      "subtopicId": "INF-02-002",
+      "gabarito": "CERTO",
+      "independente": "CERTO"
+    },
+    {
+      "key": "CRMV-RN-033",
+      "moduleId": "INF-05",
+      "subtopicId": "INF-05-004",
+      "gabarito": "CERTO",
+      "independente": "CERTO"
+    },
+    {
+      "key": "CRMV-RN-036",
+      "moduleId": "INF-17",
+      "subtopicId": "INF-17-002",
+      "gabarito": "ERRADO",
+      "independente": "ERRADO"
+    },
+    {
+      "key": "CRMV-RN-037",
+      "moduleId": "INF-19",
+      "subtopicId": "INF-19-003",
+      "gabarito": "CERTO",
+      "independente": "CERTO"
+    },
+    {
+      "key": "CRMV-RN-038",
+      "moduleId": "INF-19",
+      "subtopicId": "INF-19-003",
+      "gabarito": "ERRADO",
+      "independente": "ERRADO"
+    },
+    {
+      "key": "PROCON-RJ-016",
+      "moduleId": "INF-11",
+      "subtopicId": "INF-11-004",
+      "gabarito": "E",
+      "independente": "E"
+    },
+    {
+      "key": "PROCON-RJ-017",
+      "moduleId": "INF-03",
+      "subtopicId": "INF-03-004",
+      "gabarito": "C",
+      "independente": "C"
+    },
+    {
+      "key": "PROCON-RJ-018",
+      "moduleId": "INF-17",
+      "subtopicId": "INF-17-001",
+      "gabarito": "D",
+      "independente": "D"
+    },
+    {
+      "key": "PROCON-RJ-019",
+      "moduleId": "INF-19",
+      "subtopicId": "INF-19-001",
+      "gabarito": "B",
+      "independente": "B"
+    },
+    {
+      "key": "PROCON-RJ-041",
+      "moduleId": "INF-18",
+      "subtopicId": "INF-18-002",
+      "gabarito": "B",
+      "independente": "B"
+    }
+  ],
+  "pending": [
+    {
+      "key": "UFRJ-026",
+      "reason": "A imagem da operação escolhida na janela Elementos do LibreOffice Math está ausente; o texto não permite validar visualmente o símbolo. O conteúdo específico do Math também não está entre os 125 subtópicos.",
+      "gabarito": "D"
+    },
+    {
+      "key": "CRMV-RN-032",
+      "reason": "Edição/exclusão de mensagens no Microsoft Teams não corresponde diretamente aos subtópicos do módulo centrado em Google Workspace.",
+      "gabarito": "ERRADO"
+    },
+    {
+      "key": "CRMV-RN-034",
+      "reason": "Metadados AndroidManifest.xml do Android não têm subtópico próprio na matriz do INFO-ESTUDO.",
+      "gabarito": "ERRADO"
+    },
+    {
+      "key": "CRMV-RN-035",
+      "reason": "Isolamento de aplicativos Android em sandbox não está contemplado como tema curricular específico.",
+      "gabarito": "CERTO"
+    },
+    {
+      "key": "CRMV-RN-039",
+      "reason": "Aprendizado supervisionado em inteligência artificial está fora dos subtópicos atuais.",
+      "gabarito": "CERTO"
+    },
+    {
+      "key": "CRMV-RN-040",
+      "reason": "Deep learning e redes neurais artificiais não estão na matriz curricular atual.",
+      "gabarito": "ERRADO"
+    },
+    {
+      "key": "PROCON-RJ-020",
+      "reason": "Aprendizado supervisionado para classificação documental por IA não está contemplado na matriz atual.",
+      "gabarito": "A"
+    }
+  ],
+  "counts_before": {
+    "authorial": 500,
+    "real": 78,
+    "total": 578
+  },
+  "counts_after": {
+    "authorial": 500,
+    "real": 93,
+    "total": 593
+  },
+  "pdfs_reviewed": false,
+  "duplicates_audited": false,
+  "new_modules": 0,
+  "notes": [
+    "Question sets in Consolidado_Informatica(1).txt and Disciplina_informatica_e_tecnologia.txt are repeated within uploaded files, not imported multiple times.",
+    "No content duplicate audit of existing bank was performed.",
+    "UFRJ 026 absent essential image; not created.",
+    "CRMV-RN TXT embeds irrelevant fishing math prompt; ignored in question objects.",
+    "The exact excerpt of original question text is user-provided; copyright permissions for public GitHub publication have not been verified."
+  ]
+}

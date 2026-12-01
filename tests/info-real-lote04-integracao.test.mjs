@@ -14,12 +14,12 @@ import { validateStateForSaving } from '../js/core/storage-safety.js';
 const box=()=>({innerHTML:''});
 const get=code=>lote.find(q=>q.fonte.identificacao===code);
 
-test('Catalogo final soma 500 autorais e 78 reais sem IDs tecnicos duplicados',()=>{
- assert.equal(QUESTIONS.length,578);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,78);
+test('Catalogo final soma 500 autorais e 93 reais sem IDs tecnicos duplicados',()=>{
+ assert.equal(QUESTIONS.length,593);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,93);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,500);
  assert.equal(lote.length,15);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,578);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,593);
  for(const q of lote){
    assert.ok(QUESTIONS.some(x=>x===q));
    assert.ok(MODULES.find(m=>m.id===q.moduleId)?.subtopics.some(t=>t.id===q.subtopicId));

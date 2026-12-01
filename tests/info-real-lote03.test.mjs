@@ -42,16 +42,16 @@ const expected={
  'UNIFAE-2026-18':['A','INF-23','INF-23-002']
 };
 
-test('Acervo Lote 03: 500 autorais + 13 reais L1 + 10 reais L2 + 24 reais L3 = 578',()=>{
- assert.equal(QUESTIONS.length,578);
+test('Acervo acumulado permanece com 500 autorais e 93 reais após o Lote 06',()=>{
+ assert.equal(QUESTIONS.length,593);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,500);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,78);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,93);
  assert.equal(INF_REAL_LOTE_01_QUESTIONS.length,13);
  assert.equal(INF_REAL_LOTE_02_QUESTIONS.length,10);
  assert.equal(L3.length,24);
  assert.equal(Object.keys(expected).length,24);
  assert.deepEqual(QUESTIONS.filter(q=>L3.includes(q)).map(q=>q.id),L3.map(q=>q.id));
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,578);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,593);
 });
 
 test('24 itens por prova: gabaritos transcritos, módulos e subtópicos válidos',()=>{
@@ -128,8 +128,8 @@ test('Símbolo AutoSoma preserva gabarito A e alerta de transcrição só após 
  assert.ok(validateStateForSaving(s));
 });
 
-test('Filtros de origem preservam 500 autorais, 78 reais, 578 ambas',()=>{
- for(const [origem,count] of [['autoral',500],['real',78],['ambas',578]]){
+test('Filtros de origem preservam 500 autorais, 93 reais, 593 ambas',()=>{
+ for(const [origem,count] of [['autoral',500],['real',93],['ambas',593]]){
   const s=createInitialState(),main=blank();
   assert.ok(updateBankFilter(s,'origem',origem));
   renderQuestionBank(main,s);
@@ -154,7 +154,7 @@ test('Exercícios dos 25 módulos mantêm 10 médias e 6 difíceis só autorais'
 test('Simulado de INF-03 aceita novas questões REAIS e corrige sem alterar o gabarito',()=>{
  const idsWanted=L3.filter(q=>q.moduleId==='INF-03').map(q=>q.id);
  const pool=questionsForModule('INF-03');
- assert.equal(pool.length,34);
+ assert.equal(pool.length,36);
  const s=createInitialState();assert.ok(startSimulado(s,'modulo:INF-03',String(pool.length)).ok);
  const ids=s.progress.simulados.active.ids;
  assert.equal(ids.length,pool.length);
