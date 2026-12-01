@@ -22,14 +22,14 @@ const expected = new Map([
  ['Q-REAL-INF-PROCON-RJ-2026-020-L07', ['INF-26-002','A',0,'DEFINITIVO_CONFORME_TXT']]
 ]);
 
-test('L07 soma oito reais, catálogo 621, com IDs únicos e preservação da ordem dos lotes anteriores',()=>{
- assert.equal(QUESTIONS.length,621);
+test('L07 soma oito reais, catálogo 643, com IDs únicos e preservação da ordem dos lotes anteriores',()=>{
+ assert.equal(QUESTIONS.length,643);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,520);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,101);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,123);
  assert.equal(L7.length,8);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,621);
- assert.deepEqual(QUESTIONS.slice(-8).map(q=>q.id),L7.map(q=>q.id));
- assert.deepEqual(QUESTIONS.slice(-23,-8).map(q=>q.id),L6.map(q=>q.id));
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,643);
+ assert.deepEqual(QUESTIONS.slice(-30,-22).map(q=>q.id),L7.map(q=>q.id));
+ assert.deepEqual(QUESTIONS.slice(-45,-30).map(q=>q.id),L6.map(q=>q.id));
  assert.equal(L7.filter(q=>q.moduleId==='INF-26').length,6);
  assert.equal(L7.filter(q=>q.moduleId==='INF-15').length,1);
  assert.equal(L7.filter(q=>q.moduleId==='INF-20').length,1);
@@ -72,7 +72,7 @@ test('Sem LibreOffice Math, AndroidManifest e textos de pescaria; julgamento CER
 });
 
 test('Banco: filtros REAL, AUTORAL e AMBAS incluem corretamente as oito questões',()=>{
- for(const [origin,total] of [['real',101],['autoral',520],['ambas',621]]){
+ for(const [origin,total] of [['real',123],['autoral',520],['ambas',643]]){
   const st=createInitialState();assert.ok(updateBankFilter(st,'origem',origin));
   const el={innerHTML:''};renderQuestionBank(el,st);
   assert.ok(startBankSession(st));assert.equal(st.progress.questionBank.session.ids.length,total);

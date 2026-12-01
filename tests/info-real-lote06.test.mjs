@@ -11,12 +11,12 @@ import { inspectProgressIdentity } from '../js/core/progress-identity.js';
 import { validateStateForSaving } from '../js/core/storage-safety.js';
 const qMap = new Map(QUESTIONS.map(q=>[q.id,q]));
 const blank=()=>({innerHTML:''});
-test('Lote 06 tem 15 itens, catálogo acumulado 520 autorais + 101 reais, IDs únicos',()=>{
- assert.equal(L6.length,15);assert.equal(QUESTIONS.length,621);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,101);
+test('Lote 06 tem 15 itens, catálogo acumulado 520 autorais + 123 reais, IDs únicos',()=>{
+ assert.equal(L6.length,15);assert.equal(QUESTIONS.length,643);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,123);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,520);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,621);
- assert.deepEqual(QUESTIONS.slice(-23,-8).map(q=>q.id),L6.map(q=>q.id));
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,643);
+ assert.deepEqual(QUESTIONS.slice(-45,-30).map(q=>q.id),L6.map(q=>q.id));
 });
 test('15 questões do lote possuem campos completos, módulos válidos, enunciados revisados e gabaritos documentais',()=>{
  const mods=new Map(MODULES.map(m=>[m.id,m]));
@@ -37,7 +37,7 @@ test('15 questões do lote possuem campos completos, módulos válidos, enunciad
  assert.equal(L6.some(q=>q.fonte.identificacao==='UFRJ-2026-026'),false);
 });
 test('Filtro mantém REAL/AUTORAL/AMBAS após novo lote e registra resposta sem alterar o histórico',()=>{
- for(const [origem,count] of [['real',101],['autoral',520],['ambas',621]]){
+ for(const [origem,count] of [['real',123],['autoral',520],['ambas',643]]){
   const s=createInitialState();assert.equal(updateBankFilter(s,'origem',origem),true);
   const el=blank();renderQuestionBank(el,s);assert.ok(el.innerHTML.includes(String(count)),origem);
   assert.ok(startBankSession(s));assert.equal(s.progress.questionBank.session.ids.length,count);

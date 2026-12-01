@@ -50,7 +50,7 @@ test('20 diagnósticos explicativos completos, um por subtópico',()=>{
  }
 });
 test('80 novas questões: formatos, níveis, IDs, comentários, origem e gabaritos',()=>{
- assert.equal(QUESTIONS.length,621);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,621);
+ assert.equal(QUESTIONS.length,643);assert.equal(new Set(QUESTIONS.map(x=>x.id)).size,643);
  for(const mid of mids){
   const qs=authorialForModule(mid),m=MODULES.find(x=>x.id===mid);
   assert.equal(qs.length,20,mid);
@@ -132,7 +132,7 @@ test('Banco preserva filtros existentes, inclui origem, sem subtópico/formato',
  for(const key of ['area','moduleId','difficulty','origem','situation','limit'])assert.ok(updateBankFilter(s,key,s.progress.questionBank.filter[key]));
  for(const key of ['tipo','subtopicId','format','source'])assert.equal(updateBankFilter(s,key,'todas'),false);
  assert.ok(main.innerHTML.includes('Não respondidas'));assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,621);
+ assert.equal(s.progress.questionBank.session.ids.length,643);
 });
 test('Identidade, backup e histórico: novos INF permitidos, PT/ADM rejeitados',()=>{
  const s=createInitialState();s.progress.modules['INF-09']={started:true};s.progress.questionHistory['Q-INF-09-005-04']={attempts:[]};
