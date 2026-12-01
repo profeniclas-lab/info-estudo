@@ -38,15 +38,15 @@ const expected = {
  'UNIFAE-2026-20':['B','INF-21-001']
 };
 
-test('Lote 05 preservado: catálogo acumulado com 593 IDs distintos',()=>{
+test('Lote 05 preservado: catálogo acumulado com 621 IDs distintos',()=>{
  assert.equal(L5.length,16);
- assert.equal(QUESTIONS.length,613);
+ assert.equal(QUESTIONS.length,621);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,520);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,93);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,613);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,101);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,621);
  assert.equal(L1.length,13);assert.equal(L2.length,10);assert.equal(L3.length,24);assert.equal(L4.length,15);
  for(const q of [...L1,...L2,...L3,...L4])assert.equal(QUESTIONS.find(x=>x.id===q.id),q);
- assert.deepEqual(QUESTIONS.slice(-31,-15).map(q=>q.id),L5.map(q=>q.id));
+ assert.deepEqual(QUESTIONS.slice(-39,-23).map(q=>q.id),L5.map(q=>q.id));
 });
 
 test('Classificação, gabarito documental e resolução independente para os 16 itens',()=>{
@@ -98,7 +98,7 @@ test('Banco exibe imagem antes de responder; observação técnica de glifo só 
  const state=createInitialState(),main=box();
  assert.ok(updateBankFilter(state,'origem','real'));
  assert.ok(startBankSession(state));
- assert.equal(state.progress.questionBank.session.ids.length,93);
+ assert.equal(state.progress.questionBank.session.ids.length,101);
  state.progress.questionBank.session={ids:[img.id],cursor:0,answers:{},orders:{[img.id]:img.options.map((_,i)=>i)}};
  renderQuestionBank(main,state);
  assert.match(main.innerHTML,/unifae-2026-q19\.png/);

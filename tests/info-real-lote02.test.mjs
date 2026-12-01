@@ -30,12 +30,12 @@ const expected={
 };
 
 test('Catálogo acumulado mantém 520 autorais, 13 REAL do Lote 01, 10 REAL do Lote 02 e 24 REAL do Lote 03',()=>{
- assert.equal(QUESTIONS.length,613);
+ assert.equal(QUESTIONS.length,621);
  assert.equal(QUESTIONS.filter(q=>q.origem==='AUTORAL_INEDITA').length,520);
- assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,93);
+ assert.equal(QUESTIONS.filter(q=>q.origem==='REAL').length,101);
  assert.equal(INF_REAL_LOTE_01_QUESTIONS.length,13);
  assert.equal(INF_REAL_LOTE_02_QUESTIONS.length,10);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,613);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,621);
  assert.deepEqual(QUESTIONS.filter(q=>INF_REAL_LOTE_02_QUESTIONS.includes(q)).map(q=>q.id),INF_REAL_LOTE_02_QUESTIONS.map(q=>q.id));
 });
 
@@ -111,8 +111,8 @@ test('Questão UFPR 24 mantém D e ressalva técnica é exibida só após respon
  assert.ok(inspectProgressIdentity(s).ok);assert.ok(validateStateForSaving(s));
 });
 
-test('Filtros Reais / Autorais / Ambas exibem 93 / 500 / 613 questões',()=>{
- for(const [filter,count] of [['real',93],['autoral',520],['ambas',613]]){
+test('Filtros Reais / Autorais / Ambas exibem 101 / 500 / 621 questões',()=>{
+ for(const [filter,count] of [['real',101],['autoral',520],['ambas',621]]){
   const s=createInitialState(),out=blank();
   assert.ok(updateBankFilter(s,'origem',filter));
   renderQuestionBank(out,s);

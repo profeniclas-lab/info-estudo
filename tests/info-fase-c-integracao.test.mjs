@@ -35,7 +35,7 @@ test('Catálogo publicado: INF-01 a INF-26 completos; 26 módulos disponíveis',
  assert.deepEqual(validateCatalog(),[]);
  assert.equal(Object.keys(LESSONS).length,130);
  assert.equal(getDiagnosticCards(MODULES[0]).length,5);
- assert.equal(QUESTIONS.length,613);
+ assert.equal(QUESTIONS.length,621);
  assert.equal(authorialForModule('INF-02').length,20);
  assert.equal(authorialForModule('INF-22').length,20);
  for(const m of PENDING_MODULES) assert.ok(!MODULES.some(x=>x.id===m.id));
@@ -130,7 +130,7 @@ test('Banco preservado com filtro de origem, sem subtópico/formato',()=>{
  assert.ok(!main.innerHTML.includes('data-bank-filter="subtopicId"'));
  assert.ok(!main.innerHTML.includes('data-bank-filter="type"'));
  assert.equal(startBankSession(s),true);
- assert.equal(s.progress.questionBank.session.ids.length,613);
+ assert.equal(s.progress.questionBank.session.ids.length,621);
  assert.ok(validateStateForSaving(s));
 });
 
