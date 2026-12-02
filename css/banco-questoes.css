@@ -90,10 +90,18 @@
 .qb-details ol {list-style:none;padding:0;margin:12px 0 0;display:grid;gap:12px}
 .qb-details li {display:flex;align-items:start;gap:10px;color:var(--text);font-size:13px;overflow-wrap:anywhere}
 .qb-comment-letter {font-weight:800;color:var(--primary);min-width:24px;flex-shrink:0}
+/* Autoavaliação do Banco: as mesmas opções dos Exercícios do Módulo. */
+.qb-assessment {background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:14px;padding:22px;min-width:0}
+.qb-assessment h3 {font-size:18px;line-height:1.35;color:var(--text);margin:0 0 9px}
+.qb-assessment p {font-size:14px;line-height:1.55;color:var(--text-muted);margin:0 0 15px}
+.qb-assessment-options {display:flex;flex-wrap:wrap;gap:10px}
+.qb-assessment-choice {white-space:normal;text-align:center;min-height:44px;max-width:100%;background:var(--surface-alt);color:var(--text);border:1px solid var(--border);border-radius:10px;font-weight:650}
+.qb-assessment-choice:hover {border-color:var(--primary);background:var(--primary-soft)}
+.qb-assessment .qb-assessment-saved {background:var(--primary-soft);padding:12px 14px;border-radius:10px;color:var(--text);margin:0}
 .qb-bottom-action {display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:15px}
 .qb-finished {font-size:13px;color:var(--text-muted);margin:0;flex:1 1 230px}
 /* Contraste adaptado ao modo escuro do Lote 1. */
-body.dark .qb-stat,body.dark .qb-panel,body.dark .qb-question-card,body.dark .qb-correction {background:var(--surface)}
+body.dark .qb-stat,body.dark .qb-panel,body.dark .qb-question-card,body.dark .qb-correction,body.dark .qb-assessment {background:var(--surface)}
 body.dark .qb-chip.is-active {background:#BBA5F1;border-color:#BBA5F1;color:#1B1730;box-shadow:none}
 body.dark .qb-chip.is-active .qb-chip-count {background:rgba(27,23,48,.14);color:#1B1730}
 body.dark .qb-chip.is-active:hover {background:#D2C0FF}
@@ -123,7 +131,8 @@ body.dark .qb-exit {background:var(--surface);color:var(--text)}
  .qb-start-panel {padding:16px}
  .qb-question-title {font-size:18px}
  .qb-option {padding:12px;gap:9px}
- .qb-correction {padding:17px}
+ .qb-correction,.qb-assessment {padding:17px}
+ .qb-assessment-choice {width:100%}
  .qb-session-top .qb-exit {font-size:12px}
 }
 @media(prefers-reduced-motion:reduce) {

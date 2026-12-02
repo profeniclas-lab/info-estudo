@@ -42,6 +42,64 @@ export function recordBankReview(state, question, choice) {
   refreshUnifiedReviewQueue(state);
   return true;
 }
+/**
+ * Substitui o agendamento provisório do Banco pela classificação do estudante.
+ * Quando foi registrado nesta versão, o agendamento automático é recalculado a
+ * partir do estado ANTERIOR à resposta: uma resposta = uma tentativa adaptativa.
+ * Sessões legadas sem essa referência continuam compatíveis.
+ */
+export function assessBankReview(state, question, choice, reason, provisional) {
+  if (!state?.progress || !question || !Number.isInteger(choice)) return null;
+  const correct = choice === question.answer;
+  const valid = correct ? ['seguro', 'duvida', 'chute']
+    : ['desconhecimento', 'pegadinha', 'interpretacao', 'desatencao'];
+  if (!valid.includes(reason)) return null;
+  const p = state.progress, id = question.id, key = `question:${id}`;
+  const current = p.adaptiveReview?.[key];
+  const provisionalRating = correct ? 'acerto_banco' : 'erro_banco';
+  const pendingIsCurrent = provisional && typeof provisional === 'object'
+    && typeof provisional.provisionalAt === 'string'
+    && current?.updatedAt === provisional.provisionalAt
+    && current?.rating === provisionalRating;
+  // Sessões iniciadas antes desta atualização não têm snapshot. Caso a
+  // avaliação automática ainda seja a atual, recupera conservadoramente o
+  // estado prévio para NÃO duplicar a contagem de tentativas antigas.
+  const legacyProvisional = !provisional && current?.rating === provisionalRating
+    && p.questionHistory?.[id]?.assessment === provisionalRating
+    && p.questionHistory?.[id]?.lastAnswer === choice;
+  if (pendingIsCurrent || legacyProvisional) {
+    const events = p.errorAttemptHistory?.[key];
+    if (Array.isArray(events) && events.at(-1)?.at === current.updatedAt)
+      events.pop();
+    if (pendingIsCurrent) {
+      if (provisional.previousAdaptive && typeof provisional.previousAdaptive === 'object')
+        p.adaptiveReview[key] = {...provisional.previousAdaptive};
+      else delete p.adaptiveReview[key];
+    } else {
+      // Acertos provisórios aumentam a sequência; erros a zeram. A sequência
+      // anterior a um erro legado não é recuperável: usa-se 0 conservadoramente.
+      p.adaptiveReview[key] = {...current,
+        attempts:Math.max(0,(Number(current.attempts)||1)-1),
+        streak:correct?Math.max(0,(Number(current.streak)||0)-1):0,
+        lapses:Math.max(0,(Number(current.lapses)||0)-(correct?0:1))};
+    }
+  }
+  const adaptive = scheduleAdaptiveReview(state, 'question', id, reason);
+  if (!adaptive) return null;
+  p.questionHistory = obj(p.questionHistory);
+  p.reviewSchedule = obj(p.reviewSchedule);
+  const record = obj(p.questionHistory[id]);
+  p.questionHistory[id] = {...record, lastAnswer:choice, correct,
+    assessment:reason, reviewAt:adaptive.dueAt,
+    intervalDays:adaptive.intervalDays, updatedAt:adaptive.updatedAt};
+  p.reviewSchedule[id] = {...obj(p.reviewSchedule[id]), questionId:id,
+    moduleId:question.moduleId || null, subtopicId:question.subtopicId || null,
+    reason, correct, intervalDays:adaptive.intervalDays,
+    dueAt:adaptive.dueAt, updatedAt:adaptive.updatedAt};
+  refreshUnifiedReviewQueue(state);
+  return adaptive;
+}
+
 /** Exercícios já registram agenda e histórico: apenas reconcilia o índice. */
 export function syncExerciseReview(state) {
   refreshUnifiedReviewQueue(state);

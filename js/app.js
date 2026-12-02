@@ -22,7 +22,7 @@ import { renderExercises, createExerciseSession, answerExercise, assessExercise,
 import { validateCatalog } from "./data/modules.js";
 import { renderStatistics } from "./features/estatisticas.js";
 import { renderFlashcards, changeFlashFilter, startFlashStudy, flipFlashStudy, rateFlashStudy, restartFlashStudy } from "./features/flashcards.js";
-import { renderQuestionBank, updateBankFilter, resetBankFilters, startBankSession, answerBankQuestion, nextBankQuestion, closeBankSession } from "./features/banco-questoes.js";
+import { renderQuestionBank, updateBankFilter, resetBankFilters, startBankSession, answerBankQuestion, assessBankQuestion, nextBankQuestion, closeBankSession } from "./features/banco-questoes.js";
 import { renderSimulados, startSimulado, answerSimulado, moveSimulado, finishSimulado, closeSimulado, cancelSimulado } from "./features/simulados.js";
 import { renderReviewList, renderReviewQuestion, beginReview, answerReview, assessReview, removeError } from "./features/review-errors.js";
 
@@ -163,8 +163,16 @@ document.addEventListener('click', event => {
     }
     const action=event.target.closest('[data-action]')?.dataset.action;
     if(action==='bank-start'){if(startBankSession(state))commitAndRender();return;}
-    if(action==='bank-close'){const session=state.progress?.questionBank?.session;const finished=session?.ids?.length>0&&Object.keys(session.answers||{}).length===session.ids.length;if((finished||window.confirm('Encerrar esta sessão? As respostas já registradas permanecerão no histórico.'))&&closeBankSession(state))commitAndRender();return;}
+    if(action==='bank-close'){const session=state.progress?.questionBank?.session;const finished=session?.ids?.length>0&&session.ids.every(id=>session.assessments?.[id]);if((finished||window.confirm('Encerrar esta sessão? As respostas e avaliações já registradas permanecerão no histórico. As respostas ainda não autoavaliadas manterão a revisão provisória.'))&&closeBankSession(state))commitAndRender();return;}
     if(action==='bank-next'){if(nextBankQuestion(state))commitAndRender();return;}
+    const selfAssessment=event.target.closest('[data-bank-assess]');
+    if(selfAssessment){const session=state.progress?.questionBank?.session;const id=session?.ids?.[session.cursor];const reason=selfAssessment.dataset.bankAssess;
+      if(id&&assessBankQuestion(state,id,reason)){
+        assessLatestQuestionAttempt(state,id,'banco',reason);
+        commitAndRender();
+      }
+      return;
+    }
     const choice=event.target.closest('[data-bank-choice]');
     if(choice){const session=state.progress?.questionBank?.session;const id=session?.ids?.[session.cursor];const answer=Number(choice.dataset.bankChoice);if(id&&answerBankQuestion(state,id,answer)){recordQuestionAttempt(state,id,answer,'banco');commitAndRender({type:'question',itemId:id,source:'banco'});}return;}
   }

@@ -3,7 +3,7 @@
  * Filtros, alternativas, gabaritos e histórico preservados; nomes de formatos corrigidos.
  */
 import { MODULES, AREAS } from '../data/modules.js';
-import { recordBankReview } from '../core/review-events.js';
+import { recordBankReview, assessBankReview } from '../core/review-events.js';
 import { questionsForModule } from '../data/questions.js';
 import { matchesQuestionStatus, countQuestionStatuses, QUESTION_STATUS_OPTIONS } from '../core/question-status.js';
 
@@ -41,6 +41,14 @@ const types = {
   combinacao: 'Combinação', associacao: 'Associação', lacunas: 'Lacunas', exceto: 'EXCETO'
 };
 const difficultyLabels = {facil: 'Fácil', media: 'Média', dificil: 'Difícil'};
+const REVIEW = Object.freeze({
+  seguro: 'Acertei com segurança', duvida: 'Acertei com dúvida', chute: 'Acertei chutando',
+  desconhecimento: 'Errei por desconhecimento', pegadinha: 'Errei por pegadinha',
+  interpretacao: 'Errei por interpretação', desatencao: 'Errei por desatenção'
+});
+const selfAssessOptions = correct => correct
+  ? ['seguro', 'duvida', 'chute']
+  : ['desconhecimento', 'pegadinha', 'interpretacao', 'desatencao'];
 
 function bank() {
   const seen = new Set(), out = [];
@@ -139,17 +147,47 @@ export function answerBankQuestion(state, id, answer) {
   if (!session || session.ids[session.cursor] !== id || !q
     || Object.hasOwn(session.answers, id) || !Number.isInteger(answer)
     || answer < 0 || answer >= q.options.length) return false;
+  // Guarda somente o estado adaptativo anterior à agenda provisória.
+  // A autoavaliação substituirá essa agenda sem contar a resposta duas vezes.
+  const key = `question:${id}`;
+  const previousAdaptive = state.progress?.adaptiveReview?.[key];
   session.answers[id] = answer;
-  if (!recordBankReview(state, q, answer)) return false;
+  if (!recordBankReview(state, q, answer)) { delete session.answers[id]; return false; }
+  session.provisionalReviews ??= {};
+  session.provisionalReviews[id] = {
+    previousAdaptive: previousAdaptive ? {...previousAdaptive} : null,
+    provisionalAt: state.progress.adaptiveReview?.[key]?.updatedAt || null
+  };
   const history = state.progress?.questionHistory?.[id];
   if (history) history.bankAttempt = {lastAnswer:answer,updatedAt:new Date().toISOString()};
   state.progress.modules ??= {};
   state.progress.modules[q.moduleId] ??= {started:true};
   return true;
 }
+/** Registra o mesmo diagnóstico de desempenho usado nos Exercícios do Módulo. */
+export function assessBankQuestion(state, id, reason) {
+  const session = store(state).session, q = get(id);
+  if (!session || !q || session.ids[session.cursor] !== id
+    || !Object.hasOwn(session.answers || {}, id) || session.assessments?.[id]
+    || !REVIEW[reason]) return false;
+  const correct = session.answers[id] === q.answer;
+  if (!selfAssessOptions(correct).includes(reason)) return false;
+  const adaptive = assessBankReview(state, q, session.answers[id], reason,
+    session.provisionalReviews?.[id]);
+  if (!adaptive) return false;
+  session.assessments ??= {};
+  session.assessments[id] = {reason, correct, assessedAt:adaptive.updatedAt,
+    reviewAt:adaptive.dueAt, intervalDays:adaptive.intervalDays};
+  // Descarta o registro temporário; a avaliação final já foi integrada.
+  if (session.provisionalReviews) delete session.provisionalReviews[id];
+  if (state.progress.questionHistory?.[id]?.bankAttempt)
+    state.progress.questionHistory[id].bankAttempt.assessment = reason;
+  return true;
+}
 export function nextBankQuestion(state) {
   const session = store(state).session;
-  if (!session || !Object.hasOwn(session.answers, session.ids[session.cursor])
+  if (!session || !Object.hasOwn(session.answers || {}, session.ids[session.cursor])
+    || !session.assessments?.[session.ids[session.cursor]]
     || session.cursor >= session.ids.length - 1) return false;
   session.cursor++;
   return true;
@@ -255,6 +293,8 @@ function renderAnswer(main, session) {
   const answered = Object.hasOwn(session.answers, q.id);
   const selected = session.answers[q.id];
   const correct = answered && selected === q.answer;
+  const assessment = session.assessments?.[q.id];
+  const assessed = !!assessment && !!REVIEW[assessment.reason];
   const completed = Object.keys(session.answers).length;
   const total = session.ids.length;
   const current = session.cursor + 1;
@@ -279,6 +319,14 @@ function renderAnswer(main, session) {
     ${q.newExample ? `<div class="qb-explain-extra"><h4>Exemplo adicional</h4><p>${esc(q.newExample)}</p></div>` : ''}
     ${q.examTip ? `<div class="qb-explain-extra"><h4>Dica de prova</h4><p>${esc(q.examTip)}</p></div>` : ''}
     ${q.challenge ? `<div class="qb-explain-extra"><h4>Desafio</h4><p>${esc(q.challenge)}</p></div>` : ''}
+  </section>` : '';
+  const selfAssessment = answered ? `<section class="qb-assessment" aria-labelledby="qb-assessment-title">
+    <h3 id="qb-assessment-title">Como foi seu desempenho nesta questão?</h3>
+    <p>${correct ? 'Você acertou.' : 'Você errou.'} Selecione o motivo para programar a revisão.</p>
+    ${assessed
+      ? `<p class="qb-assessment-saved" role="status"><strong>Registrado:</strong> ${esc(REVIEW[assessment.reason])} · revisão em ${esc(assessment.intervalDays)} dia(s).</p>`
+      : `<div class="qb-assessment-options">${selfAssessOptions(correct).map(reason =>
+        `<button type="button" class="btn qb-assessment-choice" data-bank-assess="${reason}">${esc(REVIEW[reason])}</button>`).join('')}</div>`}
   </section>` : '';
 
   main.innerHTML = `<section class="module-detail qb-page qb-session" aria-labelledby="qb-session-title">
@@ -320,7 +368,8 @@ function renderAnswer(main, session) {
       </div>
     </article>
     ${explanation}
-    ${answered ? `<div class="qb-bottom-action">${final
+    ${selfAssessment}
+    ${answered && assessed ? `<div class="qb-bottom-action">${final
       ? `<p class="qb-finished">Você respondeu às ${total} questões desta sessão. As respostas foram salvas.</p>
         <button type="button" class="btn btn-primary qb-start-button" data-action="bank-close">Voltar aos filtros</button>`
       : `<button type="button" class="btn btn-primary qb-start-button" data-action="bank-next">Próxima questão →</button>`}</div>` : ''}
