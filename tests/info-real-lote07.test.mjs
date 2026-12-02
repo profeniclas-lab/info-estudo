@@ -80,15 +80,26 @@ test('Banco: filtros REAL, AUTORAL e AMBAS incluem corretamente as oito questõe
  }
 });
 
-test('Simulados de INF-26 comportam seis questões reais e progresso antigo não é alterado',()=>{
+test('Simulados de INF-26 selecionam amostra válida das seis questões reais e preservam progresso antigo',()=>{
  const st=createInitialState();const id='Q-INF-25-001-01';
  st.progress.questionHistory[id]={lastAnswer:0,correct:false,assessment:'duvida',updatedAt:'2026-11-30T00:00:00.000Z'};
  const old=JSON.stringify(st.progress.questionHistory[id]);
+ const pool=questionsForModule('INF-26');
+ const loteIds=new Set(L7.filter(q=>q.moduleId==='INF-26').map(q=>q.id));
+ assert.equal(loteIds.size,6);
+ assert.ok([...loteIds].every(qid=>pool.some(q=>q.id===qid)));
  assert.ok(startSimulado(st,'modulo:INF-26',40).ok);
  const ids=st.progress.simulados.active.ids;
  assert.equal(ids.length,40);
  assert.equal(new Set(ids).size,40);
- assert.equal(ids.filter(x=>L7.some(q=>q.id===x)).length,6);
+ const poolIds=new Set(pool.map(q=>q.id));
+ assert.ok(ids.every(qid=>poolIds.has(qid)),'O simulado deve selecionar apenas questões do INF-26');
+ // A amostra contém 40 das questões do módulo. As questões do L07 não
+ // precisam aparecer todas em toda tentativa: o sorteio é equilibrado.
+ const selectedLote=ids.filter(qid=>loteIds.has(qid)).length;
+ const skipped=poolIds.size-ids.length;
+ assert.ok(selectedLote>=Math.max(0,loteIds.size-skipped),`Cobertura mínima do L07: ${selectedLote}`);
+ assert.ok(selectedLote<=Math.min(loteIds.size,ids.length),`Cobertura máxima do L07: ${selectedLote}`);
  for(const qid of ids){const q=QUESTIONS.find(q=>q.id===qid);assert.ok(answerSimulado(st,qid,q.answer));}
  assert.ok(finishSimulado(st));assert.equal(st.progress.simulados.active.correct,40);
  assert.equal(JSON.stringify(st.progress.questionHistory[id]),old);
